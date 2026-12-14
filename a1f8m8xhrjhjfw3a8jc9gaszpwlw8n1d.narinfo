@@ -1,0 +1,10 @@
+StorePath: /nix/store/a1f8m8xhrjhjfw3a8jc9gaszpwlw8n1d-unit-rime-gpu-notice.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.14/0p09pj8yjhlq468m1i82rarxsar8qqqfhywsakgqddgpj6g00lsy.nar.zst
+Compression: zstd
+FileHash: sha256:0p09pj8yjhlq468m1i82rarxsar8qqqfhywsakgqddgpj6g00lsy
+FileSize: 682
+NarHash: sha256:18rgxdwqhnfvnfjn24w09qvq91g25d79pwm7l1cfhckswysnsrpq
+NarSize: 1440
+References: 6qqq5prql4952z0wfm5ymjfr7cx4ab7z-systemd-262 99v13ig4382mngi6ggf0csqi7rfa04j5-findutils-4.11.0 9wc73n5izv0m7ppjbibi4hbr68rba1lj-gnused-4.10 amqa3f12ffmc4n63p5r0bnj4zwgnsahv-rime-libexec-0.1.0 c3f45pxlb81gzz4w1nym7lpznfypva7s-gnugrep-3.12 cb987zkxvsv0490753ilrvn5yk7ylgxi-coreutils-9.12 d6gd8ln3ky9ahvm5bxf54r8ihjd8x1p7-glibc-locales-2.44-57 fsrw69w5mx838p7xydbdvywhwl6wnbjw-tzdata-2026e
+Deriver: h4sb5qrslh0wala554hc8c25h9s20d0y-unit-rime-gpu-notice.service.drv
+Sig: rime-cache-1:u2IVJ3DkwirAkOm6Du1kmoT/b5PePsVu5lsMhPgE2FR9CFnp5rH8/Xbwp0LbmaA6BUHu4nHNLOPZo00vttWSAQ==

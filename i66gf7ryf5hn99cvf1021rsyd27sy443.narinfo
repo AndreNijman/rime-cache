@@ -1,0 +1,10 @@
+StorePath: /nix/store/i66gf7ryf5hn99cvf1021rsyd27sy443-gamemode.ini
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.14/1mkd0x6vcrbi4v5pwbiqi6mhdbhszjcvmsf3bmzabb9gyvg7a9za.nar.zst
+Compression: zstd
+FileHash: sha256:1mkd0x6vcrbi4v5pwbiqi6mhdbhszjcvmsf3bmzabb9gyvg7a9za
+FileSize: 208
+NarHash: sha256:1alxmpk2prfd2q5w2pxmzxh491clfx1yqdjdv999wl7xfpva57f2
+NarSize: 368
+References: zq6r7pmpqwap9g4q6x2170ybmzpg01a0-rimed-0.1.0
+Deriver: djcsw8l8gvl124na3dkj3cb8b3ck3d01-gamemode.ini.drv
+Sig: rime-cache-1:gPiL4hAzwAnG2dY0VcszTuh7nlorLMk3dcqVHkCnLn4LgnpnXEMA2E3E88/n8nG5pmQCipRZorsqH2/KQvwiAQ==

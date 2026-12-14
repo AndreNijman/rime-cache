@@ -1,0 +1,10 @@
+StorePath: /nix/store/hp869f0n74cr38sjg2q9ahvn7bzh9f21-rime-vendor-chatgpt.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.14/1909ajqc3svvhxl5lqk4726nbcw08jfrsf5jz0gn0d5z1z530r1p.nar.zst
+Compression: zstd
+FileHash: sha256:1909ajqc3svvhxl5lqk4726nbcw08jfrsf5jz0gn0d5z1z530r1p
+FileSize: 998
+NarHash: sha256:158cgmyv9fipg8937gacjkj39vqbb33h4dwp7a62m4p68xaf7jz9
+NarSize: 2616
+References: 29lx61dq0h4fcg33vk1h2wsrp00h13pa-chatgpt-26.1027.51404-1.x86_64.rpm.drv 30hr2syjmfvflwi68acggp3w870ikw5c-bash-5.3p20.drv 7krqdjdyiabjjlkjc3mnlla762vcwwmb-rime-vendor-verify.drv bz8i36167kff4z54npgjrigrrxidlgqm-rime-chatgpt-index-26.1027.51404.drv jrjq3n2gpgq6sn07iiymh8ivf19ahncm-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+Sig: rime-cache-1:37fZ3SUvOM3xNi9MKcDSanrkdlasnF4S88NIFvjLESdJRmRVH6OJD1ZY34UM+5chIdkyQSB/8HS6EDkU+JeqBQ==
+CA: text:sha256:0n7s2472kdzqs8rqs3b9zsn6w5ky54awddwgz6dribril8ybw3sz
