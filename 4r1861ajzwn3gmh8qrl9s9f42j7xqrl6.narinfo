@@ -1,0 +1,10 @@
+StorePath: /nix/store/4r1861ajzwn3gmh8qrl9s9f42j7xqrl6-unit-rime-greet-publish.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.15.4/0aknpkvqszh8dmm2c763i0c5dgydzv8qcqx16hnc487drl8bqbsc.nar.zst
+Compression: zstd
+FileHash: sha256:0aknpkvqszh8dmm2c763i0c5dgydzv8qcqx16hnc487drl8bqbsc
+FileSize: 711
+NarHash: sha256:1a91j82dxknaa4y03lkdfibs6zgkk7c8ljrls1hycx9dv59nchaj
+NarSize: 1496
+References: 2b9lm6lqyhzss2gq1l04xbf9pf4i0xhw-rime-libexec-0.1.0 6qqq5prql4952z0wfm5ymjfr7cx4ab7z-systemd-262 99v13ig4382mngi6ggf0csqi7rfa04j5-findutils-4.11.0 9wc73n5izv0m7ppjbibi4hbr68rba1lj-gnused-4.10 c3f45pxlb81gzz4w1nym7lpznfypva7s-gnugrep-3.12 cb987zkxvsv0490753ilrvn5yk7ylgxi-coreutils-9.12 d6gd8ln3ky9ahvm5bxf54r8ihjd8x1p7-glibc-locales-2.44-57 fsrw69w5mx838p7xydbdvywhwl6wnbjw-tzdata-2026e
+Deriver: spzrikysb2kza5vr0izxgqr6s186f28n-unit-rime-greet-publish.service.drv
+Sig: rime-cache-1:MEU31MHRh/oXPISTGspeX/kH5nB8dxaA43BxUKbEIxcSy3hzfNu9VbuKainsy7KT6YVUe1PxdYLvtrrHlOjLDA==
