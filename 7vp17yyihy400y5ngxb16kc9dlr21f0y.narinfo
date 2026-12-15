@@ -1,0 +1,10 @@
+StorePath: /nix/store/7vp17yyihy400y5ngxb16kc9dlr21f0y-unit-orca.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.16.6/1fcblkj8kb0wmdyny1k4pfz2q73apri9nkcfqmbyqmd3bgd5k9hv.nar.zst
+Compression: zstd
+FileHash: sha256:1fcblkj8kb0wmdyny1k4pfz2q73apri9nkcfqmbyqmd3bgd5k9hv
+FileSize: 558
+NarHash: sha256:1hlc0z6yfsi5b4bzyxlq9xnzrjl1bhjm8nlwf4v5diay7k1y7ixh
+NarSize: 1240
+References: 6kj54v376y7l5n08140f47mcaadvnq66-rime-orca-condition 6qqq5prql4952z0wfm5ymjfr7cx4ab7z-systemd-262 99v13ig4382mngi6ggf0csqi7rfa04j5-findutils-4.11.0 9wc73n5izv0m7ppjbibi4hbr68rba1lj-gnused-4.10 c3f45pxlb81gzz4w1nym7lpznfypva7s-gnugrep-3.12 cb987zkxvsv0490753ilrvn5yk7ylgxi-coreutils-9.12 d6gd8ln3ky9ahvm5bxf54r8ihjd8x1p7-glibc-locales-2.44-57 fsrw69w5mx838p7xydbdvywhwl6wnbjw-tzdata-2026e
+Deriver: 39m6bjzq0dfmzl4pi78mk6j8sfnm79i7-unit-orca.service.drv
+Sig: rime-cache-1:vQs8IFxxfLzmgGBz+NEnK/mgZOwctEXZ5NDFCP5+Eva7hFhWN/t6rpQgs5VRJELzfirYo8YH72hxSk2WcU0+BA==
