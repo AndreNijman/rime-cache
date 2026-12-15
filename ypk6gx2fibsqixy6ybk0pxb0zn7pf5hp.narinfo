@@ -1,0 +1,10 @@
+StorePath: /nix/store/ypk6gx2fibsqixy6ybk0pxb0zn7pf5hp-unit-systemd-udevd.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.15.10/0z8wdm3g0xywmzran4x6kj099zx53lpvr378lsqrxcrjkj88b3zf.nar.zst
+Compression: zstd
+FileHash: sha256:0z8wdm3g0xywmzran4x6kj099zx53lpvr378lsqrxcrjkj88b3zf
+FileSize: 608
+NarHash: sha256:1rdp9b6pvgjnrjiflk90vsbycy5vq56rh2mjhnz2603r57zh6pzg
+NarSize: 1320
+References: 6qqq5prql4952z0wfm5ymjfr7cx4ab7z-systemd-262 99v13ig4382mngi6ggf0csqi7rfa04j5-findutils-4.11.0 9wc73n5izv0m7ppjbibi4hbr68rba1lj-gnused-4.10 c3f45pxlb81gzz4w1nym7lpznfypva7s-gnugrep-3.12 cb987zkxvsv0490753ilrvn5yk7ylgxi-coreutils-9.12 d6gd8ln3ky9ahvm5bxf54r8ihjd8x1p7-glibc-locales-2.44-57 fsrw69w5mx838p7xydbdvywhwl6wnbjw-tzdata-2026e mr5kflwdsnbdbadi5pw5v72bi4xfxl2f-X-Restart-Triggers-systemd-udevd
+Deriver: ziin8fhzdrqv02r11yx7mchkdz9f2086-unit-systemd-udevd.service.drv
+Sig: rime-cache-1:1hnduOcB8TnuZe9eFU0BywLmSec1Ngbs5KBS2ew05F7vXxD6kpIdmM/UWoWwaBClO7VyTLIENSc/0lAskMyuBg==

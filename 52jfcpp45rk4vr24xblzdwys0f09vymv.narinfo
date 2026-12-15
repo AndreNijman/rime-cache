@@ -1,0 +1,11 @@
+StorePath: /nix/store/52jfcpp45rk4vr24xblzdwys0f09vymv-security-wrapper-newuidmap-x86_64-unknown-linux-musl
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.15.10/07fgjr91ais1x8blyskmrsw30966njifr96fkqlk8gnwmz2g8lzy.nar.zst
+Compression: zstd
+FileHash: sha256:07fgjr91ais1x8blyskmrsw30966njifr96fkqlk8gnwmz2g8lzy
+FileSize: 32727
+NarHash: sha256:17xh995h0gw3lfg07z52j5pk3yga8bk1kjvc7q50gxhb2rpw53dw
+NarSize: 71592
+References: 82qxn7mh0g7wdfg7a82ndpnsai03bk5y-shadow-4.20.3 jgjc8i2apilfajwd2xah9b8w5p34p62y-linux-headers-static-7.2
+Deriver: 6drgh1rgifkqwxbzi3gilcqa2jachr1n-security-wrapper-newuidmap-x86_64-unknown-linux-musl.drv
+Sig: cache.nixos.org-1:pSOL66qwL17/uj6JEeV9IFXRTadmR2406Xog0LLgwZil6HBcmlIms/8XgI0ffsySvisg7QdyVy8DfFNcGp6mBg==
+Sig: rime-cache-1:7ZKNHjhMO698+YEqykHx9Q1frP2PkkLh8ejvSn/Ufp7i2Zo4G+buTFNhJNqqE6zNnnw6iZw+SMvc+K3qfRp1AQ==

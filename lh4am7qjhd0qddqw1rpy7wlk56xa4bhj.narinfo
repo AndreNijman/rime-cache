@@ -1,0 +1,10 @@
+StorePath: /nix/store/lh4am7qjhd0qddqw1rpy7wlk56xa4bhj-system-shutdown
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.15.10/0rab03hzjch1kc2rri2b4vrdldlm5yd6cfqpivyfzqqxqiqjahsm.nar.zst
+Compression: zstd
+FileHash: sha256:0rab03hzjch1kc2rri2b4vrdldlm5yd6cfqpivyfzqqxqiqjahsm
+FileSize: 192
+NarHash: sha256:1c8v3wasl847f3amn6xlripfsfsrn29jgddxl5a4fns8xxmhvbvb
+NarSize: 392
+References: c35xlsc36zq3d62qvy9nwl53m1z0krff-fwupd-2.1.9
+Deriver: nf6swm1lljywxfkbfvmd9d5fr5fpcjl1-system-shutdown.drv
+Sig: rime-cache-1:VBj4XGM5M0NGjRr8ccAcUEt1wcafSTqMmiwy7e1szvkCJ0o7uYps31vzrQNtG2lrEHeJLaHRTmWRXpSt7LtKAQ==

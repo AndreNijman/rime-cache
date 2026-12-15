@@ -1,0 +1,10 @@
+StorePath: /nix/store/sqzir8xnyyxhck907f809pklsn1nvlch-fontconfig-etc
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.15.10/0b5q4cg37wzayhk4b95schw2ilqlwahlwp4qnvadbi9xgkg88x36.nar.zst
+Compression: zstd
+FileHash: sha256:0b5q4cg37wzayhk4b95schw2ilqlwahlwp4qnvadbi9xgkg88x36
+FileSize: 168
+NarHash: sha256:034vnxwpcp12w23xjyxd6wy8hgm57f475qjb5hl0967cz6z2rqff
+NarSize: 344
+References: gq5r4rhmavqv6swhfarbz47iihgrab2n-fontconfig-conf
+Deriver: b9sx4yg77klyjnica80zkbx663yvn2ig-fontconfig-etc.drv
+Sig: rime-cache-1:33p5v5L0bLazlxM2IWzDtL3rn7Xw2D5jmohVi5IjG8E+NGceOJ4FwFO0hro/S5iA55ZzPdPdD+Kew78cg9y8CA==
