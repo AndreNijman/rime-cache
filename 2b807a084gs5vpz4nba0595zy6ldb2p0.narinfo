@@ -1,0 +1,10 @@
+StorePath: /nix/store/2b807a084gs5vpz4nba0595zy6ldb2p0-unit-gamemoded.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.16.5/09nrki319hqc8hc7w0dwb4ksbgjl1iiq4h05yqb3w4rfr902yldh.nar.zst
+Compression: zstd
+FileHash: sha256:09nrki319hqc8hc7w0dwb4ksbgjl1iiq4h05yqb3w4rfr902yldh
+FileSize: 427
+NarHash: sha256:038c8wcglhvjlxs65k7dymgcskvrcj0h2hkvkdl89kav9ciz9kw9
+NarSize: 744
+References: 2b4lgp25s0asr33905wn19rhgwsvbf2r-X-Restart-Triggers-gamemoded d6gd8ln3ky9ahvm5bxf54r8ihjd8x1p7-glibc-locales-2.44-57 fsrw69w5mx838p7xydbdvywhwl6wnbjw-tzdata-2026e yv8hq970mhfg6wyp92vgxi5v4k811bmy-pkexec
+Deriver: 23d14lsrvj00nhbsnf7isb6jcfx9sq74-unit-gamemoded.service.drv
+Sig: rime-cache-1:Te77wxBYBAmxXDjM8fVQSiRhUjsYTeezYwqJ2eDdvlgQhF60SSvPoHAeEi6yScH2JqK6Qjskeh13fSZZClv6Cg==
