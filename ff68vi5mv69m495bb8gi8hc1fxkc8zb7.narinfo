@@ -1,0 +1,10 @@
+StorePath: /nix/store/ff68vi5mv69m495bb8gi8hc1fxkc8zb7-unit-greetd.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.16.2/06bnsc27qy6648gc6hzaywv43ysmmmn5gvbxv2f41kc71zypdjc9.nar.zst
+Compression: zstd
+FileHash: sha256:06bnsc27qy6648gc6hzaywv43ysmmmn5gvbxv2f41kc71zypdjc9
+FileSize: 851
+NarHash: sha256:03rnaqgh2bgbyw3d1fmaw44cjfkdljqqs1ghlbwg5gz1n23hpjfp
+NarSize: 1952
+References: 6qqq5prql4952z0wfm5ymjfr7cx4ab7z-systemd-262 99v13ig4382mngi6ggf0csqi7rfa04j5-findutils-4.11.0 9wc73n5izv0m7ppjbibi4hbr68rba1lj-gnused-4.10 c3f45pxlb81gzz4w1nym7lpznfypva7s-gnugrep-3.12 cb987zkxvsv0490753ilrvn5yk7ylgxi-coreutils-9.12 d6gd8ln3ky9ahvm5bxf54r8ihjd8x1p7-glibc-locales-2.44-57 fsrw69w5mx838p7xydbdvywhwl6wnbjw-tzdata-2026e prv05awvgbchbgpgj8l0aiz5fqcv7cjz-greetd-0.10.3 v13sxfnn7369hqk9l14yicmh27i8zbix-rime-libexec-0.1.0
+Deriver: xfmphfgqxnvhymn1fizgwvl21h56jnns-unit-greetd.service.drv
+Sig: rime-cache-1:kH482p9EzXBdtM7fvunVmdSEjld4pfMbC6IuHtuIdhxbBHAbbKaklcF4EtG6P/U9aPyOnEOlL/Hw3V+OnxBxAg==
