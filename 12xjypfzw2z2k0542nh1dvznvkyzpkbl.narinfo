@@ -1,0 +1,10 @@
+StorePath: /nix/store/12xjypfzw2z2k0542nh1dvznvkyzpkbl-unit-polkit.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.15.6/1f2wc9yl4agds9yngwh17jrglcqsp6sz5ibp5l91h7wa4w84d6mc.nar.zst
+Compression: zstd
+FileHash: sha256:1f2wc9yl4agds9yngwh17jrglcqsp6sz5ibp5l91h7wa4w84d6mc
+FileSize: 663
+NarHash: sha256:0vallx0v95w5c6q0hkpr8brsr824py9ndm7cal88yircln791625
+NarSize: 1464
+References: 6qqq5prql4952z0wfm5ymjfr7cx4ab7z-systemd-262 901dprswnb9hskaf6zajrws699nbkky1-X-Restart-Triggers-polkit 99v13ig4382mngi6ggf0csqi7rfa04j5-findutils-4.11.0 9wc73n5izv0m7ppjbibi4hbr68rba1lj-gnused-4.10 c3f45pxlb81gzz4w1nym7lpznfypva7s-gnugrep-3.12 cb987zkxvsv0490753ilrvn5yk7ylgxi-coreutils-9.12 d6gd8ln3ky9ahvm5bxf54r8ihjd8x1p7-glibc-locales-2.44-57 fsrw69w5mx838p7xydbdvywhwl6wnbjw-tzdata-2026e grzwvihb641bhhbkw21jm92iq35jxm83-polkit-127 i1nij55sadnnhpkvp29bfhywfsj75ngn-X-Reload-Triggers-polkit
+Deriver: sv5jy5ibs4mz7h1wcdrg8kg6bzf5s7l9-unit-polkit.service.drv
+Sig: rime-cache-1:w/kXqxGSYzq6EFs6CdPmPuy8RD5/MylEKva9O/3cf+XPz6/nr+yhZBuT0q+xntew9P2X/22m6NgwUEa9ibVkDQ==
