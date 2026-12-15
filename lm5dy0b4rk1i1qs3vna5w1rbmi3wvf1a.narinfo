@@ -1,0 +1,10 @@
+StorePath: /nix/store/lm5dy0b4rk1i1qs3vna5w1rbmi3wvf1a-set-environment
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.15.7/03lwn5179i035ngwwg357gqzy7smcl02skvz4j2gjj4nq16xy6n8.nar.zst
+Compression: zstd
+FileHash: sha256:03lwn5179i035ngwwg357gqzy7smcl02skvz4j2gjj4nq16xy6n8
+FileSize: 2095
+NarHash: sha256:1pgy8w38bjxsxinps7jh5pwy99wzsfqaiq8kqr3r0ml0hyncd83h
+NarSize: 8608
+References: 1bajdp64b6zp06ib3i5np9sz19fp8xhm-system-path 4hni8ppg0d8c8n334ld83ff3zv268qwz-desktops 5q342zn8yz8qcjgd0j4b5mqdp1gjybb5-cups-progs 747ylyn8a9xd06ylfvrvyfsdzw91cgrv-lessconfig fi0v09nrp28dlwlix11jx769ngpl8mqy-gnome-gsettings-overrides h7pjc6hixicwvkic4d37w2scw4r8mhy6-gvfs-1.60.3 hpj1833w18rih4aaaykq4s0r27jq7zlz-dconf-0.49.0-lib jv9nrv0cy2s9wgdfph0f1xaah0924a6k-gnome-mimeapps pl0d6kmi9qzsicn7vkgjs4z2nf7iadis-rime-gaming-switch syv19karrbalakm5vi27n22d94dazn1k-glib-networking-2.80.1 vw9svxskm66mjzngq1m57ah55fydgh7q-fcitx5-with-addons-5.1.23 ylsggr9z4f5xd69zgck2wvlpr2nhrpjp-gnome-shell-50.4
+Deriver: gxrxb55sy6z60v8f0p3jwc6lgp47w8c6-set-environment.drv
+Sig: rime-cache-1:jd6aR+Dxbgt0i7YtZS5XLwh4Hebi7jnxRGRvSrtIWM99Vko6zDzygX2cxg1wVPSn6yWVWop95PTwZqIjryz4Dw==

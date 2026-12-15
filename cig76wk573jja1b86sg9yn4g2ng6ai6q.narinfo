@@ -1,0 +1,10 @@
+StorePath: /nix/store/cig76wk573jja1b86sg9yn4g2ng6ai6q-sudoers
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.15.7/03sc8afd4hk2l45ygapf9269hpb9dqvkv02gvdbpj0jg4y6abb99.nar.zst
+Compression: zstd
+FileHash: sha256:03sc8afd4hk2l45ygapf9269hpb9dqvkv02gvdbpj0jg4y6abb99
+FileSize: 541
+NarHash: sha256:0w42gfkadmv47api2ysg7bdjsflrq2wwm20yccyb0wpsnkxb4dps
+NarSize: 1424
+References: j5rzcpclzvav22vkx1ym19vd0w004x6j-rime-libexec-0.1.0 pl0d6kmi9qzsicn7vkgjs4z2nf7iadis-rime-gaming-switch
+Deriver: 53xwcf9vswv4ibgm69xfq6gc1qqyz2xd-sudoers.drv
+Sig: rime-cache-1:vbwlXyAaH4lKYIs40tNC4tMBTW0iCyRBQAFRCJg5fqgIJNyFIIOCNvramGfml840IoeWxSGKv61uyVOEUgK5BA==
