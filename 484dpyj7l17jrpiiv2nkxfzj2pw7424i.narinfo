@@ -1,0 +1,10 @@
+StorePath: /nix/store/484dpyj7l17jrpiiv2nkxfzj2pw7424i-X-Restart-Triggers-systemd-tmpfiles-resetup
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.16.3/14avrknzb595hizkr8ld44jk24r7x820ppjhljxhjgpdz0ggd9ac.nar.zst
+Compression: zstd
+FileHash: sha256:14avrknzb595hizkr8ld44jk24r7x820ppjhljxhjgpdz0ggd9ac
+FileSize: 122
+NarHash: sha256:0k1qkdyvnff2sh2srmyfnx9iimannx7gl21fnl61nqbd48bnirrf
+NarSize: 168
+References: 7x52vy818fgc04kmdam668njczcb20cj-tmpfiles.d
+Deriver: g35pkjvyp8g6lik1mk6izrdi8z85mvn8-X-Restart-Triggers-systemd-tmpfiles-resetup.drv
+Sig: rime-cache-1:JtCKsnotcS4aZbokXEiqVhUndwpItVmXX9ww0cPhDscetjdzcIVUovY5opAKkrol+SM+UOQXn7zM7I42gL+cDQ==
