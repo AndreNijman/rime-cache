@@ -1,0 +1,10 @@
+StorePath: /nix/store/iwx0gxzadn76rpycm4lpbmj0ymfg6c06-X-Restart-Triggers-systemd-udevd
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.15.5/01cxyfg621l829ianpwgnhh8q4add3h6chmg7165jz8s5g3985dh.nar.zst
+Compression: zstd
+FileHash: sha256:01cxyfg621l829ianpwgnhh8q4add3h6chmg7165jz8s5g3985dh
+FileSize: 126
+NarHash: sha256:17jc5dg13fqk2g8gzmph71jhj2karrza9j1nf6l0z2f208pc0v37
+NarSize: 168
+References: 5cnnml30w67iczv1dvphfz7mmdzsv8w9-udev-rules
+Deriver: smk8x3jbavkcakd8anlifqsigljm7yx6-X-Restart-Triggers-systemd-udevd.drv
+Sig: rime-cache-1:0b+T0b+d89/U2ZRTnAgpwCzxVUswknZDSvZwsXzOsejkLWK9COWE+qCD8tOqK/flEvtMua4QHJkRU+tRg6G/Cg==

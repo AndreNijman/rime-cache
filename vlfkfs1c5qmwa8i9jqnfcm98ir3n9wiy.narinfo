@@ -1,0 +1,10 @@
+StorePath: /nix/store/vlfkfs1c5qmwa8i9jqnfcm98ir3n9wiy-unit-nixos-rebuild-sycoca.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.15.5/125vc16pwfylv89s812f45z7snsjg0n0f31ljs9baxsqh4r7v170.nar.zst
+Compression: zstd
+FileHash: sha256:125vc16pwfylv89s812f45z7snsjg0n0f31ljs9baxsqh4r7v170
+FileSize: 646
+NarHash: sha256:1jghzjmzgc06vkjhvv0gm8k6cxlh86cn6fyjkrk69wq8b1slqnbg
+NarSize: 1416
+References: 6qqq5prql4952z0wfm5ymjfr7cx4ab7z-systemd-262 975d6jknvs5fgy41pxf4mv9n77fbn286-unit-script-nixos-rebuild-sycoca-start 99v13ig4382mngi6ggf0csqi7rfa04j5-findutils-4.11.0 9wc73n5izv0m7ppjbibi4hbr68rba1lj-gnused-4.10 c3f45pxlb81gzz4w1nym7lpznfypva7s-gnugrep-3.12 cb987zkxvsv0490753ilrvn5yk7ylgxi-coreutils-9.12 d6gd8ln3ky9ahvm5bxf54r8ihjd8x1p7-glibc-locales-2.44-57 fsrw69w5mx838p7xydbdvywhwl6wnbjw-tzdata-2026e
+Deriver: 5rg5y5m5sj0si0im75y6sxc7hz4yar7b-unit-nixos-rebuild-sycoca.service.drv
+Sig: rime-cache-1:Nc/Xi7LwN75FieNK1D5HpewqlR9aqqAzkJSAs9CQpQfavccoM/DO7Ld/5/KNszpi8BUkn9RHmITFZdyO8F2AAQ==

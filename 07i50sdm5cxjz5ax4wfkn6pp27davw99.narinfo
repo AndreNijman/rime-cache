@@ -1,0 +1,11 @@
+StorePath: /nix/store/07i50sdm5cxjz5ax4wfkn6pp27davw99-kmod-31-man
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.15.5/07v24b2pqrqqh6fjm42smh4glskcwim78snxm5canvmpgl2c6v6k.nar.zst
+Compression: zstd
+FileHash: sha256:07v24b2pqrqqh6fjm42smh4glskcwim78snxm5canvmpgl2c6v6k
+FileSize: 18156
+NarHash: sha256:0h56hgasrxkyvr6ryifl6g3n792l2z86dqz6ppb8qylhdg1vkfhp
+NarSize: 20832
+References: 
+Deriver: n5hngqbz5fwxgf0b20j5ax5kn7r46m07-kmod-31.drv
+Sig: cache.nixos.org-1:MPgjAlNriuepuUk9rRWdIY2VG2qYvf77cFwhH7p2APJKt2U3HDYzzjzW62SQQXhekNLp892rWZ8/3pqIF2mSCA==
+Sig: rime-cache-1:/3s3dJNO7BxK7j/kh0qhPfn9T5OQALNM79OsG99z5N9L8tJgEbjx6b5nOmJTJdVYc7+sKEL6MjDynyqUe6lhDw==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/ryv502ga4r86362w38720mm2ck1kacm2-udev-rules
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.15.5/068mamz22srb9mkcvjlipk2zkdw6gmjsjz5phgzpnn204d481r3l.nar.zst
+Compression: zstd
+FileHash: sha256:068mamz22srb9mkcvjlipk2zkdw6gmjsjz5phgzpnn204d481r3l
+FileSize: 44807
+NarHash: sha256:0nr1mpbw6bqd00qj6hrsvr8jja94s0qpzfwf2z82b7542dzji03i
+NarSize: 300552
+References: 2lgg8jqyzjp60svh7kmp39kqwnig31p2-util-linux-2.42.4-bin 42ynzg6crhs39lrvhpav5hjl328xnym5-switcheroo-control-3.0 4cd9sy9ck7r0pcbdnny7w9scif472c35-ethtool-7.1 5myqifwdz88184dki3vxbjwmws2lg0im-mdadm-4.6 659l9q22ydygcv7qg5jwi3hk1c51wp5p-hplip-3.26.6 6qqq5prql4952z0wfm5ymjfr7cx4ab7z-systemd-262 9wc73n5izv0m7ppjbibi4hbr68rba1lj-gnused-4.10 cb987zkxvsv0490753ilrvn5yk7ylgxi-coreutils-9.12 cgzr5afjdbx30j7g44z2h92i8h3828k2-systemd-minimal-libs-262 fvhx5imp33zzhhs4krhwjzs5rrsbywy7-nvidia-modprobe-595.71.05 fwgxi85q7ad63055dhkj27zpys91r0gd-system-config-printer-1.5.18 gn9kr18ns42r5lkia3gbiyiy0zpsvh5m-libmtp-1.1.23 jnkhxljrvdq914dcxjdyq6x982zy8qcr-lvm2-2.03.41-bin kwyi4bq5s2qgwbhz6cs4gjy57c2zdxws-bash-interactive-5.3p20 nnm9gdr70ihc6zc9298mzz8jpcgaciql-bash-5.3p20 r83ih2l9hg38z4qbwy0lg3g7hgrcc4sj-libinput-1.31.3 rszbxwc5p9kgiyb4n2rz5b5dn58qlg4m-acl-2.4.0-bin vgf96s78sq4nk7383gcicl3w519h0jdi-udev-path w4wcrdzp7rz777wn1wsz9ic25pr6w4w2-bluez-5.87
+Deriver: xz6bvqkwr84zxl6aizqrikjkwls57f36-udev-rules.drv
+Sig: rime-cache-1:MIVNp1t5dE7Zl5e+byIpVuRWvpEl1YRbLmOxAgiFeT1Ij1W2WKc0fbUOTyjW47rMutHCUJmaJGB4fPQmuSloBQ==

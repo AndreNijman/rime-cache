@@ -1,0 +1,10 @@
+StorePath: /nix/store/5g7qpz7axicr5z48rwx38yhsh37svqdq-nixos-generate-config
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.15.5/1i38x0nbqy1dpg77ajmy6448zk0id1x8svcmw6nhd6hx637g8v8x.nar.zst
+Compression: zstd
+FileHash: sha256:1i38x0nbqy1dpg77ajmy6448zk0id1x8svcmw6nhd6hx637g8v8x
+FileSize: 10760
+NarHash: sha256:0apbkn9f1yg3gkq54589kg3rilwgi8c57rc7y6b132y8yri1i2qr
+NarSize: 30624
+References: 471wr3x82awnc7nvfxdvdbr3llcss76i-perl-5.42.3-env 6qqq5prql4952z0wfm5ymjfr7cx4ab7z-systemd-262 rsirylbsngzaviz78ybq77ayviyhls01-bcachefs-tools-1.39.7 wgm5fv4jg18f7r85hpx1w1a5jxpncb6n-btrfs-progs-7.1
+Deriver: vzbsa2jmnrn1wmvick77ic2nsig2aszy-nixos-generate-config.drv
+Sig: rime-cache-1:C13cCr+zcGDZ27atxMKsOR6u6RIdIF4iSYgT9lrbA0h1Y3LKM5ujJvpiuOQJ4p3gwV4wSd8C0nY+d7wfIeb7Bg==

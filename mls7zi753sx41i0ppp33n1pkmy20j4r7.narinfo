@@ -1,0 +1,10 @@
+StorePath: /nix/store/mls7zi753sx41i0ppp33n1pkmy20j4r7-gnome-shell-extension-rime-1
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.15.5/002n8a4dvvyvrg9kjf42jdbh602y724w9f3qd7avgbn92k39bf8g.nar.zst
+Compression: zstd
+FileHash: sha256:002n8a4dvvyvrg9kjf42jdbh602y724w9f3qd7avgbn92k39bf8g
+FileSize: 4732
+NarHash: sha256:0pxyh82y8gx2g93lpknsxjg8l6hd8m7zh5j6akin8k0whq1bbry3
+NarSize: 16008
+References: 
+Deriver: hzcpnrandpw0k1z2cfvg45si1ygc8j1c-gnome-shell-extension-rime-1.drv
+Sig: rime-cache-1:OwEgeTnClgWTJkT8KttI1O0dsX1WeHpKN9EH1eh4KvChFR41Icfbvg5ChPSWaEgrGZAWqUA4l4zkcsUFQ8inAQ==
