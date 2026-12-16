@@ -1,0 +1,11 @@
+StorePath: /nix/store/k9cmazhx6sm2ybxif40ha7m3cq011mlf-zoxide-0.10.0
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.16.7/07jv3cnf69z2sgy9shdzaq0c4i9pmzs21z5dfwmhl1cxlsz27ayh.nar.zst
+Compression: zstd
+FileHash: sha256:07jv3cnf69z2sgy9shdzaq0c4i9pmzs21z5dfwmhl1cxlsz27ayh
+FileSize: 483446
+NarHash: sha256:03vjvh1gfk5m7lrv3p3pfprv6yav7yqnl1mwg2h30xmzqk23i1yy
+NarSize: 1392352
+References: 7a2cjhcgzyym5zaz6m4fksw47qvm150w-gcc-16.2.0-lib 8x6j5jhyfhd4fz5b2nzihx7qf0ggyhja-fzf-0.74.5 pqyiidz5mi73wv5f91d48s9plcqyj5bz-glibc-2.44-57
+Deriver: 3b0782p9zk7s9684vk4l61dqjhv4lzny-zoxide-0.10.0.drv
+Sig: cache.nixos.org-1:qebeFQ7f6nSYXf6BpWH+e62oJ9uPeX/WJRdFnRLOuBjLh2pMgWA7LFE9GivqsI5iBuiFzBgwAVpn2s8LmU0CAw==
+Sig: rime-cache-1:G4B4GbFdd5E+KeHg60jrt0nJC76Crs2AGDPsmQF4amExpLl8obPojdmBldmKLH44MuaPoVlloruIgifDLygzAQ==

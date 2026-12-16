@@ -1,0 +1,11 @@
+StorePath: /nix/store/4l3jwx2gfgl6h0wqg93mpjmy86ybqi5x-fuse-3.18.2-man
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.16.7/1kimzxbdl1xaibaw0c1y6dhmsc5d0zlxwfi033ikwvz9bmg57w82.nar.zst
+Compression: zstd
+FileHash: sha256:1kimzxbdl1xaibaw0c1y6dhmsc5d0zlxwfi033ikwvz9bmg57w82
+FileSize: 5728
+NarHash: sha256:1qw7x7rg0fzs21jzqbjllvb8mz11ipxsyidg5hd04s65vndvfpqm
+NarSize: 6704
+References: 
+Deriver: y3kjqhlz5k000mi1miav8ykfh22s2xz6-fuse-3.18.2.drv
+Sig: cache.nixos.org-1:F5DurjOgxDWpYLScBtSPH9FB78Y5SG7r1jx8rCK9R3RRdYNlPo3Ybes3GT4W3sERsdLRc/lXR5qLbmI9+ticCA==
+Sig: rime-cache-1:flLbaY/pJa7w4eUmxSqXAruP5a3YCFiMaVbPFD0aAcxEazoyABxsN6b6cIySY8zZWSyhtng7gz5/LmxqEhaBBg==

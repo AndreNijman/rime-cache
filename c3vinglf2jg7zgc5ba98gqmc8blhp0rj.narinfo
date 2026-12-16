@@ -1,0 +1,11 @@
+StorePath: /nix/store/c3vinglf2jg7zgc5ba98gqmc8blhp0rj-gnome-weather-50.0
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.16.7/1siskjgni631f8l72rhqsmzkh77iqxrdcxvccs4lbws4xrqpb05b.nar.zst
+Compression: zstd
+FileHash: sha256:1siskjgni631f8l72rhqsmzkh77iqxrdcxvccs4lbws4xrqpb05b
+FileSize: 157369
+NarHash: sha256:13g4ilx7q5c5lpwh8lisj8hsl6bif09ygka0222mlvfzjfgbx4az
+NarSize: 896576
+References: 1fqcpq96cla2k9kla0wsb6981mk2vi83-gjs-1.88.1 3gdxgh5iwmq74h029jy6kzdxnbrkvlrq-libgweather-4.6.0 3sm6476r2i5ixh3h7zxj66jx21ah0hm0-gtk4-4.22.4 4bg2r9rbk52d8dk5zg6v610hq1z3ws9k-graphene-1.10.8 65khvcs7vbw9xgaydwlxizafgpvl7iga-gdk-pixbuf-2.44.8 c3vinglf2jg7zgc5ba98gqmc8blhp0rj-gnome-weather-50.0 cwaxgdj59phlv6hc6rfqfd7m3hdxvjly-gsettings-desktop-schemas-50.1 ddqbzpn77xmi900rj1a7wy8b5lbwm4ay-glib-2.88.3 gxl09ffg0qp3css2akwcwcy482cz0j49-gobject-introspection-wrapped-1.86.0 hpj1833w18rih4aaaykq4s0r27jq7zlz-dconf-0.49.0-lib jqnfzzf0qdgyivk9spg0kkisqhsrfgg9-geoclue-2.8.2 ki2kvwrf412v6dpvawn981qkljgkp6zz-pango-1.57.1 pqyiidz5mi73wv5f91d48s9plcqyj5bz-glibc-2.44-57 syv19karrbalakm5vi27n22d94dazn1k-glib-networking-2.80.1 vk1sjjryqz8k7d6q4fw2hfbfn0lz6vpc-librsvg-2.62.3 vm108gw2xqwl2yq0cfkpva3n8mlafphm-libadwaita-1.9.3 vsvwra9379l4jk7qgrza5ng36g720z6n-gobject-introspection-1.86.0 wny32h9l38jf8qw8rhhjfak9zbcgwkym-harfbuzz-14.5.1
+Deriver: rjmg2vxmxjc1jlb0ng1nr8qa24wbbq0j-gnome-weather-50.0.drv
+Sig: cache.nixos.org-1:QKyTK8m27Dcr3FouncXwy+KveYWRs2YfAOH2GcJhlsZBI6DKVLT21RVZrhaQ0b58cDJBuKtrItgSiQdE+JIhCg==
+Sig: rime-cache-1:q4g7lK0tdTQZw//9Bg8cXiYvoqEgySnFKKYSQW2nq3mFonn8qZySwxUdD51YBRC2GFJDgEVKNrJ+u8KBJ+8wBw==

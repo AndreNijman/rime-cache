@@ -1,0 +1,10 @@
+StorePath: /nix/store/gx1795sc64cqa6s8yk3rzjk2y6dk0465-set-environment
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.16.7/0lf19w19zq0a06695rl2ll97k40vr51a5l32vy7mhyhsdw82m4yz.nar.zst
+Compression: zstd
+FileHash: sha256:0lf19w19zq0a06695rl2ll97k40vr51a5l32vy7mhyhsdw82m4yz
+FileSize: 2512
+NarHash: sha256:01pqqm0vh770h2a37ifwxi00g22wdd67bbpj294miym7mgm9xk1z
+NarSize: 10936
+References: 5q342zn8yz8qcjgd0j4b5mqdp1gjybb5-cups-progs 747ylyn8a9xd06ylfvrvyfsdzw91cgrv-lessconfig fi0v09nrp28dlwlix11jx769ngpl8mqy-gnome-gsettings-overrides ghnpw9rvjiz7iski1gl7ifmkrvf8pkrx-xkeyboard-config-2.48 h7pjc6hixicwvkic4d37w2scw4r8mhy6-gvfs-1.60.3 hpj1833w18rih4aaaykq4s0r27jq7zlz-dconf-0.49.0-lib jv9nrv0cy2s9wgdfph0f1xaah0924a6k-gnome-mimeapps m5mgrclpxyac59bwkamsdncpy36frvzr-frameworkintegration-6.31.0 s3ivlmh6wp66b1iykf5hj32wxhhlc22m-gdk-pixbuf-loaders.cache sjma126aiwymczgpy3bw8m9h0vgik862-desktops syv19karrbalakm5vi27n22d94dazn1k-glib-networking-2.80.1 vw9svxskm66mjzngq1m57ah55fydgh7q-fcitx5-with-addons-5.1.23 yac1ac0plrwa0lcy5sxiy80ibz72815q-system-path ylsggr9z4f5xd69zgck2wvlpr2nhrpjp-gnome-shell-50.4 yxf4v180gzl6zzpp67wlkqa85bq7lml4-rime-gaming-wrapped zbld0ink4c14n8q5zs0ibz305a66gvjj-rime-gaming-switch
+Deriver: ns7yjsra5mh6dxawdnb36f7yw51c1c2a-set-environment.drv
+Sig: rime-cache-1:WWaSShtK2hL7hgtwLZ401AlgzKfEnrI8gVHQ96t74OAiIUeAwo6kO6o2CUYlztvP/wOCqr7XiwNCH2qZR3mpCQ==
