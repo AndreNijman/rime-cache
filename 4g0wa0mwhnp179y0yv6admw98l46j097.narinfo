@@ -1,0 +1,10 @@
+StorePath: /nix/store/4g0wa0mwhnp179y0yv6admw98l46j097-desktops
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.19/0i07d2f139y4bl7qywpl606mqx1z2b3xcifhrx2f7dr6z0vb69j7.nar.zst
+Compression: zstd
+FileHash: sha256:0i07d2f139y4bl7qywpl606mqx1z2b3xcifhrx2f7dr6z0vb69j7
+FileSize: 341
+NarHash: sha256:0v1zbgkxffdsjcsyiziw1j1ykm6bbcs4m38imcr925h2ydxnp67i
+NarSize: 2120
+References: 1x6igzvyi6q0qik00dzzqzmrwryrd449-rime-cosmic-session ggiaxrswdn2jagyqbzj8dl3yq21dvpwz-rime-sessions
+Deriver: rmvg1j5fbwgb3kx6vvz1ild8a94mgnq8-desktops.drv
+Sig: rime-cache-1:TQ4kCbAW5EtnseB7Uky5YDN2OVU/0bRNsYDilmfGRe+xCG80GZdkHRpj5COgbM8c0qxGD11o9Yu9aHNyus9NCw==
