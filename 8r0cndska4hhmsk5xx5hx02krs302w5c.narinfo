@@ -1,0 +1,10 @@
+StorePath: /nix/store/8r0cndska4hhmsk5xx5hx02krs302w5c-steam-run-1.0.0.87-bwrap
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.19.3/1qs7ccbp67ipssy32994crhwkpp9szss41vm8y8z1rzyyyjirv12.nar.zst
+Compression: zstd
+FileHash: sha256:1qs7ccbp67ipssy32994crhwkpp9szss41vm8y8z1rzyyyjirv12
+FileSize: 2397
+NarHash: sha256:060mdlnjmpcijmlpyjdlic6hkywsp82hah969s4bqmlrq8drq8a0
+NarSize: 6216
+References: cb987zkxvsv0490753ilrvn5yk7ylgxi-coreutils-9.12 gyifmfagqiwv2vv9xw2skjl63xc2chvg-container-init hmfvlnm2c45kxyzn81yifaf9c8ig4np7-steam-run-1.0.0.87-init i7iyqjv5kx2s1lx6fwa5ksfydv7xmvcs-glibc-2.44-57 mvj6y8k3xs35cj7kq937xi44q4hl3r93-bubblewrap-0.12.0 nnm9gdr70ihc6zc9298mzz8jpcgaciql-bash-5.3p20 pqyiidz5mi73wv5f91d48s9plcqyj5bz-glibc-2.44-57 vhx7nl3qbncb1z11gpf4ivdb4x5crp8g-steam-run-1.0.0.87-fhsenv-rootfs
+Deriver: 98c3lnb460sq641wlfiz91wrfc3w5iqa-steam-run-1.0.0.87-bwrap.drv
+Sig: rime-cache-1:XRKnFN09GYOiFPBxm0z8GtzCkqpRM2OLVHcWhLDg88TaSzM6rNDT9CySr/fhiPMIjqkluE3VFLb2UdzARPgcDA==

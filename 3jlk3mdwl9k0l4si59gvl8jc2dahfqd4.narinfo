@@ -1,0 +1,11 @@
+StorePath: /nix/store/3jlk3mdwl9k0l4si59gvl8jc2dahfqd4-security-wrapper-sudoedit-x86_64-unknown-linux-musl
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.19.3/19mg3r3m1xpn5qn4i6njlq7amn4x80ik5prqc61m7barqirc05cb.nar.zst
+Compression: zstd
+FileHash: sha256:19mg3r3m1xpn5qn4i6njlq7amn4x80ik5prqc61m7barqirc05cb
+FileSize: 32726
+NarHash: sha256:0ndm2c07r8yjbvp9c2c1lf1kxw3scz1zq62j0lfsmsf3g93jw2w8
+NarSize: 71592
+References: 1x9bnv0f62nxm35z64lcgx13n36ds230-sudo-1.9.17p2 jgjc8i2apilfajwd2xah9b8w5p34p62y-linux-headers-static-7.2
+Deriver: 1z7942rixcd0nzap67jq5pwzf668r4vm-security-wrapper-sudoedit-x86_64-unknown-linux-musl.drv
+Sig: cache.nixos.org-1:i3C21LQCdpn31drHKZey1JqbGbmudIO5cz2CJjNp47XCcSbzHjd5mhxkzJZV7z0usQWQQeepIjzfBfxWpKxmDA==
+Sig: rime-cache-1:Qq1h+A8Kkj0eLp+Y20HxXYIfJCqWuESL3tFIaSu3sbg57ojMntAdtveWXp1egBn/H8T0a6oClquwOhC/AaCRCw==
