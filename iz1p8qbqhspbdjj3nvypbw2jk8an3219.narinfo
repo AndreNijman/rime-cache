@@ -1,0 +1,10 @@
+StorePath: /nix/store/iz1p8qbqhspbdjj3nvypbw2jk8an3219-nixos-tmpfiles.d
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.18/1zd2zdxg5as6aa1fsl6mqsdcpfkm02d6ji5sj9wx92jybyml08hm.nar.zst
+Compression: zstd
+FileHash: sha256:1zd2zdxg5as6aa1fsl6mqsdcpfkm02d6ji5sj9wx92jybyml08hm
+FileSize: 1318
+NarHash: sha256:1x46l9kpy5vrmx17hhcf0k64mfsair90pk0pg4xbl8cb57w92mrm
+NarSize: 4464
+References: 0b0k5k5xwbjyxpcizjh5mvvdq6x2kaz5-qemu-ovmf-metadata 9nfm78vr4cq515r84k5ymyhp6aqnwm61-locale.conf g48pk3g39jqkmwgn427whayss88bqv8s-vhost-user gkkcnl1k4q8n54xhx3a2xy3x5cjc464h-vconsole.conf mkx34clkqm7mqfv3yr7cg9zc5v1b2n4a-appimage-run-0 mpfwpv3azvq5gh2drrl4shcgla866k30-fwupd-efi-1.9 p833a42dmz0f84zdhnv185w9xdszy16g-rime-libexec-0.1.0 qw8qma7058vny0qfff7dlnh23ks9xn6z-nix-ld-2.0.7
+Deriver: fc21kwmyifzyjp5bxf0c3vfk05zswcs8-nixos-tmpfiles.d.drv
+Sig: rime-cache-1:7WJwIMTG215Rgz+EkeUv+U7nfPuqOCmTrBoY6eTigQ841TL9qAugmybLfUTtfgyj2V0Kqsrc8Yp3CdMUSY0pAQ==
