@@ -1,0 +1,10 @@
+StorePath: /nix/store/9c6b72fvnihmsb7mc75amiy9sfdc8s9p-unit-rime-guest-session-.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.20.2/13m74hjsbq0746pgfkjf9zw7ryyyizsrxqk9qfg8mrgck0wscq8a.nar.zst
+Compression: zstd
+FileHash: sha256:13m74hjsbq0746pgfkjf9zw7ryyyizsrxqk9qfg8mrgck0wscq8a
+FileSize: 859
+NarHash: sha256:0ba6s4l7yggwwib7ykg4pprf8px0m97a8jh91i53adx2z8d2iz6h
+NarSize: 1928
+References: 6qqq5prql4952z0wfm5ymjfr7cx4ab7z-systemd-262 99v13ig4382mngi6ggf0csqi7rfa04j5-findutils-4.11.0 9wc73n5izv0m7ppjbibi4hbr68rba1lj-gnused-4.10 c3f45pxlb81gzz4w1nym7lpznfypva7s-gnugrep-3.12 cb987zkxvsv0490753ilrvn5yk7ylgxi-coreutils-9.12 d6gd8ln3ky9ahvm5bxf54r8ihjd8x1p7-glibc-locales-2.44-57 fsrw69w5mx838p7xydbdvywhwl6wnbjw-tzdata-2026e j9lxsfh4ri1crsw86bg4m0w21jjypnf4-rime-libexec-0.1.0
+Deriver: r368zc2p4z8cxrh7nh5x80gry007cabv-unit-rime-guest-session-.service.drv
+Sig: rime-cache-1:bpnBnvKgAfcI8a0/VloKE4RNAloicAzNmxv3dasstcApUcbCQYwzKf6g2lwCIzFhY8gB1T7rtbnZ5LMU76baAQ==

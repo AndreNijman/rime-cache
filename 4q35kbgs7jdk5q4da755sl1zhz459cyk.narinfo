@@ -1,0 +1,11 @@
+StorePath: /nix/store/4q35kbgs7jdk5q4da755sl1zhz459cyk-linux-firmware-20261019-zstd
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.20.2/16zsifg35k1761iz2nv4d4q4kay7fw9gq98ajd6w0f4bhfs8zb0v.nar.zst
+Compression: zstd
+FileHash: sha256:16zsifg35k1761iz2nv4d4q4kay7fw9gq98ajd6w0f4bhfs8zb0v
+FileSize: 853278733
+NarHash: sha256:0ww647a1n8805rcz2f276j7aw3swsyabqv70kcprddb5alkgjlz7
+NarSize: 865329000
+References: 
+Deriver: 6li2wnvw545g6gw49vc7qpb5zwc47ikz-linux-firmware-20261019-zstd.drv
+Sig: cache.nixos.org-1:6K9wPMdOuzQU/0GUd7wFR3B0BRO8NUvAOZ1cNglchKV03RkgdQJEWhN6Xcvjnw+FuVrX6N/yf5P/ME8pwqnhBQ==
+Sig: rime-cache-1:oEiyC5Xns1Vq+QkIz2r3ybqQ2Rgnd6pEY/UkOGSfUvykwlEiyYbCDlV7ofRDNwgJV7he61TYCMqB6UECnG9kCw==

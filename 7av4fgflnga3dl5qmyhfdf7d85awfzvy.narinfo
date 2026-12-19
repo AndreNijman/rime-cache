@@ -1,0 +1,10 @@
+StorePath: /nix/store/7av4fgflnga3dl5qmyhfdf7d85awfzvy-unit-systemd-tmpfiles-resetup.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.20.2/1625npd4qjras8jdn6a0z9lx1palfwjmx2k8b76x7x3ywjiqf6r0.nar.zst
+Compression: zstd
+FileHash: sha256:1625npd4qjras8jdn6a0z9lx1palfwjmx2k8b76x7x3ywjiqf6r0
+FileSize: 857
+NarHash: sha256:1kv242a5csib0iw9b26gm4mkwbwxi0c8finfvawyj6y2dj4f0fdb
+NarSize: 1848
+References: 6qqq5prql4952z0wfm5ymjfr7cx4ab7z-systemd-262 99v13ig4382mngi6ggf0csqi7rfa04j5-findutils-4.11.0 9wc73n5izv0m7ppjbibi4hbr68rba1lj-gnused-4.10 c3f45pxlb81gzz4w1nym7lpznfypva7s-gnugrep-3.12 cb987zkxvsv0490753ilrvn5yk7ylgxi-coreutils-9.12 d6gd8ln3ky9ahvm5bxf54r8ihjd8x1p7-glibc-locales-2.44-57 fsrw69w5mx838p7xydbdvywhwl6wnbjw-tzdata-2026e kxjarslqwrillv04072iicigpk6avzkn-X-Restart-Triggers-systemd-tmpfiles-resetup
+Deriver: rnmh30ysc0myzbi7fmb54s09dakrig1r-unit-systemd-tmpfiles-resetup.service.drv
+Sig: rime-cache-1:S+K+6DyaLTkVsrtu0yH8QGhC2s/zUzC3a9bkVDKImUmyuSC9Tgg8tFshY/LuRqHGGz7BcJWQi0vbJkB9p43oCQ==
