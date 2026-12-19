@@ -1,0 +1,11 @@
+StorePath: /nix/store/1czk0mzmxhn6437zm6gf2naly8gf3l6k-bash-interactive-5.3p20-info
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.19.11/1v1w3msh6lslygyqnphyfcg3kbclm0mxayjqa8m9brl2rhxynqsj.nar.zst
+Compression: zstd
+FileHash: sha256:1v1w3msh6lslygyqnphyfcg3kbclm0mxayjqa8m9brl2rhxynqsj
+FileSize: 137624
+NarHash: sha256:167b9gh9s6p9hdbfbnx4zgg7jckmyr7lgdgbmya6kvyqkk5p2hlx
+NarSize: 640520
+References: 
+Deriver: hzh6av78k0c8nylbgbbjw2fb5awlz2ym-bash-interactive-5.3p20.drv
+Sig: cache.nixos.org-1:+zgAcqsbhefCXxq3UglXqnXb/sMI7CwFCiPq22MkOJSwUfsHpE2OGKZi001fOpokJqQ7gXi2H41ABqoYBsZ9BQ==
+Sig: rime-cache-1:QCD1/LTx43wVdpPZPqkBCVTsmIhFf4g/C44ddceGiq26bRnISSDlCcP01gNRGgiVV1j5qis2/7QgCqOo7CxVAA==

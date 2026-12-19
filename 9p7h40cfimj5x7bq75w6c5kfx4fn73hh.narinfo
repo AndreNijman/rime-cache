@@ -1,0 +1,10 @@
+StorePath: /nix/store/9p7h40cfimj5x7bq75w6c5kfx4fn73hh-rime-qt6ct-repair
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.19.11/1q5b5q1slpc5vxyk7g5mhnyghz3jfkj39h8187fmj82fiqqjjyry.nar.zst
+Compression: zstd
+FileHash: sha256:1q5b5q1slpc5vxyk7g5mhnyghz3jfkj39h8187fmj82fiqqjjyry
+FileSize: 792
+NarHash: sha256:0jg3hpc2kvilnbb4gi887l2v9q42y3s8i42vjgizvw0i64jn153s
+NarSize: 1504
+References: 2lgg8jqyzjp60svh7kmp39kqwnig31p2-util-linux-2.42.4-bin 8v577npald6wiww2r84gc9fbf16z53cw-qt6ct.conf-before-rename nnm9gdr70ihc6zc9298mzz8jpcgaciql-bash-5.3p20 nzsflqrk0zdljly9jhx82l784hl5rmc4-diffutils-3.12 z9nxhlm49jcv3s3m7cq6rkixv1ra2m0l-qt6ct.conf
+Deriver: 1iajjl4sczd6gkcl7zv05354j3j4gq6j-rime-qt6ct-repair.drv
+Sig: rime-cache-1:q8E29zAzrngPOnnuGEV5aMM2hIn7ktvT4rE+8nHDk88DfoQnFCpZgSs8hVMYUE8z5H+dffL2ugqyLfz0ehi6Dw==
