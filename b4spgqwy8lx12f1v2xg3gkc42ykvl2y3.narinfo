@@ -1,0 +1,10 @@
+StorePath: /nix/store/b4spgqwy8lx12f1v2xg3gkc42ykvl2y3-etc-modprobe.d-firmware.conf
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.20/0jjps22zzbrqvqjq426xg1s5fzkh5kysf3jz4p1jjhhsq8kc889v.nar.zst
+Compression: zstd
+FileHash: sha256:0jjps22zzbrqvqjq426xg1s5fzkh5kysf3jz4p1jjhhsq8kc889v
+FileSize: 150
+NarHash: sha256:0q2y6cmga8pgndik6iamq4zbgycs9k8141avw0vkk7sr1l72fvx1
+NarSize: 208
+References: 04jz80jz6kdrxyxadsg7rr5y190x1dq8-firmware
+Deriver: bl22v0qhmyd5pzjj4bz1b17py91q2k6l-etc-modprobe.d-firmware.conf.drv
+Sig: rime-cache-1:SZtguzMWXM4Sz+LHFWeQ7C9RMq5u3AyCFpryEsJmNLXnPRNd35n8BVJTF1f6HwAwWuKCEfdjFDgs/B5fUxnKBQ==

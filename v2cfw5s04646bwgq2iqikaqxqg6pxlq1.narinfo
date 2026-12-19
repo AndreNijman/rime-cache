@@ -1,0 +1,10 @@
+StorePath: /nix/store/v2cfw5s04646bwgq2iqikaqxqg6pxlq1-ublue-kernel-signing-cert-0.8
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.20/08spfn5cfn1y72ykcjqdzvaravhwymg25mn5hirjpn2k55fkmrsw.nar.zst
+Compression: zstd
+FileHash: sha256:08spfn5cfn1y72ykcjqdzvaravhwymg25mn5hirjpn2k55fkmrsw
+FileSize: 1462
+NarHash: sha256:09hw7k8jv9sfqnwyr2gmnvbm998rlxvzwj7g2ansyfvna1sqyrdv
+NarSize: 2112
+References: 
+Deriver: rjnilfbny958zisjv57yc2qxrpqh6n9f-ublue-kernel-signing-cert-0.8.drv
+Sig: rime-cache-1:uQ4DPzOUF9VwAFd4gxrHNeAMbBODnh++kfmG8yFfeQ3kyGYXiVOU5n46DpfqQ/9iV3Xll3V0+BQwIIwBQkIdDw==

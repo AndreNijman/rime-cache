@@ -1,0 +1,10 @@
+StorePath: /nix/store/kqxd6nq1df2aa5qx4nspgif34arvy874-unit-easyanticheat_eos.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.20/06011nkxr7q605izz5s4820w5v5qblnhncm4d945g2pk9zwx6nxl.nar.zst
+Compression: zstd
+FileHash: sha256:06011nkxr7q605izz5s4820w5v5qblnhncm4d945g2pk9zwx6nxl
+FileSize: 719
+NarHash: sha256:12aljfz8ib0nlj9n4b959wknq19g3qd683r6my3rs5sqzwgm9d0y
+NarSize: 1536
+References: 6qqq5prql4952z0wfm5ymjfr7cx4ab7z-systemd-262 99v13ig4382mngi6ggf0csqi7rfa04j5-findutils-4.11.0 9wc73n5izv0m7ppjbibi4hbr68rba1lj-gnused-4.10 c3f45pxlb81gzz4w1nym7lpznfypva7s-gnugrep-3.12 cb987zkxvsv0490753ilrvn5yk7ylgxi-coreutils-9.12 d6gd8ln3ky9ahvm5bxf54r8ihjd8x1p7-glibc-locales-2.44-57 fsrw69w5mx838p7xydbdvywhwl6wnbjw-tzdata-2026e
+Deriver: 98r8ahxrxhj1slm358fbvidlcl33vs10-unit-easyanticheat_eos.service.drv
+Sig: rime-cache-1:rrs9yPIKJ2AwqO0FtYbMkW67htXVZXTcLTzPaMDpwR787msm/USzxSa4R3WJI0q8f+ocftt7KIuEUAlZkYniBQ==

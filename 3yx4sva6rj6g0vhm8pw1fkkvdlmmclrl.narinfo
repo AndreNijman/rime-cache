@@ -1,0 +1,10 @@
+StorePath: /nix/store/3yx4sva6rj6g0vhm8pw1fkkvdlmmclrl-rime-boot-install-hook
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.20/0hr7hgxsp86pgbisz9kd6cj8bp1sbc23kr0ydpyzhar497ilqprb.nar.zst
+Compression: zstd
+FileHash: sha256:0hr7hgxsp86pgbisz9kd6cj8bp1sbc23kr0ydpyzhar497ilqprb
+FileSize: 253
+NarHash: sha256:1hxar20gjy2az0cvcp8w6jwxbpgkky5srmali4xpkah72wb6whdz
+NarSize: 368
+References: 49bk5w6swjqqmvx6gkiv94g47pwmjz3d-rime-boot-1 4lfyr6iv7nlyv1ybfa0zp8hyyhgi25vp-rime-boot.json nnm9gdr70ihc6zc9298mzz8jpcgaciql-bash-5.3p20
+Deriver: sp7qlhyb3ajzgaakr98niq3n0s20w613-rime-boot-install-hook.drv
+Sig: rime-cache-1:pPQZFgYkCH+gLKcn1NUF73uINSXUSNUPvmYUnBNfIjZhnn4STh4k1Y0VstgIF1KCdxNRJfkRQIIsKlit3TzBAA==

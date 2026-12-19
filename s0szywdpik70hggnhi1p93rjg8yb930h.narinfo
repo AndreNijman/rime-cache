@@ -1,0 +1,10 @@
+StorePath: /nix/store/s0szywdpik70hggnhi1p93rjg8yb930h-graphics-driver.conf
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.20-part2/1s617p3i61apxf0bq70xa7f7qcb94ymh9i9xsdifl24xblzr62w1.nar.zst
+Compression: zstd
+FileHash: sha256:1s617p3i61apxf0bq70xa7f7qcb94ymh9i9xsdifl24xblzr62w1
+FileSize: 269
+NarHash: sha256:0i09mg80g4fi3k7dy7nldi9ng8bsk9z7aklvblc3ial3gaz6m1s4
+NarSize: 856
+References: g7f5fcr7yijym0nx573jwnx6p4rg2v2a-graphics-drivers-32bit nnyki3qy91l3vfrkm8s4aknpv1hn3xrx-graphics-drivers
+Deriver: hz45q6rfmxyln9pa2rhxwpyygdjrcdcd-graphics-driver.conf.drv
+Sig: rime-cache-1:tG1omQXA9IfdipYFwulI5Xjp+LCV0FDiIwGFmGUInUzk+OC/bJDO9M1cXhR8CxN/e0yz+YQRTmnh5UUUHwBsAA==

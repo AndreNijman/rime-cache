@@ -1,0 +1,10 @@
+StorePath: /nix/store/akh1dhjl0h73x4bkcv6bs74yskjl0b09-X-Restart-Triggers-systemd-modules-load
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.20/0crjj6cspna4sfh2lwf3wqlmcss51g84l6nc3s1b1ih9mndbrfac.nar.zst
+Compression: zstd
+FileHash: sha256:0crjj6cspna4sfh2lwf3wqlmcss51g84l6nc3s1b1ih9mndbrfac
+FileSize: 124
+NarHash: sha256:1bjaipkm6pg8sjmbjyfy30a4pnpi6q7236mrbfmqch3fd2sw14ri
+NarSize: 168
+References: p3x2kynlfhxvy4srv73xxshzaz6gv4j0-nixos.conf
+Deriver: nrjivdi2riq5jgc70x3smazm7jpszigd-X-Restart-Triggers-systemd-modules-load.drv
+Sig: rime-cache-1:T6A/UPmpWMYVleGM825I6nHfIorIFveA/1MlaxWiRCI9/bGmm6rZL+MRHtN8kC9Ya8NwbXKj8IXp46LywXqNDg==

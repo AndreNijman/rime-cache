@@ -1,0 +1,10 @@
+StorePath: /nix/store/lmv081nxa4hl17g0acg2k5qrg2iz32xs-snmp.conf
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.20/0z9hvrzsclhjvs556kg1yc5wd4sz9fd1r504l8q33d20zihj7zv3.nar.zst
+Compression: zstd
+FileHash: sha256:0z9hvrzsclhjvs556kg1yc5wd4sz9fd1r504l8q33d20zihj7zv3
+FileSize: 157
+NarHash: sha256:0b2jcs9k2lj0kjdcmdbqlwcbrz07adf0blzfkfmk4w3qap4klid1
+NarSize: 640
+References: 
+Deriver: a0qx4yldlxy5x9r6dqdp3indx955jmyh-snmp.conf.drv
+Sig: rime-cache-1:PjOkJO6bp5B0xvZLe8RgUUl88ENpRq2qVqkIVee4GMpZKnNAxb3u4ivM5vRN/gPZmr85eDKtxBLuJKUxpMg/Aw==

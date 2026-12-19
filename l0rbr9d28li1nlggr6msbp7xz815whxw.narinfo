@@ -1,0 +1,10 @@
+StorePath: /nix/store/l0rbr9d28li1nlggr6msbp7xz815whxw-unit-rime-secureboot-key.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.20/09qx8jlgwvzm1c4nqzr8rjmx9s6wjjd6a5id462sbp3qjqwvjf7l.nar.zst
+Compression: zstd
+FileHash: sha256:09qx8jlgwvzm1c4nqzr8rjmx9s6wjjd6a5id462sbp3qjqwvjf7l
+FileSize: 646
+NarHash: sha256:0b2385cazbay38rb4gmqn37cprr0wp25nf1av5shkywzcw5606b3
+NarSize: 1368
+References: 6qqq5prql4952z0wfm5ymjfr7cx4ab7z-systemd-262 99v13ig4382mngi6ggf0csqi7rfa04j5-findutils-4.11.0 9wc73n5izv0m7ppjbibi4hbr68rba1lj-gnused-4.10 c3f45pxlb81gzz4w1nym7lpznfypva7s-gnugrep-3.12 cb987zkxvsv0490753ilrvn5yk7ylgxi-coreutils-9.12 d6gd8ln3ky9ahvm5bxf54r8ihjd8x1p7-glibc-locales-2.44-57 fsrw69w5mx838p7xydbdvywhwl6wnbjw-tzdata-2026e jygp7wi9yg5dhk22jz28y171m2nfry35-rime-boot-install-hook
+Deriver: dwd3ny1qbnahk65qlf7khw9hnghyp8j0-unit-rime-secureboot-key.service.drv
+Sig: rime-cache-1:Ex/HIAKGcEhO2EEBZM3Ds1Ox7Gxdnsj/POUShfBFeS6bZjy9GRBMCYWayc25TqBzNpgu5Kcgjq6q3aEmh5vzAA==

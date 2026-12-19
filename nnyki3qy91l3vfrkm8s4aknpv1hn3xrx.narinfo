@@ -1,0 +1,10 @@
+StorePath: /nix/store/nnyki3qy91l3vfrkm8s4aknpv1hn3xrx-graphics-drivers
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.20/0xaxasq9qf0ndyilc5pdp6q8l2hvz4r92rgkjr4fx0yfiipzwmsj.nar.zst
+Compression: zstd
+FileHash: sha256:0xaxasq9qf0ndyilc5pdp6q8l2hvz4r92rgkjr4fx0yfiipzwmsj
+FileSize: 3366
+NarHash: sha256:04wn9y49r1hhrkjjximc4l3b1a9v9r0pn2gn5lgfcc3rlw21c4lj
+NarSize: 70512
+References: 2r9kp05jziw71qd8ah4sbqdxkwfzw8lp-nvidia-egl-external-platforms j6846pd6a2i4bx16wcdn571sq7jznr71-mesa-26.2.6 mpj033dw97fnxbgpyc9i99939w2mh34i-nvidia-x11-620.85.02 pwsf6z8pfi0w2bbj7mll7n93kb1l1fyd-nvidia-vaapi-driver-0.0.18
+Deriver: sbip7fzwgmidnaxj4x854g2hrkd5bf7q-graphics-drivers.drv
+Sig: rime-cache-1:TZZ6Ga3/10BdabqZxVomRlwN39Tnz+51YJ8fkqiNwsClDzSKEBA+TBvqNgB2CS8g4kPqifDqqmK3zRb/BGLgAA==
