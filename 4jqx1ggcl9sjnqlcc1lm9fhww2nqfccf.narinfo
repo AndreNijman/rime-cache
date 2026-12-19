@@ -1,0 +1,10 @@
+StorePath: /nix/store/4jqx1ggcl9sjnqlcc1lm9fhww2nqfccf-rime-boot
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.19.9/1y5l39adaqag9akzy01y72czbwh9skpncjgc7fv8faaqckhabsvx.nar.zst
+Compression: zstd
+FileHash: sha256:1y5l39adaqag9akzy01y72czbwh9skpncjgc7fv8faaqckhabsvx
+FileSize: 292
+NarHash: sha256:0ljd8rjswm1fh33fhgkfh2pyry3syggdnkdxw25yiwy25k5jqgfy
+NarSize: 704
+References: 4lfyr6iv7nlyv1ybfa0zp8hyyhgi25vp-rime-boot.json 9ayq6k3z5iirqx407i3m70k1ipx0k6nz-rime-boot-1 nnm9gdr70ihc6zc9298mzz8jpcgaciql-bash-5.3p20
+Deriver: fpjh9wfk4ww3hj9bk196kpmgba7lv6gm-rime-boot.drv
+Sig: rime-cache-1:yO8QDZE9EFRXGUs7eqWErqBIbK1Rq+mAWooE02C9CtTYuZBbjWC/spAd8gAQQeMBVzRNn2EsCP07J73qoMKwCA==

@@ -1,0 +1,11 @@
+StorePath: /nix/store/nxrn6y6j6228r3wav2md9ss7b2bz2jhn-sof-firmware-2025.12.2-zstd
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.19.9/1d29w6icks9mwz7njwbg4q239i50c65k6j115y67g18l16jnndsc.nar.zst
+Compression: zstd
+FileHash: sha256:1d29w6icks9mwz7njwbg4q239i50c65k6j115y67g18l16jnndsc
+FileSize: 8812291
+NarHash: sha256:161p062wbd3c9dww3j5b9ixll1mc54ix4na6x5g07xd6d6xwc0qi
+NarSize: 12656464
+References: 
+Deriver: 23cn5zni5b7q8sfcr2cj4p6f07cx72ik-sof-firmware-2025.12.2-zstd.drv
+Sig: cache.nixos.org-1:S3kfVB6R5mjEBTLWL0nvSI2H4nHeQU8IodZxEwmGkoOdVXYxtUEVyoVUrAJrjSpk443UZr88wUBzIPBV8MemAg==
+Sig: rime-cache-1:mSe5C3p6NgCg0xqXem4tsUIg56SXI7qe0FDTOADMgbBleamIVbcmy3G1Z4WnrhgirR2k/VoJcPSE81wlQ/HLAA==
