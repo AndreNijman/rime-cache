@@ -1,0 +1,10 @@
+StorePath: /nix/store/v9hldw4xa4lx22q2r67nyq4iib7sf85c-pam.d
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.19.10/1mzam5pp9vh9wnd0zjr0qcg9fj5hd6g58lld8lvzy1hx0f7sazrd.nar.zst
+Compression: zstd
+FileHash: sha256:1mzam5pp9vh9wnd0zjr0qcg9fj5hd6g58lld8lvzy1hx0f7sazrd
+FileSize: 1566
+NarHash: sha256:0w8b8nyhm5yw2zsk16k2f1qk82k3i6lifq938gk2d8c8p34inim5
+NarSize: 41736
+References: 18ykcs87zl2zxgdvjnl3zdzqcp7r2m44-linux-pam-1.7.2 4wy9fk548iap4kyh7s1fbl2vbacv4aby-rime-pam-env-empty.conf 6qqq5prql4952z0wfm5ymjfr7cx4ab7z-systemd-262 9i11m5vn82ll568c61zlz2pqc13rajyr-rime-libexec-0.1.0 9vs5zgw14lij8dr7ysvj3xd6abqhj8m6-gnome-keyring-50.0 hrrd7hvpwahm1glk19lwdznhpy2p1ja7-limits.conf jnzd79phi9hwp4fvm5na4hl8hczw53pa-util-linux-2.42.4-lastlog m1z9xgm68r2c74m3zl0bxhmwjc0w6kxf-rime-keyring-login pm0ahymxdlalvr7hvxidsqi8n3c9cjls-kwallet-pam-6.8.2 rj3h3pqmg4h9c9p9310far30hwpyk8ws-xauth-1.1.5
+Deriver: 9qh99drwgb75hx1q8pbdgafnwb4qbf9m-pam.d.drv
+Sig: rime-cache-1:yBcrG6QlBs4qjwNzE6C3Q3Sn9FynMBrnWJEa3kX0Gx6B5N/ay99F0pOc1tHSqEkihPgNtMINuzizg9BFzrwBCA==
