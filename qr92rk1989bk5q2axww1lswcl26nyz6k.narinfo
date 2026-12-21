@@ -1,0 +1,10 @@
+StorePath: /nix/store/qr92rk1989bk5q2axww1lswcl26nyz6k-unit-accounts-daemon.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.21/02ld67swydssy8aybra7i0z8mv6drfni3dym69ka63v2hs3r7xhr.nar.zst
+Compression: zstd
+FileHash: sha256:02ld67swydssy8aybra7i0z8mv6drfni3dym69ka63v2hs3r7xhr
+FileSize: 671
+NarHash: sha256:049w9kwpw17h44c7qb9z58spbmjliarll90652h3z42j09zd8l13
+NarSize: 1472
+References: 6qqq5prql4952z0wfm5ymjfr7cx4ab7z-systemd-262 99v13ig4382mngi6ggf0csqi7rfa04j5-findutils-4.11.0 9wc73n5izv0m7ppjbibi4hbr68rba1lj-gnused-4.10 c3f45pxlb81gzz4w1nym7lpznfypva7s-gnugrep-3.12 cb987zkxvsv0490753ilrvn5yk7ylgxi-coreutils-9.12 d6gd8ln3ky9ahvm5bxf54r8ihjd8x1p7-glibc-locales-2.44-57 fsrw69w5mx838p7xydbdvywhwl6wnbjw-tzdata-2026e mk9jx5q282ys5209738bw4g2xidj7cqa-system-path v7bmkdih6dp2v092s1is66v88c7xqp78-nss-mdns-0.15.1
+Deriver: ph1ww3679q19gny77m6a3zhwv2li7ibz-unit-accounts-daemon.service.drv
+Sig: rime-cache-1:aimsm6HN+LGrVL8HrK8wxIQygv5GlCnQivJaafdIUog8WEFC1yH7QmWORn9B6emXfoJG3HICOQGpTfiLB82ADQ==
