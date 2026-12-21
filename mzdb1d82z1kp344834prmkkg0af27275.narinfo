@@ -1,0 +1,10 @@
+StorePath: /nix/store/mzdb1d82z1kp344834prmkkg0af27275-unit-rime-migrate-resync.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.21.2-part2/1zg8v3bbz8alhv6vncq9hbc8igvdia8w2i7lzwj8558k1w4qzqqh.nar.zst
+Compression: zstd
+FileHash: sha256:1zg8v3bbz8alhv6vncq9hbc8igvdia8w2i7lzwj8558k1w4qzqqh
+FileSize: 829
+NarHash: sha256:1scya59zihjvli42y8by14pq01a9s3za2wm8w8vaclwpwjzd90ra
+NarSize: 1832
+References: 6d3aizgzhyg6faa8f5dyry44iclpkiph-rime-bridge-0.1.0 6qqq5prql4952z0wfm5ymjfr7cx4ab7z-systemd-262 99v13ig4382mngi6ggf0csqi7rfa04j5-findutils-4.11.0 9wc73n5izv0m7ppjbibi4hbr68rba1lj-gnused-4.10 c3f45pxlb81gzz4w1nym7lpznfypva7s-gnugrep-3.12 cb987zkxvsv0490753ilrvn5yk7ylgxi-coreutils-9.12 d6gd8ln3ky9ahvm5bxf54r8ihjd8x1p7-glibc-locales-2.44-57 fsrw69w5mx838p7xydbdvywhwl6wnbjw-tzdata-2026e
+Deriver: 64b8y5fkazrj9v6ayx2drhdhrg3pp0zw-unit-rime-migrate-resync.service.drv
+Sig: rime-cache-1:8PjbS8CJhsmt8SBYIsjFXorNcOEFq1dUBuq8HKcpLOvyX/tjIm4tf4GfWGqWZgYiUF+xFHAg9CapyXCq3S/2Aw==

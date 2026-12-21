@@ -1,0 +1,10 @@
+StorePath: /nix/store/vgf96s78sq4nk7383gcicl3w519h0jdi-udev-path
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.21.2/0q4492c63klryf5qvjpp4fsjvkylbbkx971l2rn52g1kh7mxs2pf.nar.zst
+Compression: zstd
+FileHash: sha256:0q4492c63klryf5qvjpp4fsjvkylbbkx971l2rn52g1kh7mxs2pf
+FileSize: 5002
+NarHash: sha256:1pwyvpx35frw2jxwfv6fz8hkly6hck8grrbb7vwgi2a4dqlhllib
+NarSize: 137912
+References: 2lgg8jqyzjp60svh7kmp39kqwnig31p2-util-linux-2.42.4-bin 6qqq5prql4952z0wfm5ymjfr7cx4ab7z-systemd-262 9wc73n5izv0m7ppjbibi4hbr68rba1lj-gnused-4.10 c3f45pxlb81gzz4w1nym7lpznfypva7s-gnugrep-3.12 cb987zkxvsv0490753ilrvn5yk7ylgxi-coreutils-9.12
+Deriver: 1s4i654aksig78xsa3my715bpvrjbcam-udev-path.drv
+Sig: rime-cache-1:1soUvkglDi+18bwXh7v7x9pW8uK2wDVjjg9MeCY9VMXv+4/LtVKfDBDGhw9uTWFRphjdqnQGMK5Iv3u7BMfgAQ==
