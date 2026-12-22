@@ -1,0 +1,10 @@
+StorePath: /nix/store/arvhvg9p18h70r2rlb9kqjgd14z1x78n-pam.d
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.22.3/1mmfp183mwn3y9qrflv4ywm3562my7c23w94nphqiywm7vmvf554.nar.zst
+Compression: zstd
+FileHash: sha256:1mmfp183mwn3y9qrflv4ywm3562my7c23w94nphqiywm7vmvf554
+FileSize: 1526
+NarHash: sha256:08fd7x015n4pqhy97vkgh74vjzf50vrmwps0c4sb4dq4kz8fqd8v
+NarSize: 41424
+References: 0k4sc1qdgahablck81rh63g8v3j4rgl0-rime-libexec-0.1.0 18ykcs87zl2zxgdvjnl3zdzqcp7r2m44-linux-pam-1.7.2 4wy9fk548iap4kyh7s1fbl2vbacv4aby-rime-pam-env-empty.conf 6qqq5prql4952z0wfm5ymjfr7cx4ab7z-systemd-262 9vs5zgw14lij8dr7ysvj3xd6abqhj8m6-gnome-keyring-50.0 b2xkk91cb217w4jz3q9abwrhy0b7hghn-rime-keyring-login jnzd79phi9hwp4fvm5na4hl8hczw53pa-util-linux-2.42.4-lastlog pm0ahymxdlalvr7hvxidsqi8n3c9cjls-kwallet-pam-6.8.2 rj3h3pqmg4h9c9p9310far30hwpyk8ws-xauth-1.1.5 xzxhjpxg9drf28dspwh103idiawwykp2-limits.conf
+Deriver: lyf9pm4644fiavbdnj57y6cyiijp0jy2-pam.d.drv
+Sig: rime-cache-1:ooGwvQSvK2hDKDzu4p8PSyMF/vS82Li4kE0TJC+EoIAdwY7///sA6UipHYYNTd50IMFozrVSVd7yyv2Z+H76CA==
