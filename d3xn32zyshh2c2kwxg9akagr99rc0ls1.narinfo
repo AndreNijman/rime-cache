@@ -1,0 +1,10 @@
+StorePath: /nix/store/d3xn32zyshh2c2kwxg9akagr99rc0ls1-system-generators
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.22/1fa6r16fmv99h54ihhxywj4vskmz8srxsn6r6yy197yplzkhl0c7.nar.zst
+Compression: zstd
+FileHash: sha256:1fa6r16fmv99h54ihhxywj4vskmz8srxsn6r6yy197yplzkhl0c7
+FileSize: 376
+NarHash: sha256:0lnafdixdzdk9fhp5k1mmmbdav015k7km6ls015n0kwqph7qmyzy
+NarSize: 1296
+References: 3bfpbg6lf3wm1y8v9vx37jkm18jbhg8y-rime-rootfs-boot 55w48cr7iihfw70692fs95pf43jkc080-networkmanager-1.58.1 fvj3i3vwp3cqh5h0v15438z0bd0ab63d-zram-generator-1.2.1 i1cb3siw93m4mna6kqiclnijv7n7ahqh-rime-hostlayer-0.1.0
+Deriver: bv72sjkaq179j6dcgs6mhf2p86l1m15d-system-generators.drv
+Sig: rime-cache-1:VXC65afZ05ddnHkAueK/uvMiINKlguFkiuyE62t865otB6i5T+R9aW6+QhUj33JxzoELaL58aGWkLaODpy0UBA==

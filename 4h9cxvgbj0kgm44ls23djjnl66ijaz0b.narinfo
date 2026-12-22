@@ -1,0 +1,10 @@
+StorePath: /nix/store/4h9cxvgbj0kgm44ls23djjnl66ijaz0b-tmpfiles.d
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.22/087hgk790km68jlqvssb3v3l2vz3lj735zhd3i0mckzdwmd5gbh3.nar.zst
+Compression: zstd
+FileHash: sha256:087hgk790km68jlqvssb3v3l2vz3lj735zhd3i0mckzdwmd5gbh3
+FileSize: 800
+NarHash: sha256:0kbgx1a8dwp0srkzcr5im1d8v1xdfh99i71h6v9a6p91sfr584f5
+NarSize: 5896
+References: 6qqq5prql4952z0wfm5ymjfr7cx4ab7z-systemd-262 aix8y5yhlikyf3jzrc6x8kpfc34dpqdf-nixos-tmpfiles.d f2ifdvrrk5qpfq18jjhl8kdbffp9f702-lvm2-2.03.41 i5wkbba32h27mzpzr7pl092xgdnw6dw0-networkmanager.conf iq6vp4hks9awb382yvi149znrbkckx1r-graphics-driver.conf jnzd79phi9hwp4fvm5na4hl8hczw53pa-util-linux-2.42.4-lastlog rzdzcgwmajd9nq6cm1ghclyvm2zsw4qs-ssh-root-provision.conf x2sqs6a5mmy8pgrpf204n7xpm706d4n1-flatpak-1.18.4 za1xbc473dx1931i13cdphmr8nkjcl4w-nix-2.34.9
+Deriver: mi3aaaynx79zwhz558i4r2lahc2zyi34-tmpfiles.d.drv
+Sig: rime-cache-1:vw+cmbX2dhb8W37r/4x9I1LVtVTp/HDl2m1TN2wdHtCVC2PA3jLBvGCUe40kNqoR3mbsgSA8gtxyTGb2XCqyAQ==

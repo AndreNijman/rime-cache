@@ -1,0 +1,11 @@
+StorePath: /nix/store/a38b23fzz9429a0j4pkqmdzkr2cj46xx-strace-7.3
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.22-part2/1wbmwj82dhcafbdvmlfsx2i2bhd7xaqalg3i3c05ii9r1vi86wc0.nar.zst
+Compression: zstd
+FileHash: sha256:1wbmwj82dhcafbdvmlfsx2i2bhd7xaqalg3i3c05ii9r1vi86wc0
+FileSize: 580724
+NarHash: sha256:1kj5bn58fmjm8vc6nyr2hcc387nsc3wy7w490lq4zjvn0zq205nl
+NarSize: 2340584
+References: bvfkqam1y3zmsb3k41iml0zwx13sknjl-elfutils-0.195 nnm9gdr70ihc6zc9298mzz8jpcgaciql-bash-5.3p20 pqyiidz5mi73wv5f91d48s9plcqyj5bz-glibc-2.44-57
+Deriver: qp1q46qqsmsrzgzv56ggil2l3w97yvac-strace-7.3.drv
+Sig: cache.nixos.org-1:ByxJqGGuaCRUfXE9BUXzkNFZsbgzsMuv596CO4goxpHTRcJsIlO2K6yvyG4qUSdFKneNB65cwknE9ngsUUf9Dg==
+Sig: rime-cache-1:MJJ4vpIzRe3irHlmNnZQtsVMgC6MeBrY+99johGff/M2YtnHyxnfUJ9mgsyAuhl2ZHaBFgtJInEbxcIrUNb+AA==

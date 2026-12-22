@@ -1,0 +1,10 @@
+StorePath: /nix/store/18yn95gi8jjaq6m7cx1bxb5jsdhcymkd-rime-keyring-login
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.22-part2/1rrmd1n8zxh30rakdzqy0ajhppqlcnlqgy83laac3n4ck40s6nhz.nar.zst
+Compression: zstd
+FileHash: sha256:1rrmd1n8zxh30rakdzqy0ajhppqlcnlqgy83laac3n4ck40s6nhz
+FileSize: 5419
+NarHash: sha256:036k1r2syz03s9vdzx5y5lhz7hg267a705cjb1j5kigvpd18sgrk
+NarSize: 16104
+References: 9vs5zgw14lij8dr7ysvj3xd6abqhj8m6-gnome-keyring-50.0 lazac5vw20j0pyahzbaxz8z8hyf7m9zf-openssl-3.5.9 mk3il6yg69kvvghb6hr7p8vi3smm1c97-rime-desktop-data xahxrjs30p3mw0a42bqg9ikgkikskw8m-python3-3.14.8
+Deriver: js2bmy19infbniygpg6wsrk8yfxz2qlm-rime-keyring-login.drv
+Sig: rime-cache-1:BgS+/OZSCGRi7c3wX6Tp1CM7NpHgm1PISTvhXnRqLnu+HkpPopILpIdmqusyNG14pMuGTnN1CZieZYuUSiY1Bw==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/lq2gkywvbvb93vx4sgm2zljdkrpas687-tmpfiles.d
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.22-part2/1vbc7447q84wl5dkibi5hh877914rl2dx61pd4alns1ijwajcydr.nar.zst
+Compression: zstd
+FileHash: sha256:1vbc7447q84wl5dkibi5hh877914rl2dx61pd4alns1ijwajcydr
+FileSize: 850
+NarHash: sha256:17cj6pgs9dqvflv5pp4ffs2smd53hq4d09m98rn30lr1absmapsw
+NarSize: 6184
+References: 6qqq5prql4952z0wfm5ymjfr7cx4ab7z-systemd-262 9jlz94svyvgjqchavyp49w7sl875d4k7-nixos-tmpfiles.d cwqxh02vy3ws72nvy6yl9v3nymrdchck-podman-tmpfiles-nixos f2ifdvrrk5qpfq18jjhl8kdbffp9f702-lvm2-2.03.41 i5wkbba32h27mzpzr7pl092xgdnw6dw0-networkmanager.conf iq6vp4hks9awb382yvi149znrbkckx1r-graphics-driver.conf jnzd79phi9hwp4fvm5na4hl8hczw53pa-util-linux-2.42.4-lastlog rzdzcgwmajd9nq6cm1ghclyvm2zsw4qs-ssh-root-provision.conf x2sqs6a5mmy8pgrpf204n7xpm706d4n1-flatpak-1.18.4 za1xbc473dx1931i13cdphmr8nkjcl4w-nix-2.34.9
+Deriver: vzdi340s7gv2r66l8hb7y6q5r3hiih4l-tmpfiles.d.drv
+Sig: rime-cache-1:oIQABSEDS7pxNQJwvkbn/SUoRea7PFXQilBKKeRRh9NTTpmjvBDJ0OxRWKJXnEN4jzV5b3wqB9yutJMIXVIoCA==
