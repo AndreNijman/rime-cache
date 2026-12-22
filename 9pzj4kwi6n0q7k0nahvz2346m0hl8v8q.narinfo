@@ -1,0 +1,10 @@
+StorePath: /nix/store/9pzj4kwi6n0q7k0nahvz2346m0hl8v8q-unit-script-rime-host-udev-rules-start
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.22.2/1z6iy5z8qwvkbdfvcps14vpjdg6ramv5v3vmq4k4rzi0k7v043mr.nar.zst
+Compression: zstd
+FileHash: sha256:1z6iy5z8qwvkbdfvcps14vpjdg6ramv5v3vmq4k4rzi0k7v043mr
+FileSize: 431
+NarHash: sha256:02lhvvilvf427ngpscng2cv3d5bc8chl9af4nb7hjpv4njx25yqq
+NarSize: 1032
+References: 6qqq5prql4952z0wfm5ymjfr7cx4ab7z-systemd-262 cb987zkxvsv0490753ilrvn5yk7ylgxi-coreutils-9.12 nnm9gdr70ihc6zc9298mzz8jpcgaciql-bash-5.3p20
+Deriver: g7xffrgdcvfaix7g0i2wg8kkxczr93mx-unit-script-rime-host-udev-rules-start.drv
+Sig: rime-cache-1:DsKHpNolokS3CX+sbCjrh7FzVmlPMwKiZvqtQ+qN+7VeERXXC7xhMUN8P1PEJ5xeCZHhf4Lx0Ii7lTCO9fGjAA==
