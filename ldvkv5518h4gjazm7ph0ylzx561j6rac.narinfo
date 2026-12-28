@@ -1,0 +1,10 @@
+StorePath: /nix/store/ldvkv5518h4gjazm7ph0ylzx561j6rac-etc-zshenv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.29.2/0l391b6qfwvshg1lgs1kbmzc9hn4znba2869s9mwmw814in03x6h.nar.zst
+Compression: zstd
+FileHash: sha256:0l391b6qfwvshg1lgs1kbmzc9hn4znba2869s9mwmw814in03x6h
+FileSize: 565
+NarHash: sha256:1q54gijcygfwz2maqsbxvbsax4s1caamsa52nnql24nijn43c2lg
+NarSize: 888
+References: d0a35flb05pwl8rkmvh6kcgvs7wpgh6b-zsh-5.9.2 jf2sy113i32bqjdnzz4173pqbrll6saz-set-environment
+Deriver: 44lqwwalqqzhnp0h3jzqsdzxicbcj2ja-etc-zshenv.drv
+Sig: rime-cache-1:buEUOwSdsG3r9qiBfblqJ03n117tmt2nL/ev/8Ltpi7PM8rMErrSrMgkMwFUeNkB/byR805MDXwBdmcm6UHLBg==
