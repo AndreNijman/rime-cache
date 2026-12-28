@@ -1,0 +1,11 @@
+StorePath: /nix/store/ryf0f1slr1ai54ppzm64w36lgxynwnjl-pre-switch-checks
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.29/1jk5limcvj4zmylzknbmdvsg233z64f4kjs8jgdy290j31mffny6.nar.zst
+Compression: zstd
+FileHash: sha256:1jk5limcvj4zmylzknbmdvsg233z64f4kjs8jgdy290j31mffny6
+FileSize: 1131
+NarHash: sha256:1fgmxm2736287fy76phn7csrbhgb2xpbwdm1nwy1dga00zdg285q
+NarSize: 2536
+References: 9l0j15jg8634hkb6d4c9y95mpxl0nhrd-jq-1.8.2-bin ln4zxwp52cd72z4q0d9yvhphqyzgh897-empty-inhibitors nnm9gdr70ihc6zc9298mzz8jpcgaciql-bash-5.3p20
+Deriver: b3lj7rdlkg80ynhdzfwnq51qn42wbn1b-pre-switch-checks.drv
+Sig: cache.nixos.org-1:apu2bobw1gTVD3PUwzrSIzIHEUGvSmkaHvGRxOqD3VhYZxPXbmSlW5tYjw7sn57+udgsiFlIS6IXWKmi2br0DA==
+Sig: rime-cache-1:4YSyRj5blxluBe0Vhm8sE6ACx+ESeruJX5oPPC2tFfJ2O5A803O4brj2q5eHeR6UQyY69P7uZk0VIj4pjFnBAA==

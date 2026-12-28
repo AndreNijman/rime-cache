@@ -1,0 +1,11 @@
+StorePath: /nix/store/wygcwmwr500ci1afci730dqcwalha367-nano-9.3-info
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.29/0yv196vyc0dbnfjgvs88ihbycbjnbawysh99kh8g3ncqlnas0wrp.nar.zst
+Compression: zstd
+FileHash: sha256:0yv196vyc0dbnfjgvs88ihbycbjnbawysh99kh8g3ncqlnas0wrp
+FileSize: 23164
+NarHash: sha256:0rhph3djd6r6w4vcqbf3k07n1k0r1y4ndnplv575fax31zj7gaw9
+NarSize: 89128
+References: 
+Deriver: la7dfs2m1hpkydp3s1qx9l2i6cfgpa0c-nano-9.3.drv
+Sig: cache.nixos.org-1:mSj48CvT7g+dvfvWsUtvzgMnGsJJ9EU/5KTXZGkyDAMn/A5+BFwKphsJpZ2A2U6+uZmIdHPjHjP2mdO11ZHYAQ==
+Sig: rime-cache-1:2BCtpA6+Sb09HNsBEJMr1LUD0z8yaCH3sB6hZq6u8HzO4DRjwStjSEMgsHtgLGoDtJuSxQHYVBT4MdMXHzy5CQ==
