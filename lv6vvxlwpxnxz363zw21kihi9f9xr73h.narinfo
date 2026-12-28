@@ -1,0 +1,10 @@
+StorePath: /nix/store/lv6vvxlwpxnxz363zw21kihi9f9xr73h-unit-dbus-broker.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.29.3/0grr582nxv1cjv7g9j5k2dhdq7plv4hbc6mvxmjgbg5qx3dy493p.nar.zst
+Compression: zstd
+FileHash: sha256:0grr582nxv1cjv7g9j5k2dhdq7plv4hbc6mvxmjgbg5qx3dy493p
+FileSize: 658
+NarHash: sha256:1xyg8qcnsdy16zi3jccaz38pqf0xfb5z1d7brvr0n2viz9vl4zf5
+NarSize: 1464
+References: 12lmwh5w6j2kn4qr4wk41l0yhzdvdfxc-X-Restart-Triggers-dbus-broker 6qqq5prql4952z0wfm5ymjfr7cx4ab7z-systemd-262 99v13ig4382mngi6ggf0csqi7rfa04j5-findutils-4.11.0 9wc73n5izv0m7ppjbibi4hbr68rba1lj-gnused-4.10 c3f45pxlb81gzz4w1nym7lpznfypva7s-gnugrep-3.12 cb987zkxvsv0490753ilrvn5yk7ylgxi-coreutils-9.12 d6gd8ln3ky9ahvm5bxf54r8ihjd8x1p7-glibc-locales-2.44-57 fsrw69w5mx838p7xydbdvywhwl6wnbjw-tzdata-2026e v7bmkdih6dp2v092s1is66v88c7xqp78-nss-mdns-0.15.1
+Deriver: b5qc1lhi4l0n1iiqhqd9jz46wq3hfnj1-unit-dbus-broker.service.drv
+Sig: rime-cache-1:q5aIO0rFG4Q+i3d9XMQj+AIE24EL5c6SKumrmy5kKUDnMMvrQgrNXowudRuyvvPbS8uy5nHg72VQoBiTZRwwCA==
