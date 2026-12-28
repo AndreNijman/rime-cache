@@ -1,0 +1,10 @@
+StorePath: /nix/store/cd884caaxagk9xrsbz6d6w98r10jlc7d-X-Restart-Triggers-systemd-timesyncd
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.28.2/0wxjzmsxqlnajcj5vc809dsflga3zp0gkhi049160vw0xn91mnl9.nar.zst
+Compression: zstd
+FileHash: sha256:0wxjzmsxqlnajcj5vc809dsflga3zp0gkhi049160vw0xn91mnl9
+FileSize: 136
+NarHash: sha256:1qrbf9gvldyhpk0k8ym03im1slnzilgccpc60qr3ihm6xyz76r4k
+NarSize: 184
+References: ibswz85b4akbb5gsmkc1h7183s6v7vnc-etc-systemd-timesyncd.conf
+Deriver: 46zlgbqrhahi1viw7v2p1iff3qdvfc8w-X-Restart-Triggers-systemd-timesyncd.drv
+Sig: rime-cache-1:ItkjVH9QgmXRQJ+5kAPstaQO9VuTUVnDW/jjKUMWRigaxj8yW3c5Z64jb1DVwo9Xr6HX8VuEo/Y0WAn7hl21AQ==

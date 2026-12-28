@@ -1,0 +1,10 @@
+StorePath: /nix/store/5isgvip0307dvh1j4flildkv7pgfdg64-rime-gaming-session-entry
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.28.2/010blqmhd289fpil7yqiwm5vxhnchjapca5055schx6s1h6kigz1.nar.zst
+Compression: zstd
+FileHash: sha256:010blqmhd289fpil7yqiwm5vxhnchjapca5055schx6s1h6kigz1
+FileSize: 653
+NarHash: sha256:0hcq7qn6iy5pvib64jasm37l8b17947fr4j8c8hnsjl3hd3ii2xv
+NarSize: 1472
+References: 01z475ciimm31545ldgwdzlcwcp6x8j1-rime-gaming-wrapped cvk71dd42sv26w8ahqspla2l3jhfkrn0-gamescope-3.17.0
+Deriver: 8hgm1c82n10wr35q5gjxs76r1dyg1qqa-rime-gaming-session-entry.drv
+Sig: rime-cache-1:IPgOaXblqr/C2n5uW6TuLFAgYUKGvTzi6UsiMPDLcI2CIeZffhR9Nw+aJ50RFYbTO98sLsj4a8tvdhvfq+tQCw==
