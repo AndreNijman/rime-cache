@@ -1,0 +1,10 @@
+StorePath: /nix/store/hx0zh2z45w0fzw5i4x7hgk17zraf2spa-unit-wireplumber.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.29.4/0xd9fzyavw9m7qpzxmf10awqb5zwnqivr8l50gxjpm2fs6ssn9a0.nar.zst
+Compression: zstd
+FileHash: sha256:0xd9fzyavw9m7qpzxmf10awqb5zwnqivr8l50gxjpm2fs6ssn9a0
+FileSize: 709
+NarHash: sha256:12qmh2xflda3mchbviqfllmq61y3h7a19537jsqhma28k4i5qmd4
+NarSize: 1584
+References: 5h30wky3ichlmsramw28gf5c1k6xa6g4-wireplumber-lv2-plugins 6qqq5prql4952z0wfm5ymjfr7cx4ab7z-systemd-262 99v13ig4382mngi6ggf0csqi7rfa04j5-findutils-4.11.0 9wc73n5izv0m7ppjbibi4hbr68rba1lj-gnused-4.10 c3f45pxlb81gzz4w1nym7lpznfypva7s-gnugrep-3.12 cb987zkxvsv0490753ilrvn5yk7ylgxi-coreutils-9.12 d6gd8ln3ky9ahvm5bxf54r8ihjd8x1p7-glibc-locales-2.44-57 dryjzhq5m2jah4rg5rri6fg8yjrv6y8i-wireplumber-0.5.18 fsrw69w5mx838p7xydbdvywhwl6wnbjw-tzdata-2026e pphrvqi8nflwm0dcpwrzmdplsana3349-wireplumber-configs ybcn3s9bw8bmh16zvhkqh65wzrzf4vsq-pipewire-ladspa-plugins
+Deriver: 9mh61x72574ryl6fgrnwklkbgsd67s0c-unit-wireplumber.service.drv
+Sig: rime-cache-1:QmohhbEtJ4VwerUdj2eT5N/uyStx5msp80eT3n4wh0NRwiBpQU0Aa/DGfDat3Hcu3N2H9gcc+T/FsnKhjHSADg==
