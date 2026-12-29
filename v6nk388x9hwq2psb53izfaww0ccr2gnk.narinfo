@@ -1,0 +1,10 @@
+StorePath: /nix/store/v6nk388x9hwq2psb53izfaww0ccr2gnk-initrd-linux-rime-7.2.11
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.2/1kxnhxwdsg447cyc5s0776b6vlik158r93ppbjc7avhhfim7c5q8.nar.zst
+Compression: zstd
+FileHash: sha256:1kxnhxwdsg447cyc5s0776b6vlik158r93ppbjc7avhhfim7c5q8
+FileSize: 37370784
+NarHash: sha256:1gm3jqdsmhbrscjwwqwksz3c3bs4aav2xg3jlmn5gd4mb3djiw86
+NarSize: 37476920
+References: 
+Deriver: jjz2k9ngsagip9zqmfbp3hp2mx7ryhr1-initrd-linux-rime-7.2.11.drv
+Sig: rime-cache-1:/B9w7CqVD4ipqMByxtdEemgKlGrWtm27KaN3x2SfczyO+oS97LlAzTsLoomi9yUvjNmwIcTFnAws39quwy5jAQ==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/x0l9h5c924gvmwcl7xbswfy36dj6qh69-steam-1.0.0.87
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.2/0j84qyxrdl5cdgkyd79d3hfsbc7vawgmm9jppxz9mkqgz66iacdq.nar.zst
+Compression: zstd
+FileHash: sha256:0j84qyxrdl5cdgkyd79d3hfsbc7vawgmm9jppxz9mkqgz66iacdq
+FileSize: 232
+NarHash: sha256:0d3ian6jsj7s8scdgf2q125j7p93zrad194zpbgqyq67ma898s76
+NarSize: 776
+References: wywqp2m2krqqvc5106pcylknz0r5dgvh-steam-1.0.0.87-bwrap zr6zwg0rjc1xzd5b804lk22pamrym3i9-steam-unwrapped-1.0.0.87
+Deriver: vxmmbjmhmbmv5garllpxhq307b7gc41d-steam-1.0.0.87.drv
+Sig: rime-cache-1:0Mv5QwF3Z/IzNgLAiGjJFzKMrFnpDNc2ypJkUwd5dcsXqU6/lTuDTAkMVPDAQHqV01IBl9EldR8mKsdtYN3eCg==

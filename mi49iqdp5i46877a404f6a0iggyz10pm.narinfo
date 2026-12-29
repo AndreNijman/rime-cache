@@ -1,0 +1,11 @@
+StorePath: /nix/store/mi49iqdp5i46877a404f6a0iggyz10pm-zstd-1.5.7-man
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.2/0ql16wpv21hdz8gmc5slisk6hawzc0pkb8rfzr3rc0vpr7mh885g.nar.zst
+Compression: zstd
+FileHash: sha256:0ql16wpv21hdz8gmc5slisk6hawzc0pkb8rfzr3rc0vpr7mh885g
+FileSize: 12803
+NarHash: sha256:0ldlgh8p4wgsj7l6qbqlyi87kj58hf62kn66rjn9v0rdwpxb66yy
+NarSize: 14192
+References: 
+Deriver: ldz81qs9dmird6cs5l1nv4b3vggjq8xs-zstd-1.5.7.drv
+Sig: cache.nixos.org-1:kES/a2By/mPxr0nIt99QOL8jxCIaozWVRQRm1dgcOTSZdW18e4+v0uuhnvTKax3bclbI9QClFYNcGWYpYi6YAw==
+Sig: rime-cache-1:uVYwu5lGZkbKbjv1nMIolthKWEbeawkZYhRAefN0/iaFC3K/7EdCUtLpKsMsmIGWZ4mucSLZnn2rr8rNqLnLCA==

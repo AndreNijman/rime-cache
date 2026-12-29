@@ -1,0 +1,10 @@
+StorePath: /nix/store/d4wmikay3n9dhr441469d148ip7pl1sf-unit-fstrim.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.2/0kkwqm5jnl5cyd5bc22p33zfmvqrd8i2fgphxrys9c798588yai8.nar.zst
+Compression: zstd
+FileHash: sha256:0kkwqm5jnl5cyd5bc22p33zfmvqrd8i2fgphxrys9c798588yai8
+FileSize: 575
+NarHash: sha256:0d57843b77x9fb3f7gkzizb2ss5g1kg6ihf459rnxx0j721w6630
+NarSize: 1272
+References: 6qqq5prql4952z0wfm5ymjfr7cx4ab7z-systemd-262 99v13ig4382mngi6ggf0csqi7rfa04j5-findutils-4.11.0 9wc73n5izv0m7ppjbibi4hbr68rba1lj-gnused-4.10 c3f45pxlb81gzz4w1nym7lpznfypva7s-gnugrep-3.12 cb987zkxvsv0490753ilrvn5yk7ylgxi-coreutils-9.12 d6gd8ln3ky9ahvm5bxf54r8ihjd8x1p7-glibc-locales-2.44-57 fsrw69w5mx838p7xydbdvywhwl6wnbjw-tzdata-2026e sz6xzhcrinmz0667n0sjdy9y9594r92d-rime-libexec-0.1.0
+Deriver: kmi6y55rcm1b36fmqqcp5jd5m3gcni83-unit-fstrim.service.drv
+Sig: rime-cache-1:IXfDzBw5A0wFTf3H2mDnDanx1HJzdU02auk7TCwnrqADUaNk7BQLcNgCANgjV66sTIOs6hNC6+aD27iwgI8RCw==
