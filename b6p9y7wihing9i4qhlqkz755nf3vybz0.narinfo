@@ -1,0 +1,10 @@
+StorePath: /nix/store/b6p9y7wihing9i4qhlqkz755nf3vybz0-unit-thermald.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.6/0v9914sihyhnh77yqpaf8ji747qfvi8n11j47g8vrff4fnp0kk0b.nar.zst
+Compression: zstd
+FileHash: sha256:0v9914sihyhnh77yqpaf8ji747qfvi8n11j47g8vrff4fnp0kk0b
+FileSize: 799
+NarHash: sha256:12nbjnj1g5zpxvkyi7inkpr7pnjdj9kqdjzn33sq18q27h68f28r
+NarSize: 1696
+References: 6qqq5prql4952z0wfm5ymjfr7cx4ab7z-systemd-262 99v13ig4382mngi6ggf0csqi7rfa04j5-findutils-4.11.0 9wc73n5izv0m7ppjbibi4hbr68rba1lj-gnused-4.10 c3f45pxlb81gzz4w1nym7lpznfypva7s-gnugrep-3.12 cb987zkxvsv0490753ilrvn5yk7ylgxi-coreutils-9.12 d6gd8ln3ky9ahvm5bxf54r8ihjd8x1p7-glibc-locales-2.44-57 fsrw69w5mx838p7xydbdvywhwl6wnbjw-tzdata-2026e hkm2dzgspcckl44cqssa22n1yp3f6hkf-thermald-2.5.13 kwyi4bq5s2qgwbhz6cs4gjy57c2zdxws-bash-interactive-5.3p20
+Deriver: 96yx5f1j855vzj8g5nrd5zdjicmah69r-unit-thermald.service.drv
+Sig: rime-cache-1:+e/+Ra7fH34U3gb+95xUHVyfNWudrymbGgCgWc3LrmKhqeby4CTldld7MpvMNbp3f6mbTbNatlcT9E8Wu7FNAA==

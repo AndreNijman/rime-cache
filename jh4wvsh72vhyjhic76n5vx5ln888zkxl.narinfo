@@ -1,0 +1,10 @@
+StorePath: /nix/store/jh4wvsh72vhyjhic76n5vx5ln888zkxl-etc-polkit-1-rules.d-10-nixos.rules
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.6/1ihx7nymn5rgaq3g42169ghy00gg1g793hg0v33msklydkj06k42.nar.zst
+Compression: zstd
+FileHash: sha256:1ihx7nymn5rgaq3g42169ghy00gg1g793hg0v33msklydkj06k42
+FileSize: 1081
+NarHash: sha256:1cir68968p008bbk22mfvx0vpi90jx4ksjwziphydsw3dsf4rmma
+NarSize: 2912
+References: 
+Deriver: sg9d6ycskhsbms1cp2v1431jas41cb1d-etc-polkit-1-rules.d-10-nixos.rules.drv
+Sig: rime-cache-1:MDLJ9apsGbt64Wz+x7eSgFHuRX3wMnI4IQ+hhtfwk1cK+HzRG6PabfQicRBGBbrzCzSODWtc5ZgeKM5IJExhAA==
