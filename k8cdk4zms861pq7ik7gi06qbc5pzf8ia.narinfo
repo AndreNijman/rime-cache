@@ -1,0 +1,10 @@
+StorePath: /nix/store/k8cdk4zms861pq7ik7gi06qbc5pzf8ia-etc-rime-catalogue.json
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.31.2/0p7fr7srf8kd83xwxs19x6h3j8rcm3lvi4hqx9w0wcck5pvsgiaf.nar.zst
+Compression: zstd
+FileHash: sha256:0p7fr7srf8kd83xwxs19x6h3j8rcm3lvi4hqx9w0wcck5pvsgiaf
+FileSize: 3261
+NarHash: sha256:0szsh87r60myzzh61by8dkhybk5srki46kyd580h89lgr1vsq0m0
+NarSize: 11680
+References: qf5ycki3zv1d7w8irfwjz6jps6cwnvh9-nodejs-26.15.1
+Deriver: zn84dxg3xf1xcs2ivbgagknf62zqdia6-etc-rime-catalogue.json.drv
+Sig: rime-cache-1:JX5Vv4SB61kr0nZZunjsqEAKmOsw62sln6bISO3HHSVP8otGMXXCkyyvBwcrmH1zPi57JpeiZGU0D3ze0MkvDQ==

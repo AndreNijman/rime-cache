@@ -1,0 +1,10 @@
+StorePath: /nix/store/b0lga72vk7rfw4rx0bs7kr99xi20i9yh-unit-polkit.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.31.2/0k8c058mn0qj8a8vnf8mf1fp6xqqlnsp4b5sz31d766vij2mvpnz.nar.zst
+Compression: zstd
+FileHash: sha256:0k8c058mn0qj8a8vnf8mf1fp6xqqlnsp4b5sz31d766vij2mvpnz
+FileSize: 662
+NarHash: sha256:09a0i587mkyfiyz5g8qlbmnail6mx16l1iia3bh8z3xi8g1187ga
+NarSize: 1472
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 6d1scmmb39llkp91wgsi307arja9958r-polkit-128 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 fsdv0n6r0zbpndvzcvs5nr1f0whkinwq-X-Reload-Triggers-polkit gcdz4i4jm5rcrg23q1whd19bb76kmvsz-X-Restart-Triggers-polkit k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: rghgfpspjx9jd5q23ykpw3rx9zyz0798-unit-polkit.service.drv
+Sig: rime-cache-1:9Xtj5DNv/akt3pjwAcSscXinWihynMvEVc+o603IaY7ywkKQ/FnhRCilr/iPXY5Wbgzl7VGhvgv/t3hXr8F4CA==

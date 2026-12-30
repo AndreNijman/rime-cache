@@ -1,0 +1,11 @@
+StorePath: /nix/store/afc2nrrsgz5sdga9ff3w8viq32cpqyis-libressl-4.4.1-man
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.31.2/1gl1wkglg5lhhhp4b4a226ip9l93kqy7hsq82rvybghzi75d0l3x.nar.zst
+Compression: zstd
+FileHash: sha256:1gl1wkglg5lhhhp4b4a226ip9l93kqy7hsq82rvybghzi75d0l3x
+FileSize: 1354609
+NarHash: sha256:0fw8cszl8551m0zyf2g0j0mdygpsza0096vhjv30bc5xa2rkhrk1
+NarSize: 1484200
+References: 
+Deriver: hibhdj4rzs9q70am67gf1ily0lgdhrcp-libressl-4.4.1.drv
+Sig: cache.nixos.org-1:I1qSZyTS3+sKp8q3A+MLQgLxl0+XJWG7vSALCJDprTrw6WMG1rMW6E8zdqsxANneSRrS35fb2YlW3lF5tftoCA==
+Sig: rime-cache-1:vZbIak8zUAZvZ+Vn9Dal+cdxptBnDojCTHcCGEaboYpDRb0L4ieGo0ogo0nX3iqDExWXw8RctMx0dFo/xFxDAA==

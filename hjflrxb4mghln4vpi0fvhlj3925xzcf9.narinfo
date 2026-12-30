@@ -1,0 +1,10 @@
+StorePath: /nix/store/hjflrxb4mghln4vpi0fvhlj3925xzcf9-unit-rime-lid.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.31.2/01q8fjvbs3ybflw3cg1z7lgbjnxxnlywgijfjdf2vvk6mifa2cbg.nar.zst
+Compression: zstd
+FileHash: sha256:01q8fjvbs3ybflw3cg1z7lgbjnxxnlywgijfjdf2vvk6mifa2cbg
+FileSize: 672
+NarHash: sha256:1arnz51d0vljcw10whzn570vcsjmlnz31bka3vjd796714hxfm1a
+NarSize: 1640
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 dkdph2yx3rysgdsfcp5ynyxcrvidjc81-rimed-0.1.0 h0mb91rlfw4zxsf3mcc9pxxr8g108b7a-util-linux-2.42.4-bin k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 r996b247s0kkl6961drka7g5rvnyg9ni-iw-6.17 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: 25d3q1d5pclh8l4nsw4xl7789gmfb3yj-unit-rime-lid.service.drv
+Sig: rime-cache-1:3urmUphe/3HP/YoX3HxIYK2Sar4T798xyeKSNUpfjZLDnTaxOGT7d8/Wqln95lvnY+eJcEj+IqgwtGZeMYYjAA==
