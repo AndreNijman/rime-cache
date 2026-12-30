@@ -1,0 +1,10 @@
+StorePath: /nix/store/ys5bg92ybz6krz50q4r5kfc2cn5grgm6-ladspa-sdk-1.17.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0b2y424wh37a5l6xwyc5k4nbhw7xg8jrhv0k0pwgaw4xzxwcpax2.nar.zst
+Compression: zstd
+FileHash: sha256:0b2y424wh37a5l6xwyc5k4nbhw7xg8jrhv0k0pwgaw4xzxwcpax2
+FileSize: 907
+NarHash: sha256:0x93mnr5f2p4n0cm323ny6idil8x42hvx9cw6b58sfm7pnczb6b8
+NarSize: 2056
+References: 05rjd3zgkv43bc8wvm7sxl4pw712l61f-libsndfile-1.2.2.drv 84m5c985cqaxck6lvhcbn862w92gj1v4-ladspa_sdk_1.17.tgz.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:JT4fiMslqG+/YOOJr6axtlKEQ7z2+kAyiLGzzmtybH9iZNegz1uApttps4TOcw5hArZnez62zZeE1GaldqB4Dw==
+CA: text:sha256:1h9l9nkknq0sv4n1myjp5xmbp92cjyd3h7d28hxvc81cfjs3qwc9

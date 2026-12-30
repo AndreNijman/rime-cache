@@ -1,0 +1,10 @@
+StorePath: /nix/store/99mn9bdvzx73k9s8yigx82a9pbg0dhib-libpq-19.0.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/07j61hixr2h3w8rjhfbz558nr6d1mlnqvy9cs6fwyj5qas5vlyw7.nar.zst
+Compression: zstd
+FileHash: sha256:07j61hixr2h3w8rjhfbz558nr6d1mlnqvy9cs6fwyj5qas5vlyw7
+FileSize: 2110
+NarHash: sha256:1cr03gxjv10hiv7by4p4a4s83bfx9ydd7ih83yg26zmkfmm3ii84
+NarSize: 5408
+References: 1ls9p2hqsr4xk6ibq9993cfh4ylf8vgz-flex-2.6.4.drv 291kkqyyi0fyqad129qxdbsly6rg7i3n-bison-3.8.2.drv 2c7g4d1a3xwl8x0rml54xynqg3n0d39k-openssl-3.5.10.drv 2yx0ywmbrr6qvqfvx72mjidaqdspcglh-make-shell-wrapper-hook.drv 5103krcj82l78xz6dkqw8scwf510wfz3-socketdir-in-run-13+.patch 6md6rq592d110bak2i08964i3g09c351-krb5-1.22.3.drv 83478jrw63lsx3smxa2mmr3hsqim555g-tzdata-2026f.drv 897rmahvd2snxk2xrm87m64v2183pd9q-pkg-config-wrapper-0.29.2.drv 8fc08dvv689yh1gx8f5fjlq54yjz8dfx-curl-8.24.0.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv m0n3mkr8f6ky57mc8h83qywp03h9h8cn-zlib-1.4.drv n4r7cqp41z3r98rsb67rf9968sr2pi16-pg_config.env.mk r989dk196nl9frhnfsa1lb7knhbyjxw6-separate-debug-info.sh rppzcxlgxkmjbfb8vw22lxv1p2h7x3mp-source.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh sivr2r3ns5zvr2ixq72gqrgw0aw2g13n-perl-5.42.3.drv wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:gpIYXz1NCuOahaqoLH1DeE8Y/s6tfD2uvW7mG1hglW/6mRAgvdzdmafzMIDgbE+Irx6+0hlWWdsZpWlLKH+KCA==
+CA: text:sha256:01xn2dz0yxfg3krfiyzzygjgh42srla58xsq6cqdpjqyfxhr2yvg

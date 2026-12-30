@@ -1,0 +1,10 @@
+StorePath: /nix/store/7dnhi74m7zph7hqa4yl2fahxb9m0ilax-wrap-python-hook.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0dfk35l0iqvgh76q31w6lff4zgn0jkn9k427bpwyd5rbq32mjf6a.nar.zst
+Compression: zstd
+FileHash: sha256:0dfk35l0iqvgh76q31w6lff4zgn0jkn9k427bpwyd5rbq32mjf6a
+FileSize: 1409
+NarHash: sha256:0i1bwq70i9llm0gdswx1dbjwnzr6glx91d8n6da7rzy1fgb6y573
+NarSize: 3720
+References: 2yx0ywmbrr6qvqfvx72mjidaqdspcglh-make-shell-wrapper-hook.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv 823c3nc6sgcpkam0zpz94qgp68nx38s3-python-2.7.18.12.drv d4ybp0ma7zk8nxxsbdqwzj0qf1y0700j-wrap.sh l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:QiNTrjJayYbizBaJxcY783URWwqDRwoj/bAA11MXgYp3u1xATx56MbeDTweMfAnnv5HNYzQMVWcI3t3Hf5oSDw==
+CA: text:sha256:1bmnbqw4h7yj2kr4yp1imblw2rdgxmpfk9p384dk84gq2kh9qml3

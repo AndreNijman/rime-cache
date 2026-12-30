@@ -1,0 +1,10 @@
+StorePath: /nix/store/w0wncrhlijcgw2zis9gg87g55kyc3nd4-unit-systemd-remount-fs.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/08hycgmp9ib6zaq5sb7pzdyaxrfg4vf2f1ibd50gf4gzjna47gm4.nar.zst
+Compression: zstd
+FileHash: sha256:08hycgmp9ib6zaq5sb7pzdyaxrfg4vf2f1ibd50gf4gzjna47gm4
+FileSize: 571
+NarHash: sha256:0w93msc6g7jy8z6xrdhabipnn8zwdl2y2acl8cdajcxlq52sglrn
+NarSize: 1248
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: is4y3vpzrxb7l2w5q8pm15yiv4y9v5pw-unit-systemd-remount-fs.service.drv
+Sig: rime-cache-1:6VSjehieWTucMMTadD6CW7sIe8mINooUbLs/Dy2QQUiGxkg0IGOV5Noqef0gjyjyOtff7clavt19Inf3ijpqDw==

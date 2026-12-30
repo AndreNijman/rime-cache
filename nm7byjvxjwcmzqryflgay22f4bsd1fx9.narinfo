@@ -1,0 +1,10 @@
+StorePath: /nix/store/nm7byjvxjwcmzqryflgay22f4bsd1fx9-unit-wpa_supplicant.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0lv40b3vzqcms6bzb7v6awagmbvs5w4rdj5rwic7cnxnxckbwhhd.nar.zst
+Compression: zstd
+FileHash: sha256:0lv40b3vzqcms6bzb7v6awagmbvs5w4rdj5rwic7cnxnxckbwhhd
+FileSize: 1255
+NarHash: sha256:1wndbilgbbhjapc3s174fscf3377zkmg67x3w4ncp8h5g28nfisc
+NarSize: 3408
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 2qzynqhsdw1j43yir5gsypwsac9i7y5k-X-Restart-Triggers-wpa_supplicant 6hj7f7sz8y5m175samcx7n3k9qs4yzgc-wpa_supplicant-2.12.2 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 gxwghppmc0pfgvc1cpsl39la3ifrqzpl-unit-script-wpa_supplicant-start k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: 8li839jm8d9p3pg7smx5mka404x9v8f0-unit-wpa_supplicant.service.drv
+Sig: rime-cache-1:Q18DEzcqsa6WtLGssR84MEKcYYtKzxd6h5kF+TRbMThzfWmF7QLXcFdlwLK880XSsrF7sTlVtURQARm4sXqcDg==

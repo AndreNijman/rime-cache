@@ -1,0 +1,10 @@
+StorePath: /nix/store/ndj641dh6r21fa7720q3gcmqb616dd63-fontconfig-conf
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/0w6v8cbmbrizxd665xyza1kjqzwdk87hsbzm61fb7p900g1pg0bv.nar.zst
+Compression: zstd
+FileHash: sha256:0w6v8cbmbrizxd665xyza1kjqzwdk87hsbzm61fb7p900g1pg0bv
+FileSize: 915
+NarHash: sha256:1z7mircd1qdhb8bh3y1x7kryjm6d68zy1ysg86rnp623b2la6xwf
+NarSize: 9464
+References: 43i8hznhqc9cs4xnhf9wdhpjjg50lixg-fc-53-nixos-reject-type1.conf 48hlgsih0gfwvdq9b0irn9dm8lm3gbz2-fc-52-nixos-default-fonts.conf 9c2qhiy8n9s3d2fjs7r0h1ajnyh17a91-fontconfig-2.18.4 b2w3bhzwbldvjv3ir9krv936mlqh67xc-fc-00-nixos-cache.conf f7hf3ay4kpvzr4xy2z83jas5kx8506sq-fc-53-no-bitmaps.conf fpfiwz9li881ay2mk872266z4gwpfmir-fc-10-nixos-rendering.conf zlizfdgl60j3lj838gk85mf2zy6fbl2w-fc-53-user-aliases.conf
+Deriver: mn8dhdpx4w4za45sy5lr2fczixfgrqsc-fontconfig-conf.drv
+Sig: rime-cache-1:+I4kfARRRfUVpCGwK+5gs81yUn876xE4Sginofq6CRxBJlfCQqOOcRAZPftVuViVsz+142srRLVeGSDuBNRrCA==

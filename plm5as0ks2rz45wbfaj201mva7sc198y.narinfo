@@ -1,0 +1,10 @@
+StorePath: /nix/store/plm5as0ks2rz45wbfaj201mva7sc198y-unit-wireplumber.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1iyhzg435q0n1ciji6wq7j46iwvqlyd1rjws3z5vf07xgr8r8vsb.nar.zst
+Compression: zstd
+FileHash: sha256:1iyhzg435q0n1ciji6wq7j46iwvqlyd1rjws3z5vf07xgr8r8vsb
+FileSize: 712
+NarHash: sha256:13c31x9zrqzsk6yvs0nfv9bs89v2mjz4rljhqs5qv5rnhjx4zcmg
+NarSize: 1584
+References: 1w6c4f50x2sd518cradrw7fycncva1p5-wireplumber-configs 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f 8y5054579pvkb8b7sf9j8a5i7w4sgz74-pipewire-ladspa-plugins aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 lj6xb8ahkhzlwpv7bzs7wicjvdiv8xh3-wireplumber-lv2-plugins m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 qdhkhbjy7qhgzk2xg8jxrhnwpgzz6sfy-wireplumber-0.5.21 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: h6yj3xlaplfx44p6v8mf4nl03r43ipjk-unit-wireplumber.service.drv
+Sig: rime-cache-1:2wq6BZx13BF1jLGwjFLeHFBzKcQx+7RyXOHvO4iidjfIM/dw8RfwMKgLEQa/dos+d87G2HLofY6wHwO+DNEyCQ==

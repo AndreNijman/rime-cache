@@ -1,0 +1,10 @@
+StorePath: /nix/store/xwmb85bp1r5vaypp6fhgd9s8cxzsna0i-unit-rpc-statd.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1kj3d6rg4v7zs1w8x7a61vgz7xi5xnzqxg33xzglhdq9r2dd988d.nar.zst
+Compression: zstd
+FileHash: sha256:1kj3d6rg4v7zs1w8x7a61vgz7xi5xnzqxg33xzglhdq9r2dd988d
+FileSize: 614
+NarHash: sha256:1mravv7388vq06dq2crhypd8bvl9hnapka6y262qnsq4hyhp20c0
+NarSize: 1384
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 d1ynljq1nwb0r53v3j0ly7cabdz5h7gr-X-Restart-Triggers-rpc-statd k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2 sk0jckjsww8rcb0viy9hcb4bmqliw445-unit-script-rpc-statd-pre-start
+Deriver: 2mjdqf2hs4w1n4pchj1maz0mxrknshyr-unit-rpc-statd.service.drv
+Sig: rime-cache-1:dZbbMZOEREJK40+mhyAVgrOxqRnOouwlI3gJwZWi1Gn+OADCr/pLNuMUgYKr9wcqwzN+fDzFfh5js/L6vM4rBg==

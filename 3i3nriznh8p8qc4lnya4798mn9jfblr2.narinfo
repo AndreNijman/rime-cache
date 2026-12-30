@@ -1,0 +1,10 @@
+StorePath: /nix/store/3i3nriznh8p8qc4lnya4798mn9jfblr2-setuptools-44.0.0-sdist.tar.gz.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1v2w1b20jlwmzmim7447laggnqxzmrwljvjb8b7pzffjlc5x79w7.nar.zst
+Compression: zstd
+FileHash: sha256:1v2w1b20jlwmzmim7447laggnqxzmrwljvjb8b7pzffjlc5x79w7
+FileSize: 991
+NarHash: sha256:0l5vx4dibnhqxkrnlripmjfi8fj1plnpx7dymv30h8hamk5w97yn
+NarSize: 2448
+References: 0qzs4kq2lvl09k80nf54bl00hd2ylfam-tag-date.patch 26fvhdr085n426pldhpqd57c854415k2-setuptools-44.0.0-source.drv 823c3nc6sgcpkam0zpz94qgp68nx38s3-python-2.7.18.12.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:Q8xlTcUceeo9PnyHpukbBYdB/KysSSjNkVB4owjp33cWVYTleaONNmWfen+Se5FPdhKnPt9mAlZu/VSrYwmlCg==
+CA: text:sha256:11hjrba945x20pc9f836h4zyj863j4insrxjl6r4d4np7q1yyp8d

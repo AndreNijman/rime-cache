@@ -1,0 +1,10 @@
+StorePath: /nix/store/z19qalxgr4plci76mm3f38ajzc5b1cvl-libiec61883-1.2.0.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1nwyvbcjz0sqbbd0m60as76x73sji4saalhvmjhnch4p0gyppg0v.nar.zst
+Compression: zstd
+FileHash: sha256:1nwyvbcjz0sqbbd0m60as76x73sji4saalhvmjhnch4p0gyppg0v
+FileSize: 807
+NarHash: sha256:0b8ykhpdw446kdny606ph3jps9cr1kjwpcifma6l2m7gcnqwzq8j
+NarSize: 1968
+References: 1svfdk2qnq36ai880fi1a9zhdrfvcdfy-libraw1394-2.1.2.drv 5vwc8waz448n6asdqnnajfw5hajgdhvg-libiec61883-1.2.0.tar.gz.drv 897rmahvd2snxk2xrm87m64v2183pd9q-pkg-config-wrapper-0.29.2.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:m+oDFX+ciZ81IgNPqLaq2vIQxPWVJ9Uv3JHojUuzRFxVS72jJws3Gkv84aNGuQhO2oZBXCPSuzH9jGWxbmvoDw==
+CA: text:sha256:1jy66s1rpi4pk2c88qksq22fxc3bb8mb5y1ml11jmg18v6xzdi9a

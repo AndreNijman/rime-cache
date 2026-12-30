@@ -1,0 +1,10 @@
+StorePath: /nix/store/qw73gfx1j9wwb8fdcyg11vwr9vylkkn1-X-Restart-Triggers-sshd
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/102wvx3x182dply5flayq0ddh469wnppn7rm824ks71szp42bf02.nar.zst
+Compression: zstd
+FileHash: sha256:102wvx3x182dply5flayq0ddh469wnppn7rm824ks71szp42bf02
+FileSize: 131
+NarHash: sha256:0s797z1qd9a337cs9r616qmhnwrhbh0cwvgq821hvn06ardzfk8g
+NarSize: 176
+References: hy57zalcbklx7siha7ryq06fiz21ydr1-sshd.conf-final
+Deriver: xl3hsp59x3lppq47aw0nqjdi32gwfpgf-X-Restart-Triggers-sshd.drv
+Sig: rime-cache-1:fY71XS7o/HdFlsT0evr6BG1AjceKbVkJE7LCRMw4OIFIB9ejtVxtuIbughs9sNgBxjbAaHSSChVE5wvAUIkKCA==

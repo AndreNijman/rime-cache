@@ -1,0 +1,10 @@
+StorePath: /nix/store/4vfq3ywgg08h0x63ya44n5pm8wnj3pfg-claude-desktop_4.4212.0_amd64.deb.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/0ww3xbpnlfg3h8m2p21236ncypq3hahd58b8bjs7ccaypfzl28fm.nar.zst
+Compression: zstd
+FileHash: sha256:0ww3xbpnlfg3h8m2p21236ncypq3hahd58b8bjs7ccaypfzl28fm
+FileSize: 1388
+NarHash: sha256:1c6bdp5s4bvigh07k6n8b6q9jj3pr81gs6pqrh7fqb7njiypirxk
+NarSize: 3784
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:zelPHPyBEy9PH72ZRKoHsmXGdZ397f8vpgto6DBn0WScPkuqchMyjw7fshjz5scYxLoQqPPA671cBbJK4b9dBA==
+CA: text:sha256:14c28i1xh4vldwcn8y3kr1cbs9inrri6s9vvg1xpdcjqqc1g2q23

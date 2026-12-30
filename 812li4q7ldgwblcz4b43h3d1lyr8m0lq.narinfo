@@ -1,0 +1,10 @@
+StorePath: /nix/store/812li4q7ldgwblcz4b43h3d1lyr8m0lq-openfec-1.4.2.12.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0pcmz1zrkzh6d739m96nfs4mncdy36yfpw7jjn55fx1c7fjz3ma9.nar.zst
+Compression: zstd
+FileHash: sha256:0pcmz1zrkzh6d739m96nfs4mncdy36yfpw7jjn55fx1c7fjz3ma9
+FileSize: 1082
+NarHash: sha256:0x8pk4ripqxsxi7bp398qpgsp2v5ldlv4n6z86m5qgb5y9k00xgm
+NarSize: 2384
+References: l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh v49g24qahs8l7lwsdbyfmq30wm2nphxg-source.drv wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv yryjsv24bc7ksb5pj7hk8jh2rz0yj09g-cmake-4.5.1.drv
+Sig: rime-cache-1:eguY6L9MF7wuqaYnq3lcdc7VAhsj3X5HSb4fZ8cfhxV9jOD5DU7wYEi2J38IIVAeqWSY/J4e7Qew2uKmhShtCw==
+CA: text:sha256:1rvykblrys422gan90xgigq2bwfazdm1nk1gdbgaa31pb7d25jdw

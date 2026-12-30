@@ -1,0 +1,10 @@
+StorePath: /nix/store/29qn72rvvfrv55jskwns626agrvrgm38-colm-0.13.0.7.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1l6b7knjib9mk90777aafz4jaz5x8vsyb5fz1ca73hwpjgys0fqd.nar.zst
+Compression: zstd
+FileHash: sha256:1l6b7knjib9mk90777aafz4jaz5x8vsyb5fz1ca73hwpjgys0fqd
+FileSize: 1097
+NarHash: sha256:0zxg757c47hmlr14pma4913am2x4gyxzzhfv9jhn674k0jpmzlbq
+NarSize: 2504
+References: 2qdivh0p6ynnmsrhigg5w1kpib23swhg-autoreconf-hook.drv 2yx0ywmbrr6qvqfvx72mjidaqdspcglh-make-shell-wrapper-hook.drv 3r3dvxxb7n6hkqwd7h8zq39xpy4rvbgk-gcc-wrapper-16.2.0.drv 5drl4n65n0rc4lyz5mk0hw9095cpmrq0-asciidoc-10.2.1.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv rkj3v7hcsvgigqr0b8s42jpmpd50x26v-colm-0.13.0.7.tar.gz.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv z1ipbcclk6rw0rwnkml8y9j6kk1jp230-cross-compile.patch
+Sig: rime-cache-1:D+wgdVzZKekTuD1z4fnxYs4gvsLWapwXnZLBP1pv893pUNosB0U7S86oy/LPsxAXIHrVb1QDdtChjBk8sgFNCw==
+CA: text:sha256:1fvryqnzrbcjf4wxkkqaib3fdf77ffqpmgc4m77zc67nysj4hqrr

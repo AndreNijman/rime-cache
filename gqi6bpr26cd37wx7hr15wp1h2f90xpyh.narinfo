@@ -1,0 +1,10 @@
+StorePath: /nix/store/gqi6bpr26cd37wx7hr15wp1h2f90xpyh-unit-rime-luks-tpm-status.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/16vhi4vdckwn1qq2br26b1bj330ig7182hjgddc2js75wyzn0gk8.nar.zst
+Compression: zstd
+FileHash: sha256:16vhi4vdckwn1qq2br26b1bj330ig7182hjgddc2js75wyzn0gk8
+FileSize: 757
+NarHash: sha256:0pan49bp5hc03s97iy12v486fgs3hyiqsb4ph0b5x2yhrp82hqaw
+NarSize: 1560
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2 wdar6wjf10jnvl6fvyff7bfnqxp6zkrh-rime-luks-tpm-status
+Deriver: 347km6zh98wmngp97qk2kdx1hdihfr4p-unit-rime-luks-tpm-status.service.drv
+Sig: rime-cache-1:gZ/Tf/eEK/n88xCixudiaRDiAJAx0dcNPDhWAWtz4uf4dUJ1YyW2pUbHztdj++djSUjSkR/INtAcN39SIC4aBg==

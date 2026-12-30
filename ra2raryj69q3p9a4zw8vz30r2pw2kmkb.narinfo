@@ -1,0 +1,10 @@
+StorePath: /nix/store/ra2raryj69q3p9a4zw8vz30r2pw2kmkb-libxshmfence-1.3.3.tar.xz.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/1a1pn9zcgjhjafnrhi8spy9299hnnm66y5y00bp9q717cb65q7lc.nar.zst
+Compression: zstd
+FileHash: sha256:1a1pn9zcgjhjafnrhi8spy9299hnnm66y5y00bp9q717cb65q7lc
+FileSize: 1402
+NarHash: sha256:19n7kij5rzyamp7wia4i7gx655qf6qcci2krfiq5c77ivk265c5p
+NarSize: 3640
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:Y1iESl/yjdUuZ8XJKQxypjarn2qFmxPkYjStjZSRbgHvGEdgvgSEv2GHIFh598bH6kv+O7M3xIL6KJmogIYaAQ==
+CA: text:sha256:1ghfdlccq3a6cp0yv21g9y7h6h2flwa6a2x2bxi11kgrn6r2wf16

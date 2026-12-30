@@ -1,0 +1,10 @@
+StorePath: /nix/store/grrb7h2rizkbb7pfhf435kd21cwn1adr-unit-NetworkManager.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/08kiswxfkgqz2whlbb5za8a6blh1af8mvx4g86fvrmbc2pbc539q.nar.zst
+Compression: zstd
+FileHash: sha256:08kiswxfkgqz2whlbb5za8a6blh1af8mvx4g86fvrmbc2pbc539q
+FileSize: 686
+NarHash: sha256:14pl4j3qq9ygw46f9gda05pg7nd2kxm6nfkikxabhcbj6pwvn9p5
+NarSize: 1528
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 cknwvyn2y4wzcz8ybiir7p43kqmqf5dh-X-Restart-Triggers-NetworkManager fkgs0xi519hc4q0dvvpf47l1kjv291vl-openconnect-9.21 k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: wyv333c57rvf8cfwg46vq0k69kky26cc-unit-NetworkManager.service.drv
+Sig: rime-cache-1:YrA+ZZa77SEEFKmQlLfGKK5DKfMCbAD2IGDjeVNDDlJg7yM5xcjpkzoDAh9msHEpLacDvrgV3UGQYoLGF44+CA==

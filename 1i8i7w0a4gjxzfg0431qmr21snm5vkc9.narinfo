@@ -1,0 +1,10 @@
+StorePath: /nix/store/1i8i7w0a4gjxzfg0431qmr21snm5vkc9-unit-systemd-journal-flush.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1niprgdgwv0xn1dby8bf9jpn4rzqqx3xw9csknab8ncww9yzvicm.nar.zst
+Compression: zstd
+FileHash: sha256:1niprgdgwv0xn1dby8bf9jpn4rzqqx3xw9csknab8ncww9yzvicm
+FileSize: 540
+NarHash: sha256:0ja6332a37xh20qir4z997qxd0afcpbwqwcy5nsmvykljf0m84k2
+NarSize: 1208
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: q8p1j4iddg8z26l08avy8jx2c70i5blp-unit-systemd-journal-flush.service.drv
+Sig: rime-cache-1:TOHAs6Hzcc/AxDaKKbWQ2mpKwEHa6MInPICe1mfTD2kMVuEwuOPoWM73i9VrU6NCIVdytOI0DvX9TP0L3nlLAA==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/l8r475bksqrh6mwni50ckxs2qv72l4xy-unit-virtchd.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/04wacjyv9x9js1mn69wxx492bxk5nq75253zdkdldkkrw2r906ix.nar.zst
+Compression: zstd
+FileHash: sha256:04wacjyv9x9js1mn69wxx492bxk5nq75253zdkdldkkrw2r906ix
+FileSize: 568
+NarHash: sha256:1wzcigmgck7md24h8llln49jm89axs5k01i34rx88jlwkrl3v8vy
+NarSize: 1312
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 h5cgv53kvkbsvfwsfjq3lb01zwa24yfc-cloud-hypervisor-55.0 k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: sqzlbdygijmrxxcw9577hi1ypbik3cq5-unit-virtchd.service.drv
+Sig: rime-cache-1:+8JZkrcbDq2qpxrR4Rpsx2CGVWSyqxsCNsm35UFecXRUbhndQzuiMdf5ooYvPg96ubXzXo45u2zNxG+xjpkgDA==

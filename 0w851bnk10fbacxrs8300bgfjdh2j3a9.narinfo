@@ -1,0 +1,10 @@
+StorePath: /nix/store/0w851bnk10fbacxrs8300bgfjdh2j3a9-iso-codes-v4.20.1.tar.gz.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/092cclqfxli0p88yl2zsa7yyci6nqf175bvv5n92i4nzadn292rx.nar.zst
+Compression: zstd
+FileHash: sha256:092cclqfxli0p88yl2zsa7yyci6nqf175bvv5n92i4nzadn292rx
+FileSize: 1416
+NarHash: sha256:0nc4gqir32v1c2gl8kl6jzh9q09nqn145bp7206s75j9ibfykvqx
+NarSize: 3672
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:mS/9XnGnbs7Mesgcwua3NjIYOp3lKZqvEOJsryU3WWgCC23BvMJKA8gCWfcsYuYgkyB524pYor6YaG8GZUwmBw==
+CA: text:sha256:0025cmfcmx8bwvsnkz7x2byaapd4hdx87cpblh7a0m99i4m57di3

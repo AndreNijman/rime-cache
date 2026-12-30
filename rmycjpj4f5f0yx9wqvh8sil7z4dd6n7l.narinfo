@@ -1,0 +1,10 @@
+StorePath: /nix/store/rmycjpj4f5f0yx9wqvh8sil7z4dd6n7l-mariadb-connector-c-3.3.5.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/16k2mq9gy1b6i6ssr244jrdmws4s2ssnc33812nz2r8k2way10yj.nar.zst
+Compression: zstd
+FileHash: sha256:16k2mq9gy1b6i6ssr244jrdmws4s2ssnc33812nz2r8k2way10yj
+FileSize: 1748
+NarHash: sha256:0m40r7w8c2qv0hmihinck379wbh3cd47ba9p8gkrklsd72694abs
+NarSize: 4560
+References: 2c7g4d1a3xwl8x0rml54xynqg3n0d39k-openssl-3.5.10.drv 8fc08dvv689yh1gx8f5fjlq54yjz8dfx-curl-8.24.0.drv 8vl5lz6q2dq801x3zfc9lq2r9v6k022m-glibc-iconv-2.44.drv j45ljysy22qbjvdaq4rq5ia5nb77vwlv-source.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv m0n3mkr8f6ky57mc8h83qywp03h9h8cn-zlib-1.4.drv qb8gmjgbkmdv6dzw4xpqdhm5xsfkkgx3-mariadb-connector-c-fix-cmake-4.patch.drv s2phhnabpzqwygpkx69mc0c10s0zkj73-zstd-1.6.0.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vr1xi1pvlir9g4pjl4srpzvz9y83r3pj-e8448137f3365568090d5c0d4051039ddc1cdb6f.patch.drv wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv yryjsv24bc7ksb5pj7hk8jh2rz0yj09g-cmake-4.5.1.drv
+Sig: rime-cache-1:S1Ig3HiohLffX+FzhVYT4EZTyzR00Gjh/2Epg6Q13/WnT7bmAbeBXoEaDqibO/9xF9kvyf5hM4hme1nZQeEeAg==
+CA: text:sha256:1fhq5pgk4llrn0q1m11axb2s06xzadrmdzrrmdkc2vqx9a97qx4l

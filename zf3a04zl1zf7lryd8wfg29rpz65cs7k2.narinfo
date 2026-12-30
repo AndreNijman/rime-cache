@@ -1,0 +1,10 @@
+StorePath: /nix/store/zf3a04zl1zf7lryd8wfg29rpz65cs7k2-sudo
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0d8yg3syg0inp2igw86cvrnm4wp60y9hpqxiw4441viaf8n4pgq7.nar.zst
+Compression: zstd
+FileHash: sha256:0d8yg3syg0inp2igw86cvrnm4wp60y9hpqxiw4441viaf8n4pgq7
+FileSize: 411
+NarHash: sha256:1kkwdf1s423xdk0fj2cfvjkpv8407h7ydkfb4d06gyw3dfa2fgf8
+NarSize: 872
+References: q76h188d5hfmxkqxkavljz0vl482sq7p-bash-5.3p20 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: z157qpv4rvabdmlnbb150svh6k7c1q30-sudo.drv
+Sig: rime-cache-1:rf6p8Fkr9mwPHteItcj7Q0GUmPomUMzX0v6fVVvVnKJskiveHrY6HCqxHkhbMnicCn4oJg95lcjoPuY8UVEGDw==

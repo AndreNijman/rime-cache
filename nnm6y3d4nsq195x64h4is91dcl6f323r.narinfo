@@ -1,0 +1,10 @@
+StorePath: /nix/store/nnm6y3d4nsq195x64h4is91dcl6f323r-spidermonkey-140.17.0.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1mjzsmj5n705d44hd6mim6arrf19s463c4y6689b94y1qr7gazqc.nar.zst
+Compression: zstd
+FileHash: sha256:1mjzsmj5n705d44hd6mim6arrf19s463c4y6689b94y1qr7gazqc
+FileSize: 2551
+NarHash: sha256:1ya18crbl0k46p86vvhj4z3v90k99yfzi4qn6597vi7qwv8q2gx2
+NarSize: 5920
+References: 2v6krwpx2md777nz6vr7irva5mxva5wk-python3-3.14.11.drv 3r3dvxxb7n6hkqwd7h8zq39xpy4rvbgk-gcc-wrapper-16.2.0.drv 3v238khingccmb5nsndd35sv17k2dxqk-allow-system-s-nspr-and-icu-on-bootstrapped-sysroot-128.patch 6m4lz701bgbzzbcjmm4xi9wj357civpl-ppc64-explicit-elf-abi-support.patch 897rmahvd2snxk2xrm87m64v2183pd9q-pkg-config-wrapper-0.29.2.drv a5brf1j052pj4lw4kbr123wi90q9jyyz-always-check-for-pkg-config-128.patch anv7rcf1gag3a3dcsmv1kppb750f7alj-rustc-wrapper-1.100.1.drv aqgag5n9q1j2bzrrvk55w101iz5jw6nb-readline-8.3p3.drv bqr754xnw75rkvikarz5i3rp505piq38-python3-3.13.18.drv cqjylqdrr279r25ihc2dqawadwx71par-icu4c-77.1.drv d83gkpwdwqs84r2qgmmdkd0x8fdv98xz-rust-cbindgen-0.29.4.drv ipvaq7qb25x8bn3pyh7q7k6g6ky5f1hc-zip-3.0.drv k91517n06bdaz96qmv6fh32z5ydalzyc-which-2.25.drv kdrc6bjz1kc56s83y6khx8wb79hir19q-nspr-4.41.drv kkmf4r54ddccqsfd4m0jk1cg0xy4m586-9aa8b4b051dd539e0fbd5e08040870b3c712a846.patch.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv m0n3mkr8f6ky57mc8h83qywp03h9h8cn-zlib-1.4.drv n5227gppvi44rkjcgf3y6g8di92qpg0g-gnum4-1.4.21.drv pa89gr5841wqimz0ifs0adbhgxv02cr6-cargo-1.100.1.drv rwnw6fp4jnxm11id3m86zcc5xjyw4ynj-llvm-23.1.7.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh sivr2r3ns5zvr2ixq72gqrgw0aw2g13n-perl-5.42.3.drv sy63h5rh65crhrpr2imz5vc99zhnhz0y-rust-bindgen-hook.drv vb3r3g9d2ycdrb3j9ffy9x59mkld81vj-firefox-140.17.0esr.source.tar.xz.drv wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:opWgNsvYS5C3YV+Zg2mEZ+rQ6VVQAiJ46om9EkGyWpOd2gJPeVGIW6ct5fEpl+qaCMW7ll6o2EsiIHfHZqnPDw==
+CA: text:sha256:0098k83qcm7dvc3apj6x7wwd1mi0jfv9k3gmbf83cjq7jsda1b7m

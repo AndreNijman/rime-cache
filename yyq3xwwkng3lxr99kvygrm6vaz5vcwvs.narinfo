@@ -1,0 +1,10 @@
+StorePath: /nix/store/yyq3xwwkng3lxr99kvygrm6vaz5vcwvs-setuptools_rust-1.13.0.tar.gz.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/0v4myzjmpl0jn9xp49d45lv2aarl4f2136k920116dfkbazn7vpw.nar.zst
+Compression: zstd
+FileHash: sha256:0v4myzjmpl0jn9xp49d45lv2aarl4f2136k920116dfkbazn7vpw
+FileSize: 1399
+NarHash: sha256:0h612mwlcp9ci1nkm3fm7vxz72fbbnivgcjx6by0xlqiy8j8rrsl
+NarSize: 3656
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:oDwx6jesmcp1GWSJz/4qV1T0cHeL7cSPJibXiD14XXVvMD3rEVt9QR8HkpvQhjcL5RwkC1BtkD1nNXd36vRcCQ==
+CA: text:sha256:1gsqcpg5m796yzmkpcica0dck08r2lhh83dgcp7kgzizgfkaq3m9

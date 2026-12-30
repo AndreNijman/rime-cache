@@ -1,0 +1,10 @@
+StorePath: /nix/store/rbgsz3fwlm2jf1wrsa25hydlpf9dgbdg-unit-reload-systemd-vconsole-setup.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/0ymp41abnp8f2869limq3rdc2yz17rhvy5r68x20pf4qjclxvzw1.nar.zst
+Compression: zstd
+FileHash: sha256:0ymp41abnp8f2869limq3rdc2yz17rhvy5r68x20pf4qjclxvzw1
+FileSize: 702
+NarHash: sha256:02jqrfx55m66rwh0zf3sds2m99q3yjqwpv93b672vq1vf9aisbl9
+NarSize: 1600
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 ih3n4pjsl5smmkfk48lhq4sn7101wap2-X-Restart-Triggers-reload-systemd-vconsole-setup k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: w22kncywrad0s7hcy0kda2hb90ab8ni3-unit-reload-systemd-vconsole-setup.service.drv
+Sig: rime-cache-1:5H9xhN+bl1jqXDsOzCGPPU1Uvea9iPWHxLOLrGOYtReS8/kwgoTUl1RZ89l4EJ+iZVAIcNSpQBIO0orOAnQOCQ==

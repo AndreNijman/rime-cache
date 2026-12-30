@@ -1,0 +1,10 @@
+StorePath: /nix/store/55s7mn104jqrf836zqrjpf1i8kkawd3a-procps-4.0.7-binlore.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/10kr9qs4mj0h2b1qn12434nii3wcsc67hwjbcan7mssr6i7vzdnz.nar.zst
+Compression: zstd
+FileHash: sha256:10kr9qs4mj0h2b1qn12434nii3wcsc67hwjbcan7mssr6i7vzdnz
+FileSize: 1281
+NarHash: sha256:0n36q76hgvzl10x52i6lk5y5vhrr2jihcygl850c60phn1qr5an3
+NarSize: 4128
+References: 1nw0xx8kbnk8hg7xwqm09plvz718mbfh-procps-4.0.7.drv 6m2l7h1f5556gpz1y9qz353aphyc5zsr-source.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p9vyic6f05n281q5078nc1ykjsiz0l65-yara-4.6.0.drv r31k687dg9xv6civl587q26vdkm4rxhl-procps-4.0.7-lore-override.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh v5jxmpi0w6zmm6v94fd11zd9942m79lg-yallback-0.2.0.drv wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:9OOSj8fqCjje6VZ99k4r2ZRQggmyhlLKDxBHxePzLAba8yoTUWGFJimycQXeXrox8jTYrcx1GhTXzunTj6diAA==
+CA: text:sha256:1a006rcn98a5ajqhpc78d36fwcg7rvbd65hb86257nl3cb7552zw

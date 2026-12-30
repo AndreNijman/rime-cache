@@ -1,0 +1,10 @@
+StorePath: /nix/store/68h4arp8dkm7k6vhip78zdv3d18gv1ck-gjs-1.90.1.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0i3z0kriipzx5kxjd0mmrd84537bzrgzqzs93b3kq6si8c50ay7s.nar.zst
+Compression: zstd
+FileHash: sha256:0i3z0kriipzx5kxjd0mmrd84537bzrgzqzs93b3kq6si8c50ay7s
+FileSize: 3202
+NarHash: sha256:1kg7mwj1q0wr77rf84k6jiq7594v9717igfkpnqqmvccmq4p5n76
+NarSize: 8344
+References: 12bjsmqq7wbzgymsf26rc3gsyh8ci3x0-gjs-1.90.1.tar.xz.drv 2yx0ywmbrr6qvqfvx72mjidaqdspcglh-make-shell-wrapper-hook.drv 46jr4jhj2c8fnr58rfaxg1gl80rw2knv-libsysprof-capture-51.0.drv 4c6gzczs7fn34jqqxqfm0a4rfs03c9d9-meson-1.12.1.drv 5jd083mvia83l7kprqyahi2wqyafkdn6-gtk+3-3.24.52.drv 897rmahvd2snxk2xrm87m64v2183pd9q-pkg-config-wrapper-0.29.2.drv 9r0vbyybv4yg40rr5l7gmcay9xki77vj-gdk-pixbuf-2.44.8.drv a5hcw2kz5ckvfcg3mr8s3rz06l0fajlr-disable-umlaut-test.patch aqgag5n9q1j2bzrrvk55w101iz5jw6nb-readline-8.3p3.drv bap88xz042hjjmmr2kz1v0n4j1nf100a-cairo-1.18.6.drv f90s04g65xv7m2a6c6kb2r95wggj7bi4-dbus-1.16.6.drv hdfgk3svgv6kb2n7zx485ihzsgpfb062-disable-introspection-test.patch hi3skj1nfqmj7rzyy91j516gcbcy0d16-fix-paths.patch hv87c0wa5dan075xz1jq50xbrrfbij7x-at-spi2-core-2.62.1.drv iiyylma4gsry144ym7a66y0lq95v46np-harfbuzz-14.5.1.drv im64jw6k7nf4bqgx8a3wrs09wr9xf2jl-gobject-introspection-wrapped-1.86.0.drv k91517n06bdaz96qmv6fh32z5ydalzyc-which-2.25.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv mcrg7r6cg4swd6zpf8hma8h7fknfndy1-pango-1.58.2.drv nfs82sjhyrigzzyvyq90c4jrh2m3ccb2-installed-tests-path.patch nnm6y3d4nsq195x64h4is91dcl6f323r-spidermonkey-140.17.0.drv r989dk196nl9frhnfsa1lb7knhbyjxw6-separate-debug-info.sh rwph08a4zjyh2xg0pqkcnqx581y0iira-libxml2-2.15.4.drv rwwahlmnx0n0yfs57nwkn5c1d5dfm9j3-ninja-1.13.2.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh v0y0az3ngfjajkj2cdgnr5k6sra9zsq9-glib-2.90.1.drv wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv y6yypcki6zrrv31lsw2k43g7j3k09vdk-xvfb-run-1+g87f6705.drv
+Sig: rime-cache-1:LaWoVfCP6AlW8qPbK5S6ky6Mb1XwujrC5se8qLf2EYLd8u2p2hR63kEEdrBLII6/cRfxnno/020QLcbO2kQGDg==
+CA: text:sha256:1zkvrbg9wx2rk910b8i3hym1ms86y76hfnl1r5da91pyfcq2hq2r

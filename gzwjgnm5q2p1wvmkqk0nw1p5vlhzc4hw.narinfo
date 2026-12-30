@@ -1,0 +1,10 @@
+StorePath: /nix/store/gzwjgnm5q2p1wvmkqk0nw1p5vlhzc4hw-udev-rules
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/1cwr3dq17zlkmi5rv9fqimyw00dh72grbwm7kha9n59vhr885719.nar.zst
+Compression: zstd
+FileHash: sha256:1cwr3dq17zlkmi5rv9fqimyw00dh72grbwm7kha9n59vhr885719
+FileSize: 44429
+NarHash: sha256:1ayvn5mfifx5294wv65i7rhh5h4nq4793ad8x9jmnfady8x2h4yp
+NarSize: 306672
+References: 0apk7lwg2wy2mzi6w38ahy4w84ps779y-hplip-3.26.6 2blkj5d4na62lbrcirynm6b3fgkmx3is-libmtp-1.1.23 49732f8zf2czfpkf0jrfdbj5m91zr7fl-system-config-printer-1.5.18 6hhmiw5adik5nx756fq9lpr7srf9f0dh-udev-path ad30iy4xq94gj1r1sd0rwnxayi1y395k-mdadm-4.6 gjdh4rhkj66mh1pa3w3x6q8b6wc21zyd-acl-2.4.0-bin h0mb91rlfw4zxsf3mcc9pxxr8g108b7a-util-linux-2.42.4-bin iwfhqgvk71insygdpcq3585qbwz355a8-bash-interactive-5.3p20 k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 kqdcq8iywp6pp7qg1ba0rxv2dcvpvzc9-libinput-1.33.1 m24zcwhziy21dwhcb941j5bjwil5c3g7-nvidia-modprobe-615.71.09 p4m9916hrj785snbp6pgwxxyhcsxkflx-ethtool-7.2 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 q76h188d5hfmxkqxkavljz0vl482sq7p-bash-5.3p20 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2 scyd9x9gbk2a09skdfa1lsrn8qxz1vp0-switcheroo-control-3.0 y9mp9b1rhz66kj75mapgj4v8fwih1yb2-lvm2-2.03.41-bin z7l57h1alss0bimhagl5jphv9aqdxdk2-bluez-5.87 zmxp6i09zwcmn90qkqlby0xc19gw5ag8-systemd-minimal-libs-262.2
+Deriver: sqgq85c83rvvpgafmchabhwhgn7bziri-udev-rules.drv
+Sig: rime-cache-1:5ouUYeOfKbP7pBqstjjMJUZncDI24rnaHmVBisZnk6mFEvihMwLNtO7qJUR5h0cEAtq+5FmEcUqF5FaQBf9HDQ==

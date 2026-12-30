@@ -1,0 +1,10 @@
+StorePath: /nix/store/485imfrskh6acl5y7glpb3ykl16mrj8b-wayland-scanner-1.26.0.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/1fg952iwg01lxcrr1bzv9kiwgzv8fg5cxjjn8ysgwmp94xq1xm6r.nar.zst
+Compression: zstd
+FileHash: sha256:1fg952iwg01lxcrr1bzv9kiwgzv8fg5cxjjn8ysgwmp94xq1xm6r
+FileSize: 1327
+NarHash: sha256:0fawdvm4qhmp8j1kaclyzdvli0d1iw4rf35cslwylqqdnhn5qcl6
+NarSize: 3416
+References: 4c6gzczs7fn34jqqxqfm0a4rfs03c9d9-meson-1.12.1.drv 897rmahvd2snxk2xrm87m64v2183pd9q-pkg-config-wrapper-0.29.2.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv qyin2y9qwgbqc45cwh5mll6lv5g2vhn0-expat-2.11.0.drv r989dk196nl9frhnfsa1lb7knhbyjxw6-separate-debug-info.sh ri0ddva7i1w6720awrms3k5nn5l3akpk-wayland-1.26.0.tar.xz.drv rwph08a4zjyh2xg0pqkcnqx581y0iira-libxml2-2.15.4.drv rwwahlmnx0n0yfs57nwkn5c1d5dfm9j3-ninja-1.13.2.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:rOvTxChbvz46pPlS/vbpderKPARXE5WVOx1RbBEkc3diMJdDNVHK+Jb8X9TpYeuvRyhG0CRo06bEnQ4PkRDeCA==
+CA: text:sha256:00071iy35fmv5xwnrg7lkb552b37cba7ais44a2i4akip7wnm5sw

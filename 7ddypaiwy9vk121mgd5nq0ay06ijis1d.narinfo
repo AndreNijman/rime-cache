@@ -1,0 +1,10 @@
+StorePath: /nix/store/7ddypaiwy9vk121mgd5nq0ay06ijis1d-unit-script-suid-sgid-wrappers-start
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/05p67bpzblw62zfb3hk1wmwnnb29wn6gyajislisnhrqpcqdk682.nar.zst
+Compression: zstd
+FileHash: sha256:05p67bpzblw62zfb3hk1wmwnnb29wn6gyajislisnhrqpcqdk682
+FileSize: 1497
+NarHash: sha256:12p0ccfdw187irpx7w3vq18fai75k6xnjpd3jkwkwh0n7knxbq90
+NarSize: 6384
+References: 4k43svf6hhw3axsml9nvdc6zac3j2ppx-security-wrapper-su-x86_64-unknown-linux-musl 4kaf0l1wjalrbnxlsha9lb0pcr44aiza-libcap-2.78 516wga0n6rnk1rb3qp6scs8c7lx860f8-security-wrapper-mount-x86_64-unknown-linux-musl 815rpivqwdpdy6d9ls9w7ibm5wqif0n9-security-wrapper-newgrp-x86_64-unknown-linux-musl b9j4mlbpfvghpsdykzjl9b1986y5r406-security-wrapper-umount-x86_64-unknown-linux-musl cdz29ymmg8dsc1ajsc6n75ilg8pmhph9-security-wrapper-pkexec-x86_64-unknown-linux-musl gyhmyi6jpbx3y67k1zyijmwpgwvp2sv6-security-wrapper-gamemoded-x86_64-unknown-linux-musl j8cnpi1fbsj3p0v3jhm14yq0b528mgni-security-wrapper-sg-x86_64-unknown-linux-musl kq2686a8lkphzlm4ipfv5zfk2b2z2sxq-security-wrapper-sudoedit-x86_64-unknown-linux-musl q76h188d5hfmxkqxkavljz0vl482sq7p-bash-5.3p20 qiqlxkzma7rd31m1kszqvpsps788sxw1-security-wrapper-passwd-x86_64-unknown-linux-musl rakwbrxyfyxv464mxrv46bfckd3pz13g-security-wrapper-newgidmap-x86_64-unknown-linux-musl rjlzx13l19w7y62x9c9bmwfrfnm8mb09-security-wrapper-sudo-x86_64-unknown-linux-musl rz32gisq0g7lvjpgr5c0qi6dlqhk0z3c-security-wrapper-unix_chkpwd-x86_64-unknown-linux-musl y5z4n446y2jbx6c6sqaq88jqzk6cav3l-security-wrapper-chsh-x86_64-unknown-linux-musl yihi8b7p0qll8qnmzms2chj59vmkmk5n-security-wrapper-newuidmap-x86_64-unknown-linux-musl zp46bbvvs8xgkb3fjlxgljrn0gwfm6vg-security-wrapper-fusermount3-x86_64-unknown-linux-musl
+Deriver: hkli41dbml4k03mcxafdhk6v15n3k72h-unit-script-suid-sgid-wrappers-start.drv
+Sig: rime-cache-1:3rNhkkIqJjZILBjkgMKqud0jLSzs4qAtttqPqlVUUtaqEKm6YH9FPY749L59Zk8vfBe4vkApRgHk5NPV2K8oCA==

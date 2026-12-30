@@ -1,0 +1,10 @@
+StorePath: /nix/store/1ajllcvqdi37a11p3w1nrs1zys54xw7r-unit-xfs_scrub_all.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/049dv9sj2ifqp84ljwbaxzg97fbv3641j063v8m7dna2vrlm9y85.nar.zst
+Compression: zstd
+FileHash: sha256:049dv9sj2ifqp84ljwbaxzg97fbv3641j063v8m7dna2vrlm9y85
+FileSize: 570
+NarHash: sha256:08n0a02jb0r4hadx34qfar68xvvqcfvdicbnmm8w9hd6qizikjzk
+NarSize: 1320
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 h0mb91rlfw4zxsf3mcc9pxxr8g108b7a-util-linux-2.42.4-bin k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: ww19n0nwyyk866axw8kzihn7l7na1z1h-unit-xfs_scrub_all.service.drv
+Sig: rime-cache-1:A7ZaEBImpgS+N6X1ecYEz9ytjFrXyMSclUHO/R3yUUXxkM86kVdGbuLSOsNJ4/MWQrcp4GnFpTfUpZwJXHIMBA==

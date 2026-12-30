@@ -1,0 +1,10 @@
+StorePath: /nix/store/vx2lhlq2qcabblzf7kgjsha1rzyijpnb-unit-NetworkManager-dispatcher.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0755cfbslm3s18zrmzyq4cfgk5f92i3n4x49yjdl5n871s6dlz8q.nar.zst
+Compression: zstd
+FileHash: sha256:0755cfbslm3s18zrmzyq4cfgk5f92i3n4x49yjdl5n871s6dlz8q
+FileSize: 687
+NarHash: sha256:02ypdic6i2m1d741nf1rsf5df7w8vxrf1da14hd1fyhbwqf1jblj
+NarSize: 1736
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 cwbsmhrwnr0whj1z3ycglvsg4zgbrapj-iproute2-7.3.0 gn9bvav1xf71npmg5ah5ci7rdqj4gdc9-X-Restart-Triggers-NetworkManager-dispatcher h0mb91rlfw4zxsf3mcc9pxxr8g108b7a-util-linux-2.42.4-bin k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: 08jgnx2dn4jgm6y3kc3wybql2l7xciis-unit-NetworkManager-dispatcher.service.drv
+Sig: rime-cache-1:39zXdVEIe+6bZAtFa+23y/8R7PsG9CIfhQD3esC0u03RbtPFzeB36ojlv2nxm1V285Zr50L+6OI/uwnSP6LECw==

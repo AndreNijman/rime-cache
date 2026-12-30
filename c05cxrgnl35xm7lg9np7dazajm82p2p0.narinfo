@@ -1,0 +1,10 @@
+StorePath: /nix/store/c05cxrgnl35xm7lg9np7dazajm82p2p0-libshout-2.4.6.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0jq8s6sq5wzgdv4njavpjbxx2rxq7ajaci54rcxp7cafslkhywpj.nar.zst
+Compression: zstd
+FileHash: sha256:0jq8s6sq5wzgdv4njavpjbxx2rxq7ajaci54rcxp7cafslkhywpj
+FileSize: 1338
+NarHash: sha256:1k5aqcmd2i6ysmqfmw64jzlcy4s6cjjgp7gbgsp6q95f8dshla2f
+NarSize: 3320
+References: 2c7g4d1a3xwl8x0rml54xynqg3n0d39k-openssl-3.5.10.drv 897rmahvd2snxk2xrm87m64v2183pd9q-pkg-config-wrapper-0.29.2.drv ajql5ayp62qz5fd1ca5gakgf3irw4k9k-libvorbis-1.3.7.drv b15y4xmwvd19h62lifyvx1nl6xanrnyd-libshout-2.4.6.tar.gz.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv m46chs5zcm2wxvp8sg635in2nm3j9zzk-speex-1.2.1.drv qcqwn5crk0krkha0x8fmhsswj0azjxwg-600fa105a799986efcccddfedfdfd3e9a1988cd0.patch.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh w4hxic9kldbyckhwf540k0n4fqslpdnx-8ab2de318d55c9d0987ffae7d9b94b365af732c1.patch.drv wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv yrn0f1adi605n79mpydhwkddi8f758k3-libtheora-1.2.0.drv
+Sig: rime-cache-1:pNdpjXUeoIoge9J3i29MVhu7o4ONIhFjJB+0KABtbyGGqnmQg3xi/scpQ/aoLfKiL8b4lTR/cyVx1zhQcPlDAQ==
+CA: text:sha256:02bxmns56r1594j1jhcwgw82sq462d887yv1gh5923dkf40a1v2n

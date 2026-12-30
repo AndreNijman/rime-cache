@@ -1,0 +1,10 @@
+StorePath: /nix/store/dqcrwn6wnqlxahx8j3r0jy4x3g521s6m-autogen-5.18.16.tar.xz.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0g0skkvlhm65z4wxanm7fkyk9ly3i6i80hmp76i4p9midn00zr88.nar.zst
+Compression: zstd
+FileHash: sha256:0g0skkvlhm65z4wxanm7fkyk9ly3i6i80hmp76i4p9midn00zr88
+FileSize: 1405
+NarHash: sha256:19m8j7wlia95wmbr6ng11scggxvs6c8gl7as6qxp7xawr3lrqdbf
+NarSize: 3672
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:Zy8dt7RRjIpS9WhVzexi9l5sGLa1t6jarNsb3bGakeYZRpg8ZYVJ2g01qzMCOlViaV7QLDsNCvrbASmFSz9ZAg==
+CA: text:sha256:1g4qhh5l0wg9sbdmk9qabv4jwrll7x75k1w97axjr5i6d8zl899z

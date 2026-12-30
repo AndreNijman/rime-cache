@@ -1,0 +1,10 @@
+StorePath: /nix/store/z9r2kw59yddx1yxjwzvy94zwlm6cbl9i-adns-1.6.1.tar.gz.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/07957jqhm7wcsn7hs4cinc8yj98yb4agd71v435l549d3l2xqcfn.nar.zst
+Compression: zstd
+FileHash: sha256:07957jqhm7wcsn7hs4cinc8yj98yb4agd71v435l549d3l2xqcfn
+FileSize: 1424
+NarHash: sha256:03588sfzl9bfjd0kw3fbxc834fp3vjgfjzlnzdf3hbxfh0iwiqyi
+NarSize: 3672
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:pyR35X7HH2pjM5MPhlGrR9DnjoUmozrDiTdfZ9ZMV6iYuUzUXL5RW4Gerb/IzowLzn/lblCPreOliw4XPy+nCQ==
+CA: text:sha256:0p6vc8bdgl1vihv1mzyc4pmjih42v1qy33ar9x17k0rl67kzxqdw

@@ -1,0 +1,10 @@
+StorePath: /nix/store/zbrvvmjm29k26r0wa575jpaq5k027ycs-40_suse_05-sprintf-overflow.patch.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/10jjr1nsn0aavf3rb3cjhb7g50ff4v1pw3z0bm1vy8yqwfq6qpim.nar.zst
+Compression: zstd
+FileHash: sha256:10jjr1nsn0aavf3rb3cjhb7g50ff4v1pw3z0bm1vy8yqwfq6qpim
+FileSize: 1439
+NarHash: sha256:06bm3w6zfdcvgg39yp8pq4ga2aqd98rcbqn7wdy2akkjab3dia5h
+NarSize: 3776
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:+ipQiRA7RKHGuoc7eBj9SRHYHHD/cy3Xe1snTozh3AiVvMs4S/OuhGdvRZZDyFUtC2onf4HK/hi80dO5SHNKAw==
+CA: text:sha256:0mavp4k7q9vz1p1ycrw04zrr0nq6sqrfldb8b7p63vd90gdl3985

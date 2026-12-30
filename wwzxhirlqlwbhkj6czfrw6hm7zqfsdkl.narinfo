@@ -1,0 +1,10 @@
+StorePath: /nix/store/wwzxhirlqlwbhkj6czfrw6hm7zqfsdkl-rime-vendor-verify.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/0xcvwv76yjhgs26kjkw2f5103bqirj7g4qd7jvb667d1lj13x6jc.nar.zst
+Compression: zstd
+FileHash: sha256:0xcvwv76yjhgs26kjkw2f5103bqirj7g4qd7jvb667d1lj13x6jc
+FileSize: 2285
+NarHash: sha256:0yfl17swzb6wk1r9m7366b5g9ggg00inx0f1r4rgqba4ba095r2m
+NarSize: 5176
+References: 5wi7ygyj3q845cjli6bnm8cjwzxw8zp8-gnugrep-3.12.drv 6p3k6fszi6x6aqxl3jjg96m7wp1p9cmn-gnused-4.10.drv 7xcf82j8m2l2ky6fy9g905xj58hflkjp-ShellCheck-0.11.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv 8fc08dvv689yh1gx8f5fjlq54yjz8dfx-curl-8.24.0.drv 9yhdfawjqnmsm4g3g4ax16hwdg9p0r1c-gawk-5.4.2.drv cs0cr1378fyydl95s6b5kvp1hd4dq9k4-gnupg-2.4.9.drv galhbcbzvjf53n0h8gdh43wj0d5j2i59-xz-5.8.4.drv hlzb2g22m4rj8r5pjw0y14yndbzcb9y0-cpio-2.15.drv ik1985j1ggjkq3dpwlvm60sg917qq41i-rpm-6.1.0.drv j6v69fg7wpvl1bcq9b5wlisw6n89fr44-rime-vendor-block.sh.drv kncf1v5y9xamhyg8i9hwc875kygnlp79-gnutar-1.35.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh m32yd9hk6h7qcba40p7bwhz2axzj0q03-coreutils-9.12.drv s2phhnabpzqwygpkx69mc0c10s0zkj73-zstd-1.6.0.drv sdb4g5mb42mrji3hmmsi4l7anm58fggh-binutils-wrapper-2.46.1.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv wkpimrqd28zvr8lz54mrng95akfgdw6n-gzip-1.15.drv
+Sig: rime-cache-1:eOZ2l2Q0sEJM+dDUpSsL0BFibaBgiOlRxG54NblZ91QnzNWYxAk7nsDou3AutzuXrYUM89C7lt4kLAWvjZM1BA==
+CA: text:sha256:042ri6qp4kym0ki8fv9wi90c78kvkyggawx8857skb0r9pgqaf7b

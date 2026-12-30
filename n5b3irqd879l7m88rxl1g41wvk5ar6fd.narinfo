@@ -1,0 +1,10 @@
+StorePath: /nix/store/n5b3irqd879l7m88rxl1g41wvk5ar6fd-unit-podman.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0lhp7bxwjc2rwshs7d53cwxw0m9mz9jm4f64lpfac9h9z3jkr9x8.nar.zst
+Compression: zstd
+FileHash: sha256:0lhp7bxwjc2rwshs7d53cwxw0m9mz9jm4f64lpfac9h9z3jkr9x8
+FileSize: 510
+NarHash: sha256:16d861iygc9w3f8ada10bgac17afdsbf8dxvfwc6m62jr02pfxx5
+NarSize: 1168
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: i47ajkafacw2i6yr7k4ncl6jjbhj7qrf-unit-podman.service.drv
+Sig: rime-cache-1:1XkVHDV75Lk6a5KiyZL7N/DxZGmaUcBUDrEXpHcHaS/SGf6CpJ8srQaG8iwQG7HZ7jCzXD7jN+9EiYqhqAxKDg==

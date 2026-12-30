@@ -1,0 +1,10 @@
+StorePath: /nix/store/kckwcga6fvhhsnzyd76nfn9619fgnnd5-jbigkit-2.1.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1jas2x493x0v9zvhg0v768b1r95g3ii4jqg66agqpk9y5awn6yfh.nar.zst
+Compression: zstd
+FileHash: sha256:1jas2x493x0v9zvhg0v768b1r95g3ii4jqg66agqpk9y5awn6yfh
+FileSize: 1690
+NarHash: sha256:1pj5ld43i3nmbnihqhcmrm8q6n7aj1862k6lapbgvg374frll3wy
+NarSize: 4040
+References: 0val4hw84irqxcxw95apz0id3by8sg89-jbigkit-2.1.tar.gz.drv 3r3dvxxb7n6hkqwd7h8zq39xpy4rvbgk-gcc-wrapper-16.2.0.drv h6g4x1522l5kwcg9w2n25g5985nzyb89-jbigkit-2.1-ldflags.patch.drv k7gk9zw89gl1l4lmxgb3r1gmk9b5wn98-jbigkit-2.1-build_warnings.patch.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv lzj8wvk17nza3xw5348fi4f4apd17jjx-jbigkit-2.1-coverity.patch.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh swrj00r6ymiw0954hlma035dv51hkr6x-binutils-2.46.1.drv szyfl3091zwswkdvh8by6r6dgac85xf3-0013-new-jbig.c-limit-s-maxmem-maximum-decoded-image-size.patch.drv wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv ydz7nhp2ng9b4m5b6hlq0b7pbwp6g4mv-0015-jbg_newlen-check-for-end-of-file-within-MARKER_NEWLE.patch.drv zz38w7j47kchs5msdzw73yrg1vzvf3pp-jbigkit-2.1-shared_lib.patch.drv
+Sig: rime-cache-1:0T3oBTqhqMFyign0u7nVXrrDPfh2U7Z3u60ZQ/YvAFh9JpL5wchHRlEbwliVBk8xrTr4gs/xo0HtwHk/ugxABQ==
+CA: text:sha256:0d20ygfz7py1sq41sqdr4zsrf20bdfdiy0aj6vgcbyzkzj4ilq7i

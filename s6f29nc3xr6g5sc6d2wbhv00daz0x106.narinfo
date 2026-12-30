@@ -1,0 +1,10 @@
+StorePath: /nix/store/s6f29nc3xr6g5sc6d2wbhv00daz0x106-wrap-gapps-hook.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0dj09c093khvaf8pnw2sfi1v1mb8kz2mvb1l1fyhji7l320rykr3.nar.zst
+Compression: zstd
+FileHash: sha256:0dj09c093khvaf8pnw2sfi1v1mb8kz2mvb1l1fyhji7l320rykr3
+FileSize: 940
+NarHash: sha256:1j5vra2gx5ly90hx9d0l62h3jnc1r8d7j5dkdvknan43fzhbkvjl
+NarSize: 2248
+References: 2rkm5rk6qrblmviad2p0mmxqwc6wklck-wrap-gapps-hook.sh 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv c2kkd925xna72mygf9vnsxjv7mbrzff8-dconf-51.0.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vgm993yji09knnjhc74xhf29ixgy8z77-make-binary-wrapper-hook.drv wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:bP0M113eaRwv/VGf/yXrd6f0YMxLAOrCloQGcLdhdPPdFQg08NEpXgE9X9NcJ5rYvjrFcJHyMiycsxKAnssyDQ==
+CA: text:sha256:1i6y7mg22dikirqrrayv37ha4ph39s5a12jqpjra6r6c2qzs42ib

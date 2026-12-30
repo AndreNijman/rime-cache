@@ -1,0 +1,10 @@
+StorePath: /nix/store/rnss6y5d6sg19w3a5r82wszz8yn1j83l-unit-logrotate-checkconf.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/0z39j22ga8mcz97gmzcb415k2ndxj6fkcc2shjx86mplcw1xdgpn.nar.zst
+Compression: zstd
+FileHash: sha256:0z39j22ga8mcz97gmzcb415k2ndxj6fkcc2shjx86mplcw1xdgpn
+FileSize: 657
+NarHash: sha256:0y6sc25652sg4nqph868655s7kqcygba37x85787x3ff9kzrhp5y
+NarSize: 1416
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 n6habrwfg04z03pi6629bzdiw8rrylyw-logrotate-3.22.0 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: cl9ancfvy70hg127hjxnz4d48xzw3x5k-unit-logrotate-checkconf.service.drv
+Sig: rime-cache-1:OYd9MuLWTBphWz2gexe2AZ0jurYojBVfUF6ktaKN3EBRQF+QHL2niKw6SIBBXNVV4EMfvrDhLcm9EoEp+8kGCg==

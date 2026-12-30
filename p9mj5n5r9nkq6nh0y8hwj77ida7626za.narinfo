@@ -1,0 +1,10 @@
+StorePath: /nix/store/p9mj5n5r9nkq6nh0y8hwj77ida7626za-speex-1.2.1.tar.gz.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/11z781m7kp78i868hijcghcrrygjm4pxpj7x8by35k2zb4fxw07z.nar.zst
+Compression: zstd
+FileHash: sha256:11z781m7kp78i868hijcghcrrygjm4pxpj7x8by35k2zb4fxw07z
+FileSize: 1402
+NarHash: sha256:0w9fwmmh2pkkxf34rnk45s3r7na73c4yl9n7cvd701msw4hb98az
+NarSize: 3632
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:tsxoLk77CmQJJBxYQv9CQQPMRCrlXF58Op/dIxPdROkknhaaV0zv0wkYJJKgN+DcRNoW33U3V7Zczr2eFOynDQ==
+CA: text:sha256:1h0wmb3x881jip74rgv955156g3l8m0vmd9y5v8mj8ia5pq1psir

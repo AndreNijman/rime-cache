@@ -1,0 +1,10 @@
+StorePath: /nix/store/zgzsainac7bm5j3xl8kcpq7qnhq70y90-mpg123-1.33.7.tar.bz2.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/156659imvs1fjpd6dms6jwk846dqi2i4p1gbayj2acy4xqbj0bsz.nar.zst
+Compression: zstd
+FileHash: sha256:156659imvs1fjpd6dms6jwk846dqi2i4p1gbayj2acy4xqbj0bsz
+FileSize: 1389
+NarHash: sha256:0jxj89sb1vqwba7n467wia28f45h7pbqcy98pldg8lphbn8fvpcz
+NarSize: 3624
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:3v4YFov4HOdWfcjSscfXNlSIACF5OeHPD5sZF3roqOS0EXA4k/y435pLpuip+9U/XYcHQh2agN66bgWzrAjtDA==
+CA: text:sha256:1pmvl3ap0xd8l173f5bqlcbbvshd9661bn0ax1xb0s9qfa86dxkn

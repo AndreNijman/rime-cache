@@ -1,0 +1,10 @@
+StorePath: /nix/store/zvjlxic2k4kinv5mg8db6xmw4ar1jcgz-guile-3.0.11.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0l1gg40y6bd0fbcfsrmvk2dm9h3s7g7h5vc80i87sd1vvz33w1l7.nar.zst
+Compression: zstd
+FileHash: sha256:0l1gg40y6bd0fbcfsrmvk2dm9h3s7g7h5vc80i87sd1vvz33w1l7
+FileSize: 2039
+NarHash: sha256:0hlgagwydlxd813j9iyiqhlm7k5i6ygg6cdwsmfqk7scmwczaqqh
+NarSize: 5320
+References: 0mqg583pipc6mmv3vqv5achk34widnli-boehm-gc-8.2.12.drv 104l98hfyqbjh776s4wckkgbrvxkpadd-gmp-with-cxx-6.3.0.drv 277n9cv2m43kjm17ycdp7j87kfgw55b6-libffi-3.8.3.drv 2cvsc2vcvdabnlvj0ivwf2zydm7ni897-libtool-2.6.2.drv 2yx0ywmbrr6qvqfvx72mjidaqdspcglh-make-shell-wrapper-hook.drv 36jdvkwcv4w9lap4h1zi0x98nh97arpf-libxcrypt-4.5.2.drv 3r3dvxxb7n6hkqwd7h8zq39xpy4rvbgk-gcc-wrapper-16.2.0.drv 897rmahvd2snxk2xrm87m64v2183pd9q-pkg-config-wrapper-0.29.2.drv 9yhdfawjqnmsm4g3g4ax16hwdg9p0r1c-gawk-5.4.2.drv aqgag5n9q1j2bzrrvk55w101iz5jw6nb-readline-8.3p3.drv cbq2gzqkzlcyjgzk1nn8qz8zvc5piyq5-setup-hook-3.0.sh gwivqk60ly1kf2mpgfmhh1ab2pqri1k5-guile-3.0.11.tar.xz.drv hfr9x8ifhh5pyfw5gbzwiahgglc3pk40-eai_system.patch l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv qbzblp4qfrj8bz5b5l7b0wbf9wgpqgvx-guileImportsCheckHook.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv yr7iya0n174icqkq9yxwpmcayar99pzk-libunistring-1.4.2.drv
+Sig: rime-cache-1:b+5DgxnWfQJkHmI16LXu1XQmh61rpZ5Zl1Ju6p4v0RfuJZEnbRxP6mB7JkPppAzCEWdWo2hf7F556SQG4GwHBQ==
+CA: text:sha256:0sxpw89p4vfzyj1skc3g2imvbp9j2bgmfnq8d6gm32qp14y5v6pf

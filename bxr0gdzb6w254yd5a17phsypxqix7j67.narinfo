@@ -1,0 +1,10 @@
+StorePath: /nix/store/bxr0gdzb6w254yd5a17phsypxqix7j67-yarn-1.22.22.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/1682y4nxdb2g6qm4l8wjczlgg0sniw006d1sgsal91m9k5rvbcma.nar.zst
+Compression: zstd
+FileHash: sha256:1682y4nxdb2g6qm4l8wjczlgg0sniw006d1sgsal91m9k5rvbcma
+FileSize: 924
+NarHash: sha256:00qv6p6g4z0q1pf8kgsps4i5mjsh6sr0pfakxkqx7231lca7jzym
+NarSize: 2216
+References: 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv d35mw315igin66fa660blf04mm8rjf6j-nodejs-26.15.1.drv ki4m6nkkcgzc6pincz0xf1ylcjvfwnl5-source.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh mznpjyfdmaalgz6l0vdg018akmh4rqv0-source.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:Vu9bLWqHGNHkBQAZQgbPojPF4H1cZaG03/QC6xoarXFXhqXhO2/LemDwIWo1dDH/F5YfZdr493XJaalkMFTqBQ==
+CA: text:sha256:0fcdnqbbjj01236l4hb04ziq3fffpfciprm6ypzdfvn0i0vhl64z

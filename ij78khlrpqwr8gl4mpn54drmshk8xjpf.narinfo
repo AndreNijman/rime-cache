@@ -1,0 +1,10 @@
+StorePath: /nix/store/ij78khlrpqwr8gl4mpn54drmshk8xjpf-libnotify-0.8.9.tar.xz.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0nhbw8wixhklzgl1qrmg52s84km41q18i5nxwn5pw35201qi24hr.nar.zst
+Compression: zstd
+FileHash: sha256:0nhbw8wixhklzgl1qrmg52s84km41q18i5nxwn5pw35201qi24hr
+FileSize: 1402
+NarHash: sha256:0bkzil7dwrx7199la85ylf2brqsrsmjy6mq3b3wd52niklphyaph
+NarSize: 3640
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:ABr5Bp/Yj1wMYWqs+M6AGbIGzNUu9yKjJCesPxARsTK7DN0Y4/hpqqAwzLd/MyGij0aNgOO9klKUE1MpC3TpBQ==
+CA: text:sha256:1rwqpa082r3xxic3qv89szqr1f2cg7zpl677573wkps1fyzyc8aa

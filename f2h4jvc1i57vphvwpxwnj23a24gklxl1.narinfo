@@ -1,0 +1,10 @@
+StorePath: /nix/store/f2h4jvc1i57vphvwpxwnj23a24gklxl1-roc-toolkit-0.4.0.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1x144z4hk7bsi7gcl0d8wxhjha12vx6a3j8xsc4h0dv3yv9yh4kd.nar.zst
+Compression: zstd
+FileHash: sha256:1x144z4hk7bsi7gcl0d8wxhjha12vx6a3j8xsc4h0dv3yv9yh4kd
+FileSize: 1598
+NarHash: sha256:0flaxr9pjnr1iqallxjz3gc0plbad5hhhjgvsw78jamf6raw2spd
+NarSize: 3792
+References: 037k91vamzx36z86qr6px55wpws1v5xy-libunwind-1.8.3.drv 05rjd3zgkv43bc8wvm7sxl4pw712l61f-libsndfile-1.2.2.drv 2c7g4d1a3xwl8x0rml54xynqg3n0d39k-openssl-3.5.10.drv 67j8jlfbj37zxh5k4hfd0nd39w3fffxz-gengetopt-2.23.drv 68plym34si3lbs0vk8w35jra7xm9lvb5-libuv-1.53.0.drv 812li4q7ldgwblcz4b43h3d1lyr8m0lq-openfec-1.4.2.12.drv 897rmahvd2snxk2xrm87m64v2183pd9q-pkg-config-wrapper-0.29.2.drv cldl8ffb9c9qhw4h1vs6xvp7sypgn9a9-scons-4.10.1.drv iw20p6qdxkvybj7gp79m53anwc3vhb3x-source.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv qn5bfy843f7zl3ag1smz8gbvhvz88rsg-libpulseaudio-17.0.drv sglxfm6fbf335yr8rbdqw0rnklrdyql0-sox-14.9.0.1.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv xpwrs9jhc4piyk3nf6hy36mnf8hl08x8-speexdsp-1.2.1.drv xpwwnwscgq9bya88sf84zqwwbizvbybq-ragel-6.10.drv
+Sig: rime-cache-1:v59s464WR3Db4PCOI2JMa6JJKp7IcWrZksVB7z1kLXmCTDO+AIJ4aC5IMWVNH4JYHIXxpM2hGnr1NzP/TTBBDA==
+CA: text:sha256:1w1rqrmwajgs5j67zw6az9gppvcrmdqjch7ljjynvyv3hxalrwds

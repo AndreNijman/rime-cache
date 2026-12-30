@@ -1,0 +1,10 @@
+StorePath: /nix/store/1zln0s61fjna8f4ax8bn8k3mikldqj3x-libsecret-0.21.8.2.tar.xz.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1zxkk5m2zi8bh284ybp1gcaglwwzyb38j60jjmnck4jkadm4adh2.nar.zst
+Compression: zstd
+FileHash: sha256:1zxkk5m2zi8bh284ybp1gcaglwwzyb38j60jjmnck4jkadm4adh2
+FileSize: 1402
+NarHash: sha256:0pq9wc7v4kj584qw4rlgmg8vbkvix6hyr7q3pw3rfy0y99lschrb
+NarSize: 3648
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:jhcszdbEbNc+MWDZViNp4DCcGbcwoTKatv7F9/wkNbilvVHD5TjVY7tMtxRy806Sp19aZ+oRxxdldEXgtFybDA==
+CA: text:sha256:0f4sfg4jib329c5g12zl81y8dbidaknvmba1gcx0bbppjaxzbhsh

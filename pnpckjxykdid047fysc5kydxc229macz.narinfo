@@ -1,0 +1,10 @@
+StorePath: /nix/store/pnpckjxykdid047fysc5kydxc229macz-ragel-6.10.tar.gz.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0n84f6m68bhzpjaw3msh1mdqgs3rzac12pjibpkd3b7dkwbkpynf.nar.zst
+Compression: zstd
+FileHash: sha256:0n84f6m68bhzpjaw3msh1mdqgs3rzac12pjibpkd3b7dkwbkpynf
+FileSize: 1401
+NarHash: sha256:1v11k4w9ss5d0r4rzr333sdbqj6jm7jzj2y731025qnk0g1p5iap
+NarSize: 3648
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:Q1fPICuw06a1j37TUVtmFWVldShBUxm8RQ34eHxEfRTX3cXL7K+BRZNtUZ6FgoO65VBNNGnUmc2GdJOpWJUBDw==
+CA: text:sha256:1z4glzw91na4i564wn1vxpvkv8kdi9fcywgb08yhs90p6wahyhyj

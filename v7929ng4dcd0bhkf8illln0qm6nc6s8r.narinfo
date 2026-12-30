@@ -1,0 +1,10 @@
+StorePath: /nix/store/v7929ng4dcd0bhkf8illln0qm6nc6s8r-python2.7-wheel-0.37.1.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1zzd30qxr8sk7lr3867d4sflcvyzbbbzh0zf4g4djar0md0gssm2.nar.zst
+Compression: zstd
+FileHash: sha256:1zzd30qxr8sk7lr3867d4sflcvyzbbbzh0zf4g4djar0md0gssm2
+FileSize: 1354
+NarHash: sha256:1iz0zjin8bxz9kl5jn12jfq7hp6dmc9isc2f1wr43g882g0jb31p
+NarSize: 3312
+References: 1ql2pvy0mgixlz883bdw8mzlirfzijdh-python2.7-setuptools-44.0.0.drv 7dnhi74m7zph7hqa4yl2fahxb9m0ilax-wrap-python-hook.drv 823c3nc6sgcpkam0zpz94qgp68nx38s3-python-2.7.18.12.drv 9rj88wn84wqlvdrkb4gq3y520cf2zimx-python-imports-check-hook.sh.drv bd3x2gbmhv6vh8rx48zbnfgkcfgm5d4n-wheel-0.37.1-source.drv d0rmip5i11lw8xrjvqa3shcl6rjixrf5-python-catch-conflicts-hook.drv jc7paxpg9paly82m85rkrav2h2alvw27-python2.7-bootstrapped-pip-20.3.4.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv q15snnn72pzylvkggg0g4ca4gxl34fif-ensure-newer-sources-hook.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vkmc98xcrkj6idcg6r5gib48y1apv2cd-python-remove-tests-dir-hook.drv wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv zcfh7wwp4gsgd92yb1zfk23152f5rljw-python-remove-bin-bytecode-hook.drv
+Sig: rime-cache-1:UzQNnp1S8ljJC+/ctqXtaoCEu4Ge/ler0IeYkuJmYagmQrYV+c2/cSd2Oy/7e96m2BzZEhQ+2PCIAOOP1RXRCw==
+CA: text:sha256:0a32gf6f88rk33pw4d8lq9wj0ghga0nh6yavw293r05zrq3jwghy

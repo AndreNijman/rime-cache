@@ -1,0 +1,10 @@
+StorePath: /nix/store/hy52nw1rkbrccr2n73qpvpxlzx1vifhn-unit-ModemManager.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/1cw3flc00mzr47jl3lwyvi10xwvk1gk3dciavyfbsf4zw87ksdx8.nar.zst
+Compression: zstd
+FileHash: sha256:1cw3flc00mzr47jl3lwyvi10xwvk1gk3dciavyfbsf4zw87ksdx8
+FileSize: 514
+NarHash: sha256:1yj7z6zcl4fns9k9575r0ghz8w6pz3nj2hl0vhyvnpp2md5mxiwn
+NarSize: 1176
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: dzwnp85f58048rfq2fp6rlw8bhki85kx-unit-ModemManager.service.drv
+Sig: rime-cache-1:KvWdsmSm0jBIj9tiXe2/P2iyfTcaaXRh0eNpA8xUTV6HSs7C30P4so5/z3Rmdbga0QoEpxmjAkq5BVk6CNkVDQ==

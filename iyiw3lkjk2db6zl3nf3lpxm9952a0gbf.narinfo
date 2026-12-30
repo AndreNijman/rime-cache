@@ -1,0 +1,10 @@
+StorePath: /nix/store/iyiw3lkjk2db6zl3nf3lpxm9952a0gbf-cryptography-50.0.2-vendor.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/13s2pv6qrcr4dcqvhawgvwswhgrdc46dwf4wckn85xljn279szx4.nar.zst
+Compression: zstd
+FileHash: sha256:13s2pv6qrcr4dcqvhawgvwswhgrdc46dwf4wckn85xljn279szx4
+FileSize: 1010
+NarHash: sha256:1axzss4lry27azybkmf6g6fn4nj1p9hbdhiakyhfsh8fv3xv8rih
+NarSize: 2440
+References: 7hxl62i1rizdzp2zsp6rr5lj4hqns3c4-fetch-cargo-vendor-util.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv bzmcplkbk9bk9r2rsh7j8rxh3xiwkijv-replace-workspace-values.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh pa89gr5841wqimz0ifs0adbhgxv02cr6-cargo-1.100.1.drv rrm4q3bc11wrz4gwng5q5salcgd1zmmq-cryptography-50.0.2-vendor-staging.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:tQNJIKVwSlbPDa8KnY/Ff1jzW/lm3VqxRTpXcO+USbSYqJpwpR21IqNj2uvQCUcAwU5WkfJyqe6s9FSvEV1SAQ==
+CA: text:sha256:0c4zf82ki1v2h19dz4cmbdp8rgsgf9zw5qy096r9bfwf0gjc24pr

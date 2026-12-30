@@ -1,0 +1,10 @@
+StorePath: /nix/store/m0nwkg7d0l3rkzczw79n42blnxhmnxpi-amf-headers-1.5.3.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1hr78273lsig16pd71962mj7kj8by4cyw3pp38vxdnz7aacj98sn.nar.zst
+Compression: zstd
+FileHash: sha256:1hr78273lsig16pd71962mj7kj8by4cyw3pp38vxdnz7aacj98sn
+FileSize: 774
+NarHash: sha256:1660d7cx43wb369ydsaiss782mj79f3brjfxhrv8jqas7b3z0yvx
+NarSize: 1800
+References: l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv pl8ma34c5mrq6l1bbh0798ig1zal6zys-source.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:KnJZ6h8cYFYQopZxG5SZ1B7TeP9RtGzNcw01HNGttQ0oiF6e19eHJ3r2nTclQA0JHlEe56pdY5ySnzYJLWV8DA==
+CA: text:sha256:1g10i2mm28p0afq9nhv2w67lbzmfjxj8pga10afgavdxqy2z9x55

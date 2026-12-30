@@ -1,0 +1,10 @@
+StorePath: /nix/store/84m5c985cqaxck6lvhcbn862w92gj1v4-ladspa_sdk_1.17.tgz.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1sp0hl6yffbnqm4w7f9d2d53sxf1a5j53yzm2xymyslj13715vlj.nar.zst
+Compression: zstd
+FileHash: sha256:1sp0hl6yffbnqm4w7f9d2d53sxf1a5j53yzm2xymyslj13715vlj
+FileSize: 1393
+NarHash: sha256:05lqdzbzy5r5sv08dv73lxjv835hqp1i9mcyrg20x406c447cl0a
+NarSize: 3616
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:6Mh/2rKx+kgyvR/AF9UAX6kQIlSZunlFgF2fk7ICxJy8rKezfS7Djd7x5olAQmnxYpdGebwCKGL0d3aFKuRtCw==
+CA: text:sha256:0gbxacaak9ng5h6s1a4ijiqjpwfnbx01ld4g03ri9v8pwqy31vfb

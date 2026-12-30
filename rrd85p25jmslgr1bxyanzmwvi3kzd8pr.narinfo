@@ -1,0 +1,10 @@
+StorePath: /nix/store/rrd85p25jmslgr1bxyanzmwvi3kzd8pr-pytest-check-hook.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1x3zkzl5xfq6wp7m85ymqrxbpzi091vwg9z01fpmkisflplkvc0x.nar.zst
+Compression: zstd
+FileHash: sha256:1x3zkzl5xfq6wp7m85ymqrxbpzi091vwg9z01fpmkisflplkvc0x
+FileSize: 974
+NarHash: sha256:0wzhv6lmqqxba26mp96i7yr1lb0v0z57gqyrkjqh5gydan71r6im
+NarSize: 2448
+References: 207wrvwipcdi5ih534672v5a8zwvf0ba-pytest-check-hook.sh 2v6krwpx2md777nz6vr7irva5mxva5wk-python3-3.14.11.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv wln0icnfxlqbyh45n4fmcmzpy3zdpr79-python3.14-pytest-9.0.3.drv
+Sig: rime-cache-1:DCM832T/RyXky086ej+wKriaQeu9eW0GWNjaElOQ4q/XAR3E1+K4KB33sZ82j8bcifUsSSAZX8nDFwokpWQKAQ==
+CA: text:sha256:1aym0dvl6wxnyva4l1idwxg0s26rb9vq5chs39jlrxn70c6y0r2z

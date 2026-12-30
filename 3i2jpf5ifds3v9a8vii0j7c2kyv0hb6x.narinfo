@@ -1,0 +1,10 @@
+StorePath: /nix/store/3i2jpf5ifds3v9a8vii0j7c2kyv0hb6x-mariadb-connector-odbc-3.2.6.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0a2x7is7fh510xfx7x2wg1v7rzr4xb5qdcp00c6ksql4xnm86vrq.nar.zst
+Compression: zstd
+FileHash: sha256:0a2x7is7fh510xfx7x2wg1v7rzr4xb5qdcp00c6ksql4xnm86vrq
+FileSize: 1359
+NarHash: sha256:1jkziddsz7gdhdxah4g7n0vnw36hy8mcix2yy11wz4783a35knnh
+NarSize: 3344
+References: 1wh71gyw28sn0dk6y01nifiwcnbx8c2m-mariadb-connector-odbc-unistd.patch 2c7g4d1a3xwl8x0rml54xynqg3n0d39k-openssl-3.5.10.drv 4w0kc8byij8zvgl2pd1w8mx3ywa8cddq-source.drv 68fz8wvm45rpdj3fsg3637xnm0yk1qyw-unixodbc-2.3.14.drv 8vl5lz6q2dq801x3zfc9lq2r9v6k022m-glibc-iconv-2.44.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lqxh5f246m2c9srgmvmsk89f64bg4bnl-mariadb-connector-odbc-musl.patch lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv m0n3mkr8f6ky57mc8h83qywp03h9h8cn-zlib-1.4.drv n1xqwpnr14gflq4myfsgm6rniz1dc2wj-mariadb-connector-odbc-add-include-cstdint-gcc15.patch.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv yryjsv24bc7ksb5pj7hk8jh2rz0yj09g-cmake-4.5.1.drv
+Sig: rime-cache-1:s2VIcBVKOhBtLzR6ntHD5/86eFN80fPIlilASjpcz7gg4CpjkbQ5Y4jzVwZbIqJoOoHF7i0jT9Ro3wL90FUtDg==
+CA: text:sha256:150cdvqi19mg1q3khv5hqfkdwalslp6qfcsgr8ai8n6a4bl3la92

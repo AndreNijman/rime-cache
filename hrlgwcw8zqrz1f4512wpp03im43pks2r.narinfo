@@ -1,0 +1,10 @@
+StorePath: /nix/store/hrlgwcw8zqrz1f4512wpp03im43pks2r-pendulum-3.3.0-vendor.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/0zskgva6hxya4wbkap7a1f0wznyb5l2y6kx1ck2wszcx3vm7n054.nar.zst
+Compression: zstd
+FileHash: sha256:0zskgva6hxya4wbkap7a1f0wznyb5l2y6kx1ck2wszcx3vm7n054
+FileSize: 1012
+NarHash: sha256:0hmqlsy3h45dqy2l5hr78rxfjcd94qn3d9qkgdkn6zf5i23rv9l5
+NarSize: 2408
+References: 5nh8iiipksbsmwk72qh4p2n0sb762vap-pendulum-3.3.0-vendor-staging.drv 7hxl62i1rizdzp2zsp6rr5lj4hqns3c4-fetch-cargo-vendor-util.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv bzmcplkbk9bk9r2rsh7j8rxh3xiwkijv-replace-workspace-values.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh pa89gr5841wqimz0ifs0adbhgxv02cr6-cargo-1.100.1.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:fhDpFNWwDVWRW1UEAwsj8EvgBUOiebViNYzjVn5nGJg1F+qKAEZj8+o104th6/S/RNljAU4DanyVEzgMMek2AQ==
+CA: text:sha256:144ddn41dsn79k98ypjhcmwbhzl53zlx8j6f48pafkfnrn3srsa0

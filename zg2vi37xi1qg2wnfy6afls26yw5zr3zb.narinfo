@@ -1,0 +1,10 @@
+StorePath: /nix/store/zg2vi37xi1qg2wnfy6afls26yw5zr3zb-libffado-2.5.0.tgz.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1vw6lsm5xihyr68hhciy3dxrsp6d6axcx76chv43f5pm9yjcvf0s.nar.zst
+Compression: zstd
+FileHash: sha256:1vw6lsm5xihyr68hhciy3dxrsp6d6axcx76chv43f5pm9yjcvf0s
+FileSize: 1391
+NarHash: sha256:0fh9slbk4f7z0q2li70qdqy3s8mryynclx33akx6wby13wjryzqs
+NarSize: 3608
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:AtaiW3+Z3DMOmcIJyPXArZQL5ZKsrpxK9EyYDMi852dlZAJECDNhDMCvVkAjS/ncQAEt4xz4Arc9eDhjUP+DBA==
+CA: text:sha256:0gwdch6q27gwygdysszsg5vy2cjrvzlzxra8kgglrfkwxwil6sj8

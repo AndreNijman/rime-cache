@@ -1,0 +1,10 @@
+StorePath: /nix/store/kx3js4zln9fysccz6j0m8b0f9bavn7rl-setxkbmap-1.3.4.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/17zkxl4xgcwwmwmnka6kc1fp488278v9cqcyxv0g102r5vajxf9b.nar.zst
+Compression: zstd
+FileHash: sha256:17zkxl4xgcwwmwmnka6kc1fp488278v9cqcyxv0g102r5vajxf9b
+FileSize: 1257
+NarHash: sha256:0picdy8rfriim5s4fz7d5asd91z73l1zdjh8pn89wnvrlycr6682
+NarSize: 2824
+References: 2qdivh0p6ynnmsrhigg5w1kpib23swhg-autoreconf-hook.drv 3iigvy45iignhknx43qkj6ib1ip6pfp0-xkeyboard-config-2.49.drv 897rmahvd2snxk2xrm87m64v2183pd9q-pkg-config-wrapper-0.29.2.drv hf45c9mjgnc9pla93kli82m69wgg8cwj-source.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv m525j81cx6zpnmljky2kcj1wy2ac5sld-libxrandr-1.5.5.drv p8f074qwsd3rj6689wrwm1iqpdhx6xdq-libx11-1.8.14.drv qp6qhjqdcz4g8yl7yi5n9in0rvny9naq-util-macros-1.20.2.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv zq0zc7ypappdai43jjfy7p8bj5p3nbbv-libxkbfile-1.2.0.drv
+Sig: rime-cache-1:nfA0gQAz5yX0e7QqGphfUviNXlDPCkjyxAGLLODkm0+x4Y8JZ0ZQDygVzVZW3x1CLqaDQuYBo3gYem4ExmguBw==
+CA: text:sha256:17ffnr7r0wqcq5zn95afjb132q7j3nrky5n3x1i3ggcprrbf5bs9

@@ -1,0 +1,10 @@
+StorePath: /nix/store/sk3pnxqy752h2yzn7pg6r677i48han84-unit-geoclue.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0m6lp61qk0ky7g8m5fpc2d4v0jl01mlws2cng9kqgwggdrj32w3s.nar.zst
+Compression: zstd
+FileHash: sha256:0m6lp61qk0ky7g8m5fpc2d4v0jl01mlws2cng9kqgwggdrj32w3s
+FileSize: 593
+NarHash: sha256:1khn9c57bkdms8w7zhnii0i3m5s7vk7vh9l474pabq8mgryfjr0q
+NarSize: 1336
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 6bpg7ghkj8c1p0779ijr4w99bhf7qrla-X-Restart-Triggers-geoclue 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: k1yffbw2yijck0g1q81ngimz5apvkvgj-unit-geoclue.service.drv
+Sig: rime-cache-1:CXiSy64+/PPs2qgVyR/GLoCkkrEiO6k+MP6H8nfAgF5kdMzQYtsHQNNY8rlk5iEP7mEKDsBUTAMwyS0QqaG7Bg==

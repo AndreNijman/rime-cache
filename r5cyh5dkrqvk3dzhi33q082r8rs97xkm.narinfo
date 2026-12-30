@@ -1,0 +1,10 @@
+StorePath: /nix/store/r5cyh5dkrqvk3dzhi33q082r8rs97xkm-unit-plymouth-poweroff.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/067xh7sbm3x85vc9ln3wbip5mr6anl67kr0f8n1f528b6lslz4s0.nar.zst
+Compression: zstd
+FileHash: sha256:067xh7sbm3x85vc9ln3wbip5mr6anl67kr0f8n1f528b6lslz4s0
+FileSize: 545
+NarHash: sha256:0l0xd56vdzmmk7cfxgfp62rvjjif0mcvsirir5znf1xvfdr1gr3c
+NarSize: 1224
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: b6asfwr8v3jl4s7xbms148qscfm76srj-unit-plymouth-poweroff.service.drv
+Sig: rime-cache-1:IvMy8h4QwDH/8KR/7XV1hih3RvDUuTF6H6IkglZscUCJRez14Hv4TIRCjSGEWB4vIrHInJLdUwsqXkFzUThlAQ==

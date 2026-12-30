@@ -1,0 +1,10 @@
+StorePath: /nix/store/gi6zkdinvmbjww0cilj8k2maic0sw5y3-dbus-cplusplus-0.9.0.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1h9r37yv0mglpc3kcwdmw7j739vw354r0b00a5iaqnwl346fj5sm.nar.zst
+Compression: zstd
+FileHash: sha256:1h9r37yv0mglpc3kcwdmw7j739vw354r0b00a5iaqnwl346fj5sm
+FileSize: 1503
+NarHash: sha256:0ypq39dkacmsfq2qdj39z214qwnhp4iismfav4rw505rg42hcag3
+NarSize: 3624
+References: 2hnwyj112vxs2ihdsg9ksvxcnkbjhbhp-writechar.patch.drv 2rpj1hlac9zdcrlkyka3js52s8fc8830-dbus-cplusplus-0.9.0.tar.gz.drv 897rmahvd2snxk2xrm87m64v2183pd9q-pkg-config-wrapper-0.29.2.drv 8dsz4snqp6rmdys85i6vrgx4dg2gszdy-0001-src-eventloop.cpp-use-portable-method-for-initializi.patch.drv ahfjbxdnrq32q7mf0wcrr0hx274zfj3f-gcc-4.7.patch.drv bqdxxi2la5ciknlrv59vmzix285114x9-threading.patch.drv f90s04g65xv7m2a6c6kb2r95wggj7bi4-dbus-1.16.6.drv hrpigbwd72pdy0wzldjww47jirk0z0fw-0003-Fixed-undefined-ssize_t-for-clang-3.8.0-on-FreeBSD.patch.drv jwrjrj3z710b8va0wapjqrnxq5mk0cml-template-operators.patch.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv qyin2y9qwgbqc45cwh5mll6lv5g2vhn0-expat-2.11.0.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh v0y0az3ngfjajkj2cdgnr5k6sra9zsq9-glib-2.90.1.drv wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv wim5nyxvwnf1b5cvyx1hq7z43c80bsp3-0002-tools-generate_proxy.cpp-avoid-possibly-undefined-ui.patch.drv
+Sig: rime-cache-1:ahyGTCx2HH6WpzIscbTi3jx5AtI1h6sYggJQhqpTgOoQ30hniOwJ5m6H2yP6/di3KoIPCN+O+JCWDIMyFpBBAA==
+CA: text:sha256:1wln7in0ssrgkcvs62phjfbnn678gbhzs4rrwjypav6wqknr1ica

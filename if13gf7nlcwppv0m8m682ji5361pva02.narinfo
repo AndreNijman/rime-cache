@@ -1,0 +1,10 @@
+StorePath: /nix/store/if13gf7nlcwppv0m8m682ji5361pva02-temporal_capi-0.2.6.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0k6d2ms882p0703rdlz6n0yv2qy926wngpjlzrm7v7502dnnr0l0.nar.zst
+Compression: zstd
+FileHash: sha256:0k6d2ms882p0703rdlz6n0yv2qy926wngpjlzrm7v7502dnnr0l0
+FileSize: 2128
+NarHash: sha256:1y3cys8yvr9fgxbckn8wdz5j1n9hn8yvh5bbmx5l62wdzjksb2pf
+NarSize: 5232
+References: 2ac0wd2qnih1njb49nj28wscmmc1y0wa-cargo-check-hook.sh.drv 3r3dvxxb7n6hkqwd7h8zq39xpy4rvbgk-gcc-wrapper-16.2.0.drv 42ndmapy8jlh7dxc3rfn2hyxiz9himg8-cargo-build-hook.sh.drv 48zx9nfzq3j4ng5xqgna0yzrsbvj3nb0-validate-pkg-config.drv 897rmahvd2snxk2xrm87m64v2183pd9q-pkg-config-wrapper-0.29.2.drv a3mhgjqwxp8azim65nphdl5ac3slq0r4-source.drv anv7rcf1gag3a3dcsmv1kppb750f7alj-rustc-wrapper-1.100.1.drv ial1m9kzxrmfi0khywyhpm9zb8iqkkm8-cargo-install-hook.sh.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv pa89gr5841wqimz0ifs0adbhgxv02cr6-cargo-1.100.1.drv r8fmwdi3xi8v65shnw93xz55gykgf0lr-temporal_capi-0.2.6-vendor.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vj7zf2amnajlq3wjpm3sk8zs73kdm5c2-cargo-setup-hook.sh.drv wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv xcmzsxfvpfxz5l7jm704psvzncyb49cb-auditable-cargo-1.100.1.drv
+Sig: rime-cache-1:NnhS2sdRNndfDamGwVo3OAmlXlkHAUbhSbYLHc/YaNundAYKZSHtAlSy/357B8sM84NM8JrF8xy9xFKplnUpDA==
+CA: text:sha256:0paldb9bq2pg0b44f212wgwvzbzimgd72ya02l72v9q81r3sdpnm

@@ -1,0 +1,10 @@
+StorePath: /nix/store/nbjy54k80p4wp4qbvd7jvddpz3pqfplh-rime-systemd-user-sessions
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1m08ji22x7bn5pgk0g9f1i82ivdy5kws570gmi2hwcvcfs1zcjm0.nar.zst
+Compression: zstd
+FileHash: sha256:1m08ji22x7bn5pgk0g9f1i82ivdy5kws570gmi2hwcvcfs1zcjm0
+FileSize: 671
+NarHash: sha256:13xlzrp2xg66w0qgvg7waqdq4h75fwp7hnbslbgdjgw9d4l2mc7i
+NarSize: 1768
+References: rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: rcpl6wfs5msvzz6y2mb4zcjk43iwml3f-rime-systemd-user-sessions.drv
+Sig: rime-cache-1:Eqr2fa68pnjMaAQNWssra8vZWZUuzvW6vbR9SfD57hPSj3aeNgSqQaVe2OM1CME2ALzMxFRGDd1NZVsIkFIpBA==

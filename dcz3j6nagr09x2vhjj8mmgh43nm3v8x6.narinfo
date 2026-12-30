@@ -1,0 +1,10 @@
+StorePath: /nix/store/dcz3j6nagr09x2vhjj8mmgh43nm3v8x6-libXcursor-1.2.3.tar.xz.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/1d18g44gl4w5bl1jnnllhd1zf2z93faqxj4s8hw38i35n79w3zbx.nar.zst
+Compression: zstd
+FileHash: sha256:1d18g44gl4w5bl1jnnllhd1zf2z93faqxj4s8hw38i35n79w3zbx
+FileSize: 1396
+NarHash: sha256:1iarh58alxvr5zygsb5dxsn1nd6r795i3ppppwargkgddbcr8b45
+NarSize: 3632
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:7yOSddmakuYH4jlC/aX9g5d5JZ/0787Yp7fZKCiVNsU4+2JjygXQkImzWVT5b8koVQWPi+2WbXx3V5A41ql/CA==
+CA: text:sha256:0iapcp6k0dv65gb3p3m1mm74i0il6wn94xlydpsj9m6w57hi5jap

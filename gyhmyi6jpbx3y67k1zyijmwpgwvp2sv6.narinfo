@@ -1,0 +1,10 @@
+StorePath: /nix/store/gyhmyi6jpbx3y67k1zyijmwpgwvp2sv6-security-wrapper-gamemoded-x86_64-unknown-linux-musl
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0jk1bxf12p0jrfzsbs0znl9zpd09mv30qyxqhinhpff5s1nvhv7c.nar.zst
+Compression: zstd
+FileHash: sha256:0jk1bxf12p0jrfzsbs0znl9zpd09mv30qyxqhinhpff5s1nvhv7c
+FileSize: 34017
+NarHash: sha256:0jym9wxlzdgwm64xblihpwvqicz7j57d2f7babihrnzk0srg5sg0
+NarSize: 72456
+References: 94r1f5nkhvkz5pr3pjhylk2i4aahavkp-gamemode-1.8.2 kjma4gcj536dik6f5hcarwlkspa2hi4v-linux-headers-static-7.3
+Deriver: zp4az25lbpjrnxw1gnalg1rncgjpk3x5-security-wrapper-gamemoded-x86_64-unknown-linux-musl.drv
+Sig: rime-cache-1:b2ojJ158xdT9IK3PYedcUl8+rdrQ6p5AMemICYt7q9FxGokQN1/CPRix1ssPgXXrF5rizjHabowfk3bNl1uHAQ==

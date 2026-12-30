@@ -1,0 +1,10 @@
+StorePath: /nix/store/js0nfm4vdc5l4bp7hx7ypn204i79mw17-libsecret-0.21.8.2.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1jvdzpn155sd1i0p1y8j5miwvbj3pvsxzhxjjjldakd91s5cj6m3.nar.zst
+Compression: zstd
+FileHash: sha256:1jvdzpn155sd1i0p1y8j5miwvbj3pvsxzhxjjjldakd91s5cj6m3
+FileSize: 2649
+NarHash: sha256:09lgqv00rklb81lq1dflgn715p0zazdmy7sa7q2qcxvhmn0dyq19
+NarSize: 6304
+References: 1zln0s61fjna8f4ax8bn8k3mikldqj3x-libsecret-0.21.8.2.tar.xz.drv 2v6krwpx2md777nz6vr7irva5mxva5wk-python3-3.14.11.drv 4c6gzczs7fn34jqqxqfm0a4rfs03c9d9-meson-1.12.1.drv 4hprb9gd3lp89zk8a21vhgzhmg0ca5y5-python3.14-pygobject-3.58.1.drv 68h4arp8dkm7k6vhip78zdv3d18gv1ck-gjs-1.90.1.drv 897rmahvd2snxk2xrm87m64v2183pd9q-pkg-config-wrapper-0.29.2.drv 8cyiz36r4mxfj3j65csss08s7vd9ssgw-gettext-1.0.drv f10v560srvlmd32vhm6xjn031c0akysc-docbook-xsl-nons-1.79.2.drv f90s04g65xv7m2a6c6kb2r95wggj7bi4-dbus-1.16.6.drv gpgv2nfi0mwcz82976m2g6dkcj6gn66p-docbook-xml-4.2.drv ijd50qfx5ingcjv0n5s476csbnzcdrg2-libxslt-1.1.45.drv im64jw6k7nf4bqgx8a3wrs09wr9xf2jl-gobject-introspection-wrapped-1.86.0.drv kd0kfgdd9hql8j3i5ypr82z51csilnkh-gnutls-3.8.14.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv pchml5wnvijjwjrydwd0l46a5rplxsw7-gi-docgen-2026.1.drv r989dk196nl9frhnfsa1lb7knhbyjxw6-separate-debug-info.sh rwwahlmnx0n0yfs57nwkn5c1d5dfm9j3-ninja-1.13.2.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh v0y0az3ngfjajkj2cdgnr5k6sra9zsq9-glib-2.90.1.drv wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv wv5g6f0b4xdlykn7za9ayam7g03vms9l-python3.14-dbus-python-1.5.1.drv yianhghs2akb576y8sck762jnfnqhs32-vala-0.56.19.drv
+Sig: rime-cache-1:ioYbuq80vCGZwADSv55RZR7EyBRtvd0ClAerio8s7pT0p2QvTq/1Vryd/LsOBRq49vdx09i0B9JGwlS3DZmWAQ==
+CA: text:sha256:108jynffj9ba7lcqzysnjdikad4sl7riwz8qwcw3cs1r3fp41h7d

@@ -1,0 +1,10 @@
+StorePath: /nix/store/kjijrjnl7ka3i3za14dgw72hdvqy4k37-unit-plymouth-quit.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0fa27jny036f5qkpkwaf64ayqxy20bzv7shvq9g8lpbiqwgb2xhz.nar.zst
+Compression: zstd
+FileHash: sha256:0fa27jny036f5qkpkwaf64ayqxy20bzv7shvq9g8lpbiqwgb2xhz
+FileSize: 680
+NarHash: sha256:0d0mqcncvn9hgdn4vzh1bl9pm7z3kp3x5kplp2hsybiknhpsnjs3
+NarSize: 1464
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 mfkalzri6wjrka5jbp8rnwv2x12vc6q3-rime-libexec-0.1.0 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 r7mxgbdshpvbsbqjz6pww86ya08ya4np-rime-plymouth-unstick rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: rf1jzbbr54kxbzalir5vi73b4zlaxi56-unit-plymouth-quit.service.drv
+Sig: rime-cache-1:knpEg+vnn8PoctJ/IKEyf9ia4LpE569mlXXP2AU5Od6rr7gjUJbYBuSMRrKT/Oy4tPoxsUMe26PiFff5Vxz3BQ==

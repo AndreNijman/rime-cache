@@ -1,0 +1,10 @@
+StorePath: /nix/store/zfsg9vjhwwhr0rl9mfdmv2sddy9rag3d-user-generators
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1p94vrghdbm2cryz8whfga10hxd9z1pdrml0s8lhvc3815h2079i.nar.zst
+Compression: zstd
+FileHash: sha256:1p94vrghdbm2cryz8whfga10hxd9z1pdrml0s8lhvc3815h2079i
+FileSize: 192
+NarHash: sha256:011jbd7xc97d1s1vxppjwgmkv570y3l3xwqdcf8130c0pa5z66kx
+NarSize: 408
+References: ckf3cad7vchyy0zfimsk68bgnkkccj4i-podman-6.2.1
+Deriver: 731prpkmgnydwrn3hvang3r0m07q7mj9-user-generators.drv
+Sig: rime-cache-1:fPmn5JYthQYpGrNlvbkcYbCQ7IDNvk3ykwyvGIkLn4aoAMIcAYHHlnJAyp1mLCRqHOjKIAU36O10d5F6hDvnBg==

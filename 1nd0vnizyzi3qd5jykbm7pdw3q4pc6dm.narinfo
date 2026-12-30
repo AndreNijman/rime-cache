@@ -1,0 +1,10 @@
+StorePath: /nix/store/1nd0vnizyzi3qd5jykbm7pdw3q4pc6dm-rime-migrate-finish
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1pbd24b2cggkys64n75r1smab3q9n1mxaild3nikydji1zn5zgrs.nar.zst
+Compression: zstd
+FileHash: sha256:1pbd24b2cggkys64n75r1smab3q9n1mxaild3nikydji1zn5zgrs
+FileSize: 194
+NarHash: sha256:1naniwp1ap44q05vmdqzhpimchjnll81d73cvisw94jjnfla4f51
+NarSize: 552
+References: sfq2hc2xzknn6bb4xbi07zrq0bdp2hdg-rime-bridge-0.1.0
+Deriver: zkfr85bphpny9g27iyl8gxj47155dkmn-rime-migrate-finish.drv
+Sig: rime-cache-1:2YKmLcdrwNBS1IeVzIGapAue+xlnZGA94Y75bKJqKXeZMBiG2t8boEQBGNQ1JiN6q3esupbTAFZcOgOhQPXBDQ==

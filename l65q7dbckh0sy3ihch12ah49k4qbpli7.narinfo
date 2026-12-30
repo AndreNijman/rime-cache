@@ -1,0 +1,10 @@
+StorePath: /nix/store/l65q7dbckh0sy3ihch12ah49k4qbpli7-gstreamer-1.28.9.tar.xz.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/08wjy9z2x4gaq1m5q69rz313w9w57kkf0qzcc4g1d6pdrnrlv3yn.nar.zst
+Compression: zstd
+FileHash: sha256:08wjy9z2x4gaq1m5q69rz313w9w57kkf0qzcc4g1d6pdrnrlv3yn
+FileSize: 1404
+NarHash: sha256:0376khwdf9knw9i7fqzsc39x3v7g5q2m2rf6fyklbfklk01xr1by
+NarSize: 3648
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:HPDUyVwS83QyqoU6y+cqRSm40lpdayqC+ZyVZN60QEvpS2wfJlDr5uSzbtLCr6rHXTMM3vszARZsp5fucHdPAg==
+CA: text:sha256:0d6gbh16s48nqsfasndz416w5kpay0ndyyq9yg75pv949a4bx5di

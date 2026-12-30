@@ -1,0 +1,10 @@
+StorePath: /nix/store/42adni2wb6zadqmrj7jbdn8ahcc5cld4-unit-rime-switch-greeter-.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0adlfclmzk83h0ak3qqgsnx135lg8ih64smjdw0gb1dygb2jjfh6.nar.zst
+Compression: zstd
+FileHash: sha256:0adlfclmzk83h0ak3qqgsnx135lg8ih64smjdw0gb1dygb2jjfh6
+FileSize: 804
+NarHash: sha256:1mvr4v08lmd8azpzp7pijb2b2y7bbang7w68c923vmscyxq16nxa
+NarSize: 1912
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 n0ibx4c2f8n9kwmsqrn2ff2p6gb47zcx-greetd-0.10.3 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: 7350vhgblqc898nm3skm7dc2bm9dja3q-unit-rime-switch-greeter-.service.drv
+Sig: rime-cache-1:9xBWiLItnk7aDozPsGELzvt+Km6RvB8li7OWOVRtWbQKWDErkx51JNwBbDKRDkrjonB640vKC3NSyrhc5H11Ag==

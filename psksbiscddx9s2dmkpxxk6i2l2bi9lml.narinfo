@@ -1,0 +1,10 @@
+StorePath: /nix/store/psksbiscddx9s2dmkpxxk6i2l2bi9lml-rime-rootfs-boot
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/046cr9jb2rj3nlqqr656an2mvjbxg6p9db1yqqnibhni4ynx04av.nar.zst
+Compression: zstd
+FileHash: sha256:046cr9jb2rj3nlqqr656an2mvjbxg6p9db1yqqnibhni4ynx04av
+FileSize: 3012
+NarHash: sha256:1pmlv5yxlnmknbmjdpw955558h6lk9rd0rwx7pw07fcb2zx9ndgd
+NarSize: 7760
+References: m25558qh08q0f75xw8nkmffjhnrm55n6-python3-3.14.11
+Deriver: zdm5j7ay9f92yy17aplzv8j36zx4qqc4-rime-rootfs-boot.drv
+Sig: rime-cache-1:Ds5TQDngZ3BvV3Jf3mu8tjp1Z6TZl50e6a46ke90a5ZC987qCanymuYiwmwGPCtrLrYy4m8vDhWbx/gBWjdUAQ==

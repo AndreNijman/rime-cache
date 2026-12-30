@@ -1,0 +1,10 @@
+StorePath: /nix/store/f7rrp4jy8a2gkbg1n1jpx20lm1md4brn-asciidoctor-2.0.26.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/01wpmwznfp79c03qal07ygyxzhsd4kka7vpbcl48p2g9ywf0440n.nar.zst
+Compression: zstd
+FileHash: sha256:01wpmwznfp79c03qal07ygyxzhsd4kka7vpbcl48p2g9ywf0440n
+FileSize: 1199
+NarHash: sha256:019pnya78q1pa9sj4slhrdaanpgsggrdlpnpdc950mclc4fl538z
+NarSize: 2904
+References: 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh maxcm4f43z4pv9xrxspiyfrhydqm8b5y-asciidoctor-2.0.26.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:RnN0nUkxBTPBnxDeKy9egWZRcCCx1UNHXibhE351f+X0DlRtxyun53RTNpOEMvW/Nw3wBk26CYKYDMg+y0xiAA==
+CA: text:sha256:15qgqr2vsidijl072yh40i5pgcbhy4jwwzbr2hhk7k66ncq03mc2

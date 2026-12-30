@@ -1,0 +1,10 @@
+StorePath: /nix/store/dlkhfaqvqzc0w9c54yiv0bi6abisvk27-unit-gcr-ssh-agent.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/00mq2zx6xwv599wvjk77rkw3k17jc1vz6h69w40ihq2f05wqh599.nar.zst
+Compression: zstd
+FileHash: sha256:00mq2zx6xwv599wvjk77rkw3k17jc1vz6h69w40ihq2f05wqh599
+FileSize: 543
+NarHash: sha256:0d0drncnf5phz4n1b7p4wy7yrpmqvknsc1535rl18j2xdhghpb62
+NarSize: 1208
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: zp8q8189fjqapg07xs0f40ih2wks88l5-unit-gcr-ssh-agent.service.drv
+Sig: rime-cache-1:nWKaBcQc9aBejgMMQ2VMsjnV5WW7PPAt+BtisfedJ6QIUL1UVKnURo0nBKwbWajReCahAqhtC335T/8kEIFiCw==

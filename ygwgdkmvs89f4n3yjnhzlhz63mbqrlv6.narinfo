@@ -1,0 +1,10 @@
+StorePath: /nix/store/ygwgdkmvs89f4n3yjnhzlhz63mbqrlv6-mesa-gl-headers-25.1.0.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/0rsvil7ri2234fn0rkfizcvmakik480n7vb7gnagf6p6zjx4zvm0.nar.zst
+Compression: zstd
+FileHash: sha256:0rsvil7ri2234fn0rkfizcvmakik480n7vb7gnagf6p6zjx4zvm0
+FileSize: 825
+NarHash: sha256:00lw08b026snpds3kgndqyr4fpsackyj3v9amy7xjrnzipk8b2wj
+NarSize: 1920
+References: 7ys1k3cks6k2fydc61r5mrjyy8mvwa9f-source.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:DHE7wHQZ1z0TkTr1dQWNMJjQpyao1vfJpHYscYfAwVfFBG3NPK22u9k0heO3zyiE13w1MiECmd6uphXzvGNJCA==
+CA: text:sha256:1lp5lsqx3av8srs9632jd4gsd63xi95rs3715xni3742imp6kdm4

@@ -1,0 +1,10 @@
+StorePath: /nix/store/l13fxypi51hm8kqdk2978nndj6xwawga-kmod-with-openssl-34.2
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/1g7ba1y5mf7pyqqlfn3aqv655b572w98xxjjmj6yz9f1yixq6yr4.nar.zst
+Compression: zstd
+FileHash: sha256:1g7ba1y5mf7pyqqlfn3aqv655b572w98xxjjmj6yz9f1yixq6yr4
+FileSize: 85152
+NarHash: sha256:0agyc2kvzpd31q2ykfg3gnrmlk2p5xc5hbsjsdiry2f9jcgxa9kb
+NarSize: 227200
+References: 7bw3lwzpnjxczmvqw2kns4rwa9gdgx37-xz-5.8.4 h7gap3aww3525par4qvw337gdffs2hfc-zlib-1.4 l13fxypi51hm8kqdk2978nndj6xwawga-kmod-with-openssl-34.2 q4ncxd1d509cmav0w39vfsavxq85ljrl-glibc-2.44-94 rp2kilq88w0yv7n592rshjkinisn8992-zstd-1.6.0 w7i793414bj2017icgkgj5nr19hglfcm-openssl-3.5.10
+Deriver: vdh2ajqd64485r57b967akivlg999077-kmod-with-openssl-34.2.drv
+Sig: rime-cache-1:eohpQibXldHgpLvsHcNyI9fZbx3RA02riOnL3MKpd8BXBhC9IOjViqCf2l4KZM6itfMvi1rfeOKqN+yleWGfCA==

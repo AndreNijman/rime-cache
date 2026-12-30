@@ -1,0 +1,10 @@
+StorePath: /nix/store/3f75whv17wvy0laa6nrh978ryk7c2z2h-meteorjson-3.13.0-vendor-staging.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/14w8077d72apa0chsrd95m0wk3595rw5y7ilgpfqy0dzlkg6sw65.nar.zst
+Compression: zstd
+FileHash: sha256:14w8077d72apa0chsrd95m0wk3595rw5y7ilgpfqy0dzlkg6sw65
+FileSize: 1254
+NarHash: sha256:05xmj6iciiyx27yrm16i2j4wi5qm9v91ppjrpsv03h90ri6adigf
+NarSize: 2800
+References: 4fa0knlhvjimcais1bkcqv77bgfggi73-source.drv 7hxl62i1rizdzp2zsp6rr5lj4hqns3c4-fetch-cargo-vendor-util.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv hg9snsgxa870hravxsq86q07yyisrdw8-nss-cacert-3.131.1.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh sn94x72r59kwi6cv2j5nh3hhp2ipb68p-nix-prefetch-git-27.05.drv wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:fTTUTfjkpgGlA2F+/5Rlm9AB2/ydIbfKlfdsepX25jzYY9yd/7/h4ev6KhxVgB59iE/lwoMa8Q80JBWs1BZbCQ==
+CA: text:sha256:0p77197ksmlxp5jynhhjl3f3wz0jxwhwb3cxg839l5n3js7kdnj3

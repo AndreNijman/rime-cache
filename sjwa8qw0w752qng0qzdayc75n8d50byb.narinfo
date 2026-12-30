@@ -1,0 +1,10 @@
+StorePath: /nix/store/sjwa8qw0w752qng0qzdayc75n8d50byb-python3.14-schema-0.7.8.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/1bi85if2radpsglzjrfs2sjh2w1abmsrbmwan9grgmpjiwnssvl0.nar.zst
+Compression: zstd
+FileHash: sha256:1bi85if2radpsglzjrfs2sjh2w1abmsrbmwan9grgmpjiwnssvl0
+FileSize: 1817
+NarHash: sha256:01kz859dix4ixj3r8pqwqvhm93l6fvgcqgaqqvvjmd3bhcxhrigb
+NarSize: 4600
+References: 2v6krwpx2md777nz6vr7irva5mxva5wk-python3-3.14.11.drv 3r7dxhrqy926cav8my0kvx3cpwvch67z-pypa-install-hook.drv 721pax6z4pyby8gw70dq1m1rr78zbgh3-setuptools-build-hook.drv 963viz4n9iynqma1gahyq0chgylvr48w-python-catch-conflicts-hook.drv cv4xm67hys0df6xmsqgadrg4ipiz7g1p-python3.14-mock-5.2.0.drv cxrlyz1ahm7w4gr5h03s4cvaj622nrgz-python-output-dist-hook.drv dgwhy8b9s1813bd9fpzsr34pk8ik5bsb-python-metadata-check-hook.sh.drv ds5vg6lgyydijkscpj9f2y1d4skfli2b-python-remove-tests-dir-hook.drv h2pd1jjxx8dmkrvk8pr9cv1svmh4hfmx-python-namespaces-hook.sh.drv kfxg6ik6m94k1ajnz51sms0lkr40xan7-schema-0.7.8.tar.gz.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv n44pk678qx28j4b4wwnnddhpscxhxs4w-python-imports-check-hook.sh.drv q15snnn72pzylvkggg0g4ca4gxl34fif-ensure-newer-sources-hook.drv rnfs4gzfw47jl6fsfwl8xjf5bm6das8a-pytest-check-hook.drv s6274ailp0vcspy0xrmwj45drj1wy2z4-python-relax-deps-hook.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv ycy9wdc6w1h3vglajr1hk8y4m9fk3lx1-wrap-python-hook.drv zcfh7wwp4gsgd92yb1zfk23152f5rljw-python-remove-bin-bytecode-hook.drv
+Sig: rime-cache-1:clze+YxWe+W2nFdLRapa3chTSRQbDR2juj5o+YUhM/cMT7xRvQZkhGeyIIoYB/s/v4Wsd1rWTIq/xjzOQxKRDQ==
+CA: text:sha256:00af8fkn188w8hsa8amhkmx5mi6l7dndw7flkb68i3s1nqb2k2k3

@@ -1,0 +1,10 @@
+StorePath: /nix/store/k8yiyw8nascnh9kw09zi26i1d56krzw7-etc-modprobe.d-nixos.conf
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0npk7s97mb3zggzmjicwmcbcakcqjb7ld1w07ndw2xq7f02hp2is.nar.zst
+Compression: zstd
+FileHash: sha256:0npk7s97mb3zggzmjicwmcbcakcqjb7ld1w07ndw2xq7f02hp2is
+FileSize: 494
+NarHash: sha256:0fjcmrhzfjl59q6lv1dlccwfhjni3jhkbxs58g6c0p685j9167vf
+NarSize: 1112
+References: 4z6ijrh5frcy4b5pnlr2xnynp1w386z6-rime-nvidia-modprobe-gate q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12
+Deriver: gbf1cq9q6hn7sw0hn328nvkxmdlvx2dp-etc-modprobe.d-nixos.conf.drv
+Sig: rime-cache-1:3xTvBRXlw8RQlCIH2F+jk7oDXpIdDAFJ4yGty6jwdBtvK9t3mHp9sX3aWgMcH+0kgDEs/jQoNMjz5EnXNdL2Ag==

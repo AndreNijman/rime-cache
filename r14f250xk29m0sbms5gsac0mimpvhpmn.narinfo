@@ -1,0 +1,10 @@
+StorePath: /nix/store/r14f250xk29m0sbms5gsac0mimpvhpmn-imlib2-1.12.7.tar.xz.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/0qcp4cv9q14lqk4y2qsx5qy7lhx5nshkajychmgfyh0xl3brqary.nar.zst
+Compression: zstd
+FileHash: sha256:0qcp4cv9q14lqk4y2qsx5qy7lhx5nshkajychmgfyh0xl3brqary
+FileSize: 1398
+NarHash: sha256:1qnzn3k7lzzblcdvpyanir33zryg6xp7i0bnjm00zmk0h6glckqv
+NarSize: 3624
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:iivPTKMSN5PKdFO38d7InckrJQ9d81vsUMH20/tF7y5vVENWF+nnrStuau0drbp1D6HCeXoHpTiztsmK8Zo2Aw==
+CA: text:sha256:06fv4pnvklcr036ifjnizid6cnvzrsyjsl8j6mjhhpnjsz3rkm1y

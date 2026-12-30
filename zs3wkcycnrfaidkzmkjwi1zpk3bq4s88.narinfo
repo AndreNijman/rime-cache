@@ -1,0 +1,10 @@
+StorePath: /nix/store/zs3wkcycnrfaidkzmkjwi1zpk3bq4s88-libxcursor-1.2.3.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/008j7c78pf06gb7xcpbham6wd9mpxsgan3ryndg3qzaf3s7aj0pn.nar.zst
+Compression: zstd
+FileHash: sha256:008j7c78pf06gb7xcpbham6wd9mpxsgan3ryndg3qzaf3s7aj0pn
+FileSize: 1117
+NarHash: sha256:1z7rrwjsl0zpnp84jpyhlzmkas28380ilgj7kqzqc7pb55sxhzk8
+NarSize: 2640
+References: 76spgvcl20xi05sknipq05n9d5hw39jl-xorgproto-2025.1.drv 897rmahvd2snxk2xrm87m64v2183pd9q-pkg-config-wrapper-0.29.2.drv dcz3j6nagr09x2vhjj8mmgh43nm3v8x6-libXcursor-1.2.3.tar.xz.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lgf8ry2n6ifv566n35vj669shsdf1hlf-libxfixes-6.0.2.drv lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv p8f074qwsd3rj6689wrwm1iqpdhx6xdq-libx11-1.8.14.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh w5386j4d4qnydnjiqy32vn1kjl2bk2f7-libxrender-0.9.13.drv wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:IOUTiyItX9ZhRkCtYpWXfNdD2ZIRlhyuohxHF2xhPMbZhm1EA6M+vTQow+jE2pCHKgkrJvj3lgpkVMaacLCcBw==
+CA: text:sha256:03xmgkib2gb6g2ff7v70mc69m4f99adszn3z5p289via9jsh92w3

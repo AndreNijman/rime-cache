@@ -1,0 +1,10 @@
+StorePath: /nix/store/52bfzaw6b6lcnxm27mxdw8i2d1y1b27l-libfontenc-1.1.10.tar.xz.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/1asvqwb2nkvmby96arpi5yq9cc1wf62zplv4hbzgsmja04w80dv9.nar.zst
+Compression: zstd
+FileHash: sha256:1asvqwb2nkvmby96arpi5yq9cc1wf62zplv4hbzgsmja04w80dv9
+FileSize: 1401
+NarHash: sha256:00ff6m1j3fa3bbgmzb8z4f98imx9r0vrbn0k521vyypnvg002j40
+NarSize: 3640
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:k+CjJl0emPSw8epDwY3Riuv+CHGXfYDcvjqf6tpGm8uGqarHsbf1nWKaZIrSnXWqYJhbAxH6Ug2d6ER/CQw7AA==
+CA: text:sha256:0asjy51ph4li7ddfjlvpb6wizl3ksl4vb2v7pgsy4amk2jxamn46

@@ -1,0 +1,10 @@
+StorePath: /nix/store/pxd3c7ys3hywfzq4l803xpdnr3jm4cmv-unit-systemd-update-utmp.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/1ga47346kkldiwfzj4rn5dmf5cslplz62hc6swngicnrrysyzdgr.nar.zst
+Compression: zstd
+FileHash: sha256:1ga47346kkldiwfzj4rn5dmf5cslplz62hc6swngicnrrysyzdgr
+FileSize: 537
+NarHash: sha256:19qnyrq7lrfr9c5mwzlhc4qdm9nyvjqwfb0kqn1pkkcpm132vsr5
+NarSize: 1208
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: k59hjdyiv08gdpy58411l2qwhp7gk1x7-unit-systemd-update-utmp.service.drv
+Sig: rime-cache-1:tlBoLm0PmI8n1qSdsrGMypP9dycOIRrpQXCw9sjDIM81nR4YAmPMe4i1vp28q+O6kdR/LB4Ye8N9JGQU9gl0BQ==

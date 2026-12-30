@@ -1,0 +1,10 @@
+StorePath: /nix/store/lbp1gk6bvl7n8ndmw2p8xcf9sn98rlbn-ujson-6.1.0.tar.gz.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1zzwwwcnr8mm8q98lpk3wbnjdl52d8spj571m2myn4d2ygpnljh2.nar.zst
+Compression: zstd
+FileHash: sha256:1zzwwwcnr8mm8q98lpk3wbnjdl52d8spj571m2myn4d2ygpnljh2
+FileSize: 1384
+NarHash: sha256:0g63ls2dsbvqsqwxz40pxkv791v1jqds4hyh6jj0zdy6p0gwaa13
+NarSize: 3608
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:mgrbXiqCsFMe/Zz+wCo/miDVxUO4JeNXb5YRNIrQyqpEwS8aOhcXgqY0k7WU88U50UxGv4xrS9guT87XiIBCBg==
+CA: text:sha256:0p9i4x87nwxfxm47i3wy6l2rlrn87r14x4k17fsf3f1hz625n732

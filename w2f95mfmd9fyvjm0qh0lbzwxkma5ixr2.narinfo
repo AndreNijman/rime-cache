@@ -1,0 +1,10 @@
+StorePath: /nix/store/w2f95mfmd9fyvjm0qh0lbzwxkma5ixr2-nodejs-install-executables.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/03agszsq8y84mfc6dm8pb3c5ib3270rxf24g45mxf94ckvyas9hb.nar.zst
+Compression: zstd
+FileHash: sha256:03agszsq8y84mfc6dm8pb3c5ib3270rxf24g45mxf94ckvyas9hb
+FileSize: 1111
+NarHash: sha256:174r8y32b6bw01c570jdcrrk51sc5w8bxxvrv1flnc1dbizjj6cx
+NarSize: 2720
+References: 0dww9iz27l4hs9cbfpzrjv291d16fr70-jq-1.8.2.drv 2yx0ywmbrr6qvqfvx72mjidaqdspcglh-make-shell-wrapper-hook.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv d35mw315igin66fa660blf04mm8rjf6j-nodejs-26.15.1.drv d7scrcj30jyvwckks49wm2xxjmiwyvg4-hook.sh kdddddb9v5jgypyz47sb0h0ss9cy8jgb-install-shell-files.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:SaM9QrDks2t+0oTjitFkaO1pCwgXcYxsoD81dXBHJQTcZIBf+d11WVpe7uVwilJdsB0OF0D4DsvgxyBmTqRKAg==
+CA: text:sha256:1j0y8i6yfbq5gsyn9jm3mx33waimzf3yf0jmflphp5qbc2byavhx

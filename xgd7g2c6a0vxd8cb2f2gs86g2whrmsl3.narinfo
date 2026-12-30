@@ -1,0 +1,10 @@
+StorePath: /nix/store/xgd7g2c6a0vxd8cb2f2gs86g2whrmsl3-simdjson-5.1.1.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/124jxnqznvrg58xdbry8rx18z4x6rzjaf4xsbhdwhyx7y3n6y4pc.nar.zst
+Compression: zstd
+FileHash: sha256:124jxnqznvrg58xdbry8rx18z4x6rzjaf4xsbhdwhyx7y3n6y4pc
+FileSize: 906
+NarHash: sha256:1zif9cslfsz29izcw0z3yby5bsvnpf3vigk2xv7bgh9jd2ri2kxg
+NarSize: 2064
+References: ac08xjs2jp23la2b83vfzcnb4qxzl3qw-source.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv yryjsv24bc7ksb5pj7hk8jh2rz0yj09g-cmake-4.5.1.drv
+Sig: rime-cache-1:40y3KfJIyTKffXX9JW2minFPUbvfnLyfMOVgdwM8Cfuox6gJYEXokAHkRBVxIgqUhMVbyylnoB8g5oNCFY9PBw==
+CA: text:sha256:02m57m8n6rj5i7w1bzkwfzf47fm987zwx5v0a4cczcgly9vjdki7

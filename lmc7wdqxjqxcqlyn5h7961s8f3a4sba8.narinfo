@@ -1,0 +1,10 @@
+StorePath: /nix/store/lmc7wdqxjqxcqlyn5h7961s8f3a4sba8-unit-rime-boot-good.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0h3nj25xqflmn1xpmlwyb5wj20rb6qzn873qf4g0mm2c22rzryql.nar.zst
+Compression: zstd
+FileHash: sha256:0h3nj25xqflmn1xpmlwyb5wj20rb6qzn873qf4g0mm2c22rzryql
+FileSize: 1137
+NarHash: sha256:0r0m1mb9wbnhdxqwiqhw7pvs69kk4bpvxc4k5n9hscyv2xz85gbm
+NarSize: 2328
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 bj2r6axhxhd231z4j9nb6s2yd3vmr77y-rime-boot.json k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2 ss742lqndr46j0jp7f3hyi8ndbrac3x1-rime-boot-1
+Deriver: xb6fbldsna4dwmx38sg3sg30vh6zwqnx-unit-rime-boot-good.service.drv
+Sig: rime-cache-1:28nSksUqOuwMBWcXSGDCScucS028FDE55eB7B4jgHD0oD5b+WIkcTpglfiDG9KfJT1OAln0B10VS71epQMqWAg==

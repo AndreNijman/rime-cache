@@ -1,0 +1,10 @@
+StorePath: /nix/store/gvjgx3lfpmsql27nlancaf7avsslw0hn-unit-nix-gc.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/15lms1apiylyr6mqdyidqc554hshjnjjhf7w0pa5m8xpwx87ygss.nar.zst
+Compression: zstd
+FileHash: sha256:15lms1apiylyr6mqdyidqc554hshjnjjhf7w0pa5m8xpwx87ygss
+FileSize: 611
+NarHash: sha256:1bgwmam7j0zb9338k7m3c4f5xc44b1k4hf4bc08yci839w2xqphx
+NarSize: 1336
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f 8x65yqis4r88bimp6r1n88v1xp1bs65n-unit-script-nix-gc-start aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: hvx01kicw8g3hqw5rdw7cr60f88pd7d6-unit-nix-gc.service.drv
+Sig: rime-cache-1:LZKE4g4nNBG3jrI8C3cG3WuMEwYcgp/iFI+Gdp9eiHElP1hFLR/y8HVforJuyqWBCEUD5byMd8YZmNyRHn9yAg==

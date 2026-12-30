@@ -1,0 +1,10 @@
+StorePath: /nix/store/fgxczqg2qgrnz28i7f1x0jxi30prgcwx-unit-rime-screen-reader-links.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1krl4my2dyjp2mk9lsjy8p8cmiifssl80na632994s7lw80dyg41.nar.zst
+Compression: zstd
+FileHash: sha256:1krl4my2dyjp2mk9lsjy8p8cmiifssl80na632994s7lw80dyg41
+FileSize: 695
+NarHash: sha256:1wsk209jc7bpvf60xxvwym0mgmaxp83a4941byx4h9kf7h9gpqy6
+NarSize: 1480
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 h6vbgzvy7v8ilnfy9w3a4l6s76yw9067-rime-screen-reader-links k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: yd1z0k4abxc3dzb9zq03bgk4hx0hdahg-unit-rime-screen-reader-links.service.drv
+Sig: rime-cache-1:Z48QKRPxJzaJHFFL2L4Q474wDwnZbkksrjmXIpv1WIsbAYgiOsy3VrHaByQZCE0FZ8ryeZWNkg4zeUB4NhdKAQ==

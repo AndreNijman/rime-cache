@@ -1,0 +1,10 @@
+StorePath: /nix/store/cykgdkmwn584y5q0bv0wp9jwy20izsj5-audiofile-0.3.6.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/1d9680kajwb74sa1xayzgjvhd3bcr3x81dh4s78h8045glb2d3dy.nar.zst
+Compression: zstd
+FileHash: sha256:1d9680kajwb74sa1xayzgjvhd3bcr3x81dh4s78h8045glb2d3dy
+FileSize: 1704
+NarHash: sha256:1ibs2m8cdwzzn1j8y7kca6rg9b45iggms50b399i1dhgmzh5bhsk
+NarSize: 4584
+References: 04myf8pp72bnik99mrvnhvkaricnczcm-CVE-2018-13440.patch.drv 1cl09g0szzjgchiy7dz2xs8w5nqi2004-CVE-2015-7747.patch 5py0ikzrmi4djwxwp5x6i08s2s82z871-audiofile-fix-multiplyCheckOverflow-signature.patch.drv 6j1aw97ggz17bripphxl0mr5ap89x5kp-CVE-2022-24599.patch.drv ds1sjq3v1sdspy7ijmja06h93qi45k6s-alsa-lib-1.2.16.1.drv gbdmz7cjgg3l1gmdicka69c71q1f24kp-CVE-2017-6839.patch.drv glg33wyyp6jxbcwk8skvxhsdprkx54xx-CVE-2017-6829.patch.drv k8zrjf7mx2mz908xbap1db1z13fry7kz-CVE-2018-17095.patch.drv l37rmlw3z5adaap95g895sjpy3qgldys-CVE-2017-6827+CVE-2017-6828+CVE-2017-6832+CVE-2017-6835+CVE-2017-6837.patch.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv p05karfqd4i35c5q0167a4f690cv9q1h-CVE-2017-6830+CVE-2017-6834+CVE-2017-6836+CVE-2017-6838.patch.drv qp8092gp67br8ygwca88xb1ffz5mj39x-2_CVE-2019-13147.patch.drv s3yll9vw4n90yrx83240w1zkvmc4b1bk-1_CVE-2019-13147.patch.drv sbkqsibfa2ypgy68xk4b81j691p67f7n-CVE-2017-6831.patch.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv xqkbgrnsfrxbl7x4c0pjaf69fq4qnhwp-audiofile-0.3.6.tar.gz.drv yixl5lg2vwfdi4r2sd8m561jbqq413dr-CVE-2017-6833.patch.drv z3pqhg6lbygziw6gbv0nwmmsm81s6lfi-gcc-6.patch
+Sig: rime-cache-1:0qOG9ihu6YS2kZ55LBH6xBAK6mNtRbfp/rz4fa9l3iDbXeURNrXUwpFeailKKb75zpi9HpJDpThmw9SwVlL2CQ==
+CA: text:sha256:1rjrzjl1svzd5d0xlifq1mwqdc48ppbfrzp2wwv8zbjsxykyb69k

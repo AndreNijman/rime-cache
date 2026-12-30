@@ -1,0 +1,10 @@
+StorePath: /nix/store/8wisnj2w1xjm1yyfh9nc5n7p9ync3sy5-libpaper-2.2.8.tar.gz.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0nr7cqyfx9x42w7n08x37h7bf2ff13slfz8shw3zfcxbf8j7nr2n.nar.zst
+Compression: zstd
+FileHash: sha256:0nr7cqyfx9x42w7n08x37h7bf2ff13slfz8shw3zfcxbf8j7nr2n
+FileSize: 1417
+NarHash: sha256:0rfgkx2gxdrh1m26rkag4cpjzsavsd39112d19h6bc5y6lri063z
+NarSize: 3656
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:LsbUDO4GpNs8cn5ohkjZneYD11V7Zx/TuLB3FURVCyRIQGwrFonsNhZdrCpWwX8c1j+t3627RkaPRsVMcidWCg==
+CA: text:sha256:1cr6rpdxm47mq6pvg5whvahhmshxxamwnlnlvhy03m4fsdwykmc5

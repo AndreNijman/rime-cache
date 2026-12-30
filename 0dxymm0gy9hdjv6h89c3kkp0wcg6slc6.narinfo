@@ -1,0 +1,10 @@
+StorePath: /nix/store/0dxymm0gy9hdjv6h89c3kkp0wcg6slc6-kmscon-login
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1icwj00yyxz3syp2s7hsx5v417cirxg22bkfq2k485v872qaxrvq.nar.zst
+Compression: zstd
+FileHash: sha256:1icwj00yyxz3syp2s7hsx5v417cirxg22bkfq2k485v872qaxrvq
+FileSize: 258
+NarHash: sha256:01wwfi8ry9dc6klkk3wdn3wxdj4r8waznjdax49gyl82zlzf310x
+NarSize: 632
+References: lbc5122p3yvz1x9c97g6z02hivp30r5z-shadow-4.20.4 q76h188d5hfmxkqxkavljz0vl482sq7p-bash-5.3p20
+Deriver: pa0713ain2s5ss0izr5q4fp7hgy6gi6k-kmscon-login.drv
+Sig: rime-cache-1:TxsHq9Ei/5hp7ldwd9WWQmFjksFHSfBHe+PyMWe3svkE1eJlLSp2jYCJ7exNKSz/3/LBHoymj2rx1xOVqQUEDA==

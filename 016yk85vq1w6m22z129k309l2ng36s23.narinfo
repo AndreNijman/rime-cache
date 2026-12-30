@@ -1,0 +1,10 @@
+StorePath: /nix/store/016yk85vq1w6m22z129k309l2ng36s23-nix-voice-runtime.patch.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1hrbd2wb3sh46h3jnxyimqrnh6rvnr0ykrq7r1mxpghgyvw0slvl.nar.zst
+Compression: zstd
+FileHash: sha256:1hrbd2wb3sh46h3jnxyimqrnh6rvnr0ykrq7r1mxpghgyvw0slvl
+FileSize: 1256
+NarHash: sha256:0jgzbjv6n61c4m5q6mj78cqxcgh1zh8s3v6cj8fq0rlb4yqwkpbf
+NarSize: 2928
+References: 1cbjjvpv2vrzs58kghhmf2qnppgd8w99-gst-plugins-base-1.28.9.drv 4hykpp5jah31dlj612pfs3hy3zqvkz7m-gst-plugins-good-1.28.9.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv b154xlx18v3r1i9m7xxfw0z16d46fnjn-nix-voice-runtime.patch l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv xwv6hyzqiipyj23af65knbziib3k0ycp-gstreamer-1.28.9.drv
+Sig: rime-cache-1:MUtzRjnyCQGW2edQ29D7nY1/vZXyOpg1rEQs2gjpLe571b+0dHNyM2PcttZQDRp8vRwvW79QnyHCvJKMSH0hAA==
+CA: text:sha256:0gbfgfc256pmf7l0y3hp7n73qjd5hdbar7023213k40aaw4g759j

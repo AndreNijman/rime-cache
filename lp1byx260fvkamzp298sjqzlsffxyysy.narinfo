@@ -1,0 +1,10 @@
+StorePath: /nix/store/lp1byx260fvkamzp298sjqzlsffxyysy-unit-suid-sgid-wrappers.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/10wjxns8rmhjga7ic7wjw7pd6p0f7a6pcazv04fcw995wxx6y2vw.nar.zst
+Compression: zstd
+FileHash: sha256:10wjxns8rmhjga7ic7wjw7pd6p0f7a6pcazv04fcw995wxx6y2vw
+FileSize: 732
+NarHash: sha256:0xqpi8gpm35vij07g8bk1bhmd61a960kvhxw9c57gp3prz9dqdk8
+NarSize: 1600
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2 y4kjmjd5wjm1pk47d812xlhn25gnr9di-unit-script-suid-sgid-wrappers-start
+Deriver: 7zvfyrq8f6rlz0y16w7fb86f82wgv8j7-unit-suid-sgid-wrappers.service.drv
+Sig: rime-cache-1:0AsoE/lP5Ki4E8a9OjCHC8MlxNY142FhLR9fFfU+X5uMnFPPFhvd6sgT710irfwQm3eJ7wN4AOor3HoIxSqABw==

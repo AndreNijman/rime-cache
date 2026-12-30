@@ -1,0 +1,10 @@
+StorePath: /nix/store/7vfi8riqh0whwaiprdahgiynac4zgx35-unit-bluetooth.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0bdlif26wnr30ikwlk8v8rnb9dcbhbxpyywlk7qyaniy19ji7yhp.nar.zst
+Compression: zstd
+FileHash: sha256:0bdlif26wnr30ikwlk8v8rnb9dcbhbxpyywlk7qyaniy19ji7yhp
+FileSize: 881
+NarHash: sha256:071pn23yzf5m8c7cv4k9swp4prq5pyisdji0093ydlr4yhax5gqs
+NarSize: 1808
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2 z7l57h1alss0bimhagl5jphv9aqdxdk2-bluez-5.87
+Deriver: crkm6lj2s40d56h16g8ivspk58cc7k9i-unit-bluetooth.service.drv
+Sig: rime-cache-1:eBTnAFZz50d+INQDiaNvPGpIyY+KYmszj2Jf7gt5XNUiRCKE/Ah+LCsI7dGhfB0Tj+N/wBljsBtzbEMXNsveCQ==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/srx2pfbqyvqcwzp484zjqcyz18wlli2p-colorama-0.4.6.tar.gz.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/0y1a6m3q3lx6ffvlfwnck1sjwscfd2hhrzyz8rmj8a8l32fqid8q.nar.zst
+Compression: zstd
+FileHash: sha256:0y1a6m3q3lx6ffvlfwnck1sjwscfd2hhrzyz8rmj8a8l32fqid8q
+FileSize: 1394
+NarHash: sha256:1z21v2w0y3mjd0yxgnww90j36rg3wirv99i4lnvsjxds57whrdlz
+NarSize: 3624
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:069zNAayLbnYMVkW28TQfXGdJhCdHSzieK/xRkGAZ9WeZeVSjiCiNZQJejIOO3LTkmAF3KYJHFNjYDXcouU2BQ==
+CA: text:sha256:1x5w9cvv3nrm76jq8gcj50im3a371rj2xd7dyb4n197v5ssny52l

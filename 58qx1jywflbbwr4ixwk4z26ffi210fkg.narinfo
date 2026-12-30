@@ -1,0 +1,10 @@
+StorePath: /nix/store/58qx1jywflbbwr4ixwk4z26ffi210fkg-coreutils-9.12-binlore.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1pqn5il2xri11l72crxldzsf0b4ixzkw8sirchlg91iwnii7gb3a.nar.zst
+Compression: zstd
+FileHash: sha256:1pqn5il2xri11l72crxldzsf0b4ixzkw8sirchlg91iwnii7gb3a
+FileSize: 1288
+NarHash: sha256:19sqxy9ilzb3ix0phkva22nk5rlnfbqp006qrsblkp7l4fjr7izn
+NarSize: 4168
+References: 2c947a82llnrj8bjrjbb5q1nsrh1nmq6-coreutils-9.12-lore-override.drv 6m2l7h1f5556gpz1y9qz353aphyc5zsr-source.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh m32yd9hk6h7qcba40p7bwhz2axzj0q03-coreutils-9.12.drv p9vyic6f05n281q5078nc1ykjsiz0l65-yara-4.6.0.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh v5jxmpi0w6zmm6v94fd11zd9942m79lg-yallback-0.2.0.drv wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:VTdKfMw3p2SxYtFCwyQCP8TRxLnLZeGi26GhNb6H3ry/LUJ2OvW0ZtXqf+HXiXTK1sKb75jwrN7Kt5ityIdpBA==
+CA: text:sha256:012hvxmklg25i38njhj82qlc3bha4cnyqbbr01sb581r64p082d2

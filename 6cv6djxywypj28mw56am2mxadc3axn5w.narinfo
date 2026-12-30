@@ -1,0 +1,10 @@
+StorePath: /nix/store/6cv6djxywypj28mw56am2mxadc3axn5w-qemu.conf
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0gfpgiac7w9f9wlp8wvzv91wnr3w9a0ij1bh07avij3r6v4r9sqr.nar.zst
+Compression: zstd
+FileHash: sha256:0gfpgiac7w9f9wlp8wvzv91wnr3w9a0ij1bh07avij3r6v4r9sqr
+FileSize: 123
+NarHash: sha256:0rd5al49zab6hckr0wwvyikyjfhc3h5mmw0fzcrb31r1wwwa79fs
+NarSize: 184
+References: 
+Deriver: hgcdcl114g1pi3vy2dccc2smcmm0i8n6-qemu.conf.drv
+Sig: rime-cache-1:iWBxGTEDmnsDzrd/cpmr8XUBs5U5AaI2gvtdu+8oD6ugxTDceOStjp/UvQcAJVu9BiKhu89cszxz2Yn9bYkRBg==

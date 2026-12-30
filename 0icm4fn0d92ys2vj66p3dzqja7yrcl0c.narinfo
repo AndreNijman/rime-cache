@@ -1,0 +1,10 @@
+StorePath: /nix/store/0icm4fn0d92ys2vj66p3dzqja7yrcl0c-unit-generate-shutdown-ramfs.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/1b0h7rv2pyx22iqg2xrqjvzmd3c4hn0xd8yi2ij1r42qmvzxqkyk.nar.zst
+Compression: zstd
+FileHash: sha256:1b0h7rv2pyx22iqg2xrqjvzmd3c4hn0xd8yi2ij1r42qmvzxqkyk
+FileSize: 853
+NarHash: sha256:0jigvv7mm86sd7ih980bps76jzqaxaxzbrmkml0cm3a3smsf6hv0
+NarSize: 1864
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 asc9jr21hrb2mpdpvgpngbm1cg7vxfph-shutdown-ramfs-contents.json k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2 w286j4zc9d02gd3sanf3n00szymas92v-make-initrd-ng-0.1.0
+Deriver: ay8wph8abq98qg4l33dd4cgsz48b03z6-unit-generate-shutdown-ramfs.service.drv
+Sig: rime-cache-1:3FEEXEA+nKEy8AB+g3+GZz4GMlRcLq6Gcg58qoGjz3zyWiuaCKEmx67FoSm68ctUoZ7wyYNeCd99us1DUQ0eDw==

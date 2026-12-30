@@ -1,0 +1,10 @@
+StorePath: /nix/store/akdzfqivsm0nhvny2xb7748qn7h1i64g-opencl-headers-2026.05.29.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/116czqlf25mzly966mm9v88rhi9q3agsz1hv45b55s5n5cd6r2zk.nar.zst
+Compression: zstd
+FileHash: sha256:116czqlf25mzly966mm9v88rhi9q3agsz1hv45b55s5n5cd6r2zk
+FileSize: 804
+NarHash: sha256:0ygx98wh4znl2j9fa04zx3h0xschw31z8jmhfgf8ynvv6z5n0l0f
+NarSize: 1864
+References: l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv sd7dqf4gp36ka2vysznblkh8m01r3vb0-source.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv yryjsv24bc7ksb5pj7hk8jh2rz0yj09g-cmake-4.5.1.drv
+Sig: rime-cache-1:FFVT+PoxtUVZunnoL7Lvu0dRCalc4vJn6G9LaKDjMk/IILwopy7iRtIjpKUjGsHkiaah11CS2n5MOMnLW5PODw==
+CA: text:sha256:1q8j66p7h1fxhn80rii3cmmvr9x7cfc7wv0kn6s62sr23rrigg6d

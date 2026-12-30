@@ -1,0 +1,10 @@
+StorePath: /nix/store/77wh9fnm49mjfaipj98isvz71wr8i2wn-wrap-qt6-apps-hook.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/1azjm8qn4fqis2s9a28vdvs7jvml03pqdzy1bsgxymxfnvh1l0d4.nar.zst
+Compression: zstd
+FileHash: sha256:1azjm8qn4fqis2s9a28vdvs7jvml03pqdzy1bsgxymxfnvh1l0d4
+FileSize: 956
+NarHash: sha256:161djj9bx6xgd6qcr9pn3xc0sbk1f42ix9m959mayiv0cz4dkrw0
+NarSize: 2304
+References: 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh l97hr6l6b1p6mh76zmyh7vhb1nzhmybs-qtbase-6.12.1-only-plugins-qml.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vgm993yji09knnjhc74xhf29ixgy8z77-make-binary-wrapper-hook.drv wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv x3xchram49fh5gbcrn2p25khzds4r8ma-wrap-qt-apps-hook.sh
+Sig: rime-cache-1:+n37m1zYka5w88F2LadZVhp6/Qnacf+PW4+k0o4rpJoTlUN5BCjAz8R4Xzyn76fCBiGkpv3ZY2aCwMWFTP+4Bg==
+CA: text:sha256:1lqirjqkvfxxfslgbqbs86xayyn7qghl9m9bg3ndh4dzfrwcvycm

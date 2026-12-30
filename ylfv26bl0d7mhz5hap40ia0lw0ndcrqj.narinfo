@@ -1,0 +1,10 @@
+StorePath: /nix/store/ylfv26bl0d7mhz5hap40ia0lw0ndcrqj-gtk-3.24.52.tar.xz.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0hhiysmiqf69qlm725sm0x4y15m287ckwvwayqiyg5pgljmw880g.nar.zst
+Compression: zstd
+FileHash: sha256:0hhiysmiqf69qlm725sm0x4y15m287ckwvwayqiyg5pgljmw880g
+FileSize: 1394
+NarHash: sha256:087qmw5vk9hs9q9k20r71k5g64ss6y9gw3wzbyla4gmjbn4x2l05
+NarSize: 3616
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:xdjgRykUCpY6z5XBjp/9Ow9f5bxKALErAyq026My4TKchuDloBULcgyWH9zjoyf78DD0evlX9tZnc00j6mtYBg==
+CA: text:sha256:08qp1ibg4rk80kgw3p5w88zz5vwzcgdrq98lqs8k7js2kriqkzgh

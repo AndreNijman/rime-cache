@@ -1,0 +1,10 @@
+StorePath: /nix/store/7lwrg3dcr4hdidxj17hfhlz9smmqlr4a-libdrm-2.4.134.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/1bgfw3j1ycx8k3gipvbj8fmivij6d50h5hrjamvl76sqgy3krbfv.nar.zst
+Compression: zstd
+FileHash: sha256:1bgfw3j1ycx8k3gipvbj8fmivij6d50h5hrjamvl76sqgy3krbfv
+FileSize: 1329
+NarHash: sha256:01lj90w289la675h5s8iklfjw5rmxsqmqk34hzxqbbywnyg4l0y8
+NarSize: 3224
+References: 3ich6w7fmymwym1pcwp25qs23i4hn866-libdrm-2.4.134.tar.xz.drv 4c6gzczs7fn34jqqxqfm0a4rfs03c9d9-meson-1.12.1.drv 897rmahvd2snxk2xrm87m64v2183pd9q-pkg-config-wrapper-0.29.2.drv kni281fz4z25alhzfb3m5c72inq7vghv-libpthread-stubs-0.5.drv kwy97nnm3ff4ix3x4g3xbhwqwrysv844-valgrind-3.28.0.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv mb3cfl0s6ajx8wlmk54n39v32f34q294-libpciaccess-0.19.drv rwwahlmnx0n0yfs57nwkn5c1d5dfm9j3-ninja-1.13.2.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv wn85bqi19na5wm7czdgzzygzxlnx7xh5-python3.14-docutils-0.23.1.drv
+Sig: rime-cache-1:HhX4s6JGfjhAhXb9DBWFSxxTrpSy75HOmrpz0t2lfnoc43XOIez/FoP5qgxtfN3GM8P6WHrt7Mk3I8ML9XJQAw==
+CA: text:sha256:0chwn3w5y0pwc64qavqab9a2fm3gx1bv8wzmi6rrqsyd275vfdwb

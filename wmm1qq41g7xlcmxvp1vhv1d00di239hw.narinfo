@@ -1,0 +1,10 @@
+StorePath: /nix/store/wmm1qq41g7xlcmxvp1vhv1d00di239hw-unit-plymouth-read-write.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0j8qzsqfwlafi8k6rfaanhng12a5y951k83h8w0flb4nnp1f286l.nar.zst
+Compression: zstd
+FileHash: sha256:0j8qzsqfwlafi8k6rfaanhng12a5y951k83h8w0flb4nnp1f286l
+FileSize: 625
+NarHash: sha256:1zzka7gyq2rx8v5093rk5pkmavmwr8h373rjhci9cwf43a9k8rly
+NarSize: 1320
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 r7mxgbdshpvbsbqjz6pww86ya08ya4np-rime-plymouth-unstick rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: 3pgc0ybmq4rhkhp155hmp70dizy9gv4d-unit-plymouth-read-write.service.drv
+Sig: rime-cache-1:iauk1UDnEtV6jy8kDL5htmzYGm9Yz/PQ1BUF79fvK8AG6YKliLjFg5GDdGZGcMoCiO9oBqwMi/kSFQRV9dyLCA==

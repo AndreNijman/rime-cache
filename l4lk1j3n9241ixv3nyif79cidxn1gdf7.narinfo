@@ -1,0 +1,10 @@
+StorePath: /nix/store/l4lk1j3n9241ixv3nyif79cidxn1gdf7-Devel-Symdump-2.18.tar.gz.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/118n769d388iphba03mfypwphmdsbwjlmr30m670kj451r1ar0n0.nar.zst
+Compression: zstd
+FileHash: sha256:118n769d388iphba03mfypwphmdsbwjlmr30m670kj451r1ar0n0
+FileSize: 1414
+NarHash: sha256:087w2rm591pxa8gfdsbp541z4v3vjpvk6ykd544p05s6283knlwk
+NarSize: 3648
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:Hg1uz1s/rSOmxTFF5v2l6DLrmUYT62c09JGC02WlCPB/jXwABvIn/QAnAWfAeq/ikngOTEZVlv5SV5pUHfe+Cw==
+CA: text:sha256:0009ll6d04wl68143hl2yq5al257dmgaxy8fjgwn2x95q9d31i1k

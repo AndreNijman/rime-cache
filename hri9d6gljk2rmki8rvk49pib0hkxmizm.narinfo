@@ -1,0 +1,10 @@
+StorePath: /nix/store/hri9d6gljk2rmki8rvk49pib0hkxmizm-fftw-single-3.3.11.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/16kn3zy3n1ymsmibhd9s6d2mwfz5nma0zc6jipj9r209nknr94zv.nar.zst
+Compression: zstd
+FileHash: sha256:16kn3zy3n1ymsmibhd9s6d2mwfz5nma0zc6jipj9r209nknr94zv
+FileSize: 1075
+NarHash: sha256:1cadlv894s8sj4lbi1v9x03b28hjvck4a9wr4p9qkq1w79wq1yrn
+NarSize: 2832
+References: j0pm7j2phvyj3iv4irgra7wl9i6b6ac0-fftw-3.3.11.tar.gz.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv m9yj0qqs3rx6g34z75kps7cx36k3p3cg-gfortran-wrapper-16.2.0.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:AFcHisam8Xx2yp4VdJ/xwgM53cxG9VX6Vc4VHjuK3IhSIfUrrwr+odawJhVFKbg9RFBlIz0C7cM/cUvl313iAw==
+CA: text:sha256:0rw9m2ykizgqv046kqa8n123ddzdv4kxc23y4iz4an91qgaw07xn

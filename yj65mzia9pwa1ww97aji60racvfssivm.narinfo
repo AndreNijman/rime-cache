@@ -1,0 +1,10 @@
+StorePath: /nix/store/yj65mzia9pwa1ww97aji60racvfssivm-unit-nix-daemon.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/10cp70430wwbmbajj712yp6mgy7qhsrivx2yi7bqlk0dn21bqg89.nar.zst
+Compression: zstd
+FileHash: sha256:10cp70430wwbmbajj712yp6mgy7qhsrivx2yi7bqlk0dn21bqg89
+FileSize: 787
+NarHash: sha256:0raiwfy83i0vpk6v33bpg5540qhkfcw0pyk40ggsk6dk6qqx6vnf
+NarSize: 1768
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 35yx26nf0rz32my5qbw8wv89c1z5p5q1-nss-cacert-3.131.1 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f 8x2548x1lz99xmxrbvfglch0b39j93g7-openssh-10.6p2 aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 bfs8g94hav1ym6rs8xwyq159l5harhb2-nix-2.35.6+1 j72nyps7kvr51vinpkr2kbq76w7ijd52-X-Restart-Triggers-nix-daemon k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: 28kxw8bmk2icfpk5cbr9fka92vv5cz7l-unit-nix-daemon.service.drv
+Sig: rime-cache-1:ZMI9O2kAe/kCdllAotR2nRVCDsBxkWuzPCo06jeexYQYCVAWJKwQplYBHwSzYCG1SMSDSrJxSnkTBhfrsAkyDA==

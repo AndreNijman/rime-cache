@@ -1,0 +1,10 @@
+StorePath: /nix/store/rrlvkidnj7zdx498sxxry4l2kjg5ppmh-unit-prepare-kexec.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0anph84zmjhzafcz49ym03vk59n2v5i1af7v937vpghyqj47p917.nar.zst
+Compression: zstd
+FileHash: sha256:0anph84zmjhzafcz49ym03vk59n2v5i1af7v937vpghyqj47p917
+FileSize: 704
+NarHash: sha256:1wf87yajsxsq7k3fcgn4vln1shpjvbhg6rn4lwag5kblqb6fc8rs
+NarSize: 1560
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 gqdgfdaw0x7jjsaj81ipy25i185wihlg-unit-script-prepare-kexec-start k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 n06zhp4kl1n1b46y8rwm3hxnbi9h2d8x-kexec-tools-2.0.32 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: 0k3y1n6x0ip37jkzg30vmrpi2gw45zy4-unit-prepare-kexec.service.drv
+Sig: rime-cache-1:HG+82W4B+s/JTHD0Cgu9Ykw2xMMhaJxOyoOkGn9Uo/N/2o8ByL8vspf6y+2MpSbUCWBBuGrRrkhKkxMTw9SRAA==

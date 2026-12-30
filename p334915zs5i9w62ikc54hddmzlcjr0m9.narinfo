@@ -1,0 +1,10 @@
+StorePath: /nix/store/p334915zs5i9w62ikc54hddmzlcjr0m9-gawk-5.4.2-binlore.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/04v24nlic44yfnb7ykfdsy01c7vp49bj7fndrm9q5k88z8f429ih.nar.zst
+Compression: zstd
+FileHash: sha256:04v24nlic44yfnb7ykfdsy01c7vp49bj7fndrm9q5k88z8f429ih
+FileSize: 1197
+NarHash: sha256:009xqgxa1dv713pi9r33h7ny1j7imkks7pwdsk4nfzvsj254in9d
+NarSize: 3784
+References: 6m2l7h1f5556gpz1y9qz353aphyc5zsr-source.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv 9yhdfawjqnmsm4g3g4ax16hwdg9p0r1c-gawk-5.4.2.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p9vyic6f05n281q5078nc1ykjsiz0l65-yara-4.6.0.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh v5jxmpi0w6zmm6v94fd11zd9942m79lg-yallback-0.2.0.drv wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:s3nMqy6ZwKKwb/Vxgi1uawwe1hDrWl9QlMaSE/ge61Gx/oyjCMvGn9bpG96pdz1TuqR42enNDZ2v+rld5LlPBA==
+CA: text:sha256:0m5g3n4zchzg932gc3vh0kqwqv803ww791wrf4pq140ycf3gnf55

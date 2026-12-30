@@ -1,0 +1,10 @@
+StorePath: /nix/store/3bwspsd6l2rm6w69w2m4g21sricxmq91-rime-autostart-pam-kwallet-init
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/1f0wspyvxxr5fm0yqbcixs0832hykz2gl4k0agsvq2zwxh9dlwvv.nar.zst
+Compression: zstd
+FileHash: sha256:1f0wspyvxxr5fm0yqbcixs0832hykz2gl4k0agsvq2zwxh9dlwvv
+FileSize: 2307
+NarHash: sha256:189xasg7pywh2iqqdl24b0fpa191c9jg673l4imxyaqsvs7y317x
+NarSize: 6032
+References: qfk8pv6c0v13g6yn4izyj54bsvk9ck67-kwallet-pam-6.8.4
+Deriver: a8yb3rpwv0injdwh10hn2ci6i555x2bc-rime-autostart-pam-kwallet-init.drv
+Sig: rime-cache-1:KDW+GL9XhEjxNuyfCk8HVUdcrBI4JX4602eb2l1vdAMk9CgJi1jOzEmZOyO6dwHv5kvdXwdwIdbIHjcvrgzLDA==

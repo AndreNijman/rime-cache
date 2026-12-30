@@ -1,0 +1,10 @@
+StorePath: /nix/store/1y36hb2vspjhxazv2ralvdywqi7ngl81-ffado-2.5.0.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/1f12iba96ap03phn0vj88sl0lqgqygs90xjfv2aybxfxqd82rhl7.nar.zst
+Compression: zstd
+FileHash: sha256:1f12iba96ap03phn0vj88sl0lqgqygs90xjfv2aybxfxqd82rhl7
+FileSize: 2108
+NarHash: sha256:1cqsnhnh3dxz1ppwy1dsiis43kcgqkprdhjx81l88fsm18awc3kk
+NarSize: 4720
+References: 1svfdk2qnq36ai880fi1a9zhdrfvcdfy-libraw1394-2.1.2.drv 2n41pqsyv0cpjravjja9802z9w4c9lkb-udev-check-hook.drv 897rmahvd2snxk2xrm87m64v2183pd9q-pkg-config-wrapper-0.29.2.drv cldl8ffb9c9qhw4h1vs6xvp7sypgn9a9-scons-4.10.1.drv f2vbxn7q0y7hrcfzplh982zp1mihrh64-python3-3.14.11-env.drv f90s04g65xv7m2a6c6kb2r95wggj7bi4-dbus-1.16.6.drv gi6zkdinvmbjww0cilj8k2maic0sw5y3-dbus-cplusplus-0.9.0.drv k91517n06bdaz96qmv6fh32z5ydalzyc-which-2.25.drv kdgzbimmgia5s4x8ww3yfnmcpxps1hb4-libconfig-1.8.2.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv pa9662hriijgpq4hxh4cm1ipkmgy51zf-libavc1394-0.5.4.drv qyin2y9qwgbqc45cwh5mll6lv5g2vhn0-expat-2.11.0.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv z19qalxgr4plci76mm3f38ajzc5b1cvl-libiec61883-1.2.0.drv zg2vi37xi1qg2wnfy6afls26yw5zr3zb-libffado-2.5.0.tgz.drv
+Sig: rime-cache-1:kzM0yBAPjux2XXl0e55/s6/HrV3rmGibqrz2lx6+P+RuDiIbC6bCKovt3kHDAtv8c0rSlR5gFYv1SadItbeeBw==
+CA: text:sha256:03ry4f9yh67xgnwp047q0lqifdccjmrxdxslv5bz8x93c4cxkbjy

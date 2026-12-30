@@ -1,0 +1,10 @@
+StorePath: /nix/store/6hlvkp9lhh00wisnyhvi7ahhvhls7ndy-bcrypt-5.1.0-vendor.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/03ivkq0wlmq1f3gp92k10279naw81sl41mrgk6n0y53aavjl5w6y.nar.zst
+Compression: zstd
+FileHash: sha256:03ivkq0wlmq1f3gp92k10279naw81sl41mrgk6n0y53aavjl5w6y
+FileSize: 1010
+NarHash: sha256:1v9bfh6la5vcmsg2w62fbq8ihvg2jnhkp4x3fdmmyd0zmwzrmz17
+NarSize: 2400
+References: 7hxl62i1rizdzp2zsp6rr5lj4hqns3c4-fetch-cargo-vendor-util.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv bzmcplkbk9bk9r2rsh7j8rxh3xiwkijv-replace-workspace-values.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh pa89gr5841wqimz0ifs0adbhgxv02cr6-cargo-1.100.1.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv xzvlzgi7aiawha7xx174z1vnx2sild1z-bcrypt-5.1.0-vendor-staging.drv
+Sig: rime-cache-1:LhEYnbWjQyuvbeUh6pok8JFVA2rA5mQJQ9JwJRmi+jsq16oNjcpahx5uGt1x/0SyGn94uxSXCnnL9PKO4d6dAQ==
+CA: text:sha256:03567rv5c1apyfc9inyws4l4pb4y8fl32r20a7zy301b8qbf71f0

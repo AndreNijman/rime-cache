@@ -1,0 +1,10 @@
+StorePath: /nix/store/a1ilg9k8j66vymyb9q69jlapz9ivaqvr-rust-cbindgen-0.29.4-vendor-staging.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0f16sq9cg3vj5n3hxw507mz95l7c8l7spawa3zfp1cyc95i6y1j3.nar.zst
+Compression: zstd
+FileHash: sha256:0f16sq9cg3vj5n3hxw507mz95l7c8l7spawa3zfp1cyc95i6y1j3
+FileSize: 1259
+NarHash: sha256:0mhwl7ja2gg5ngdf18a7i4x0lf1prcva5x4q4dgfi54m7rhf3y6q
+NarSize: 2808
+References: 7hxl62i1rizdzp2zsp6rr5lj4hqns3c4-fetch-cargo-vendor-util.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv hg9snsgxa870hravxsq86q07yyisrdw8-nss-cacert-3.131.1.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh nm1hjaxa5xzbzr7mkm6600yz9r4wkx29-source.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh sn94x72r59kwi6cv2j5nh3hhp2ipb68p-nix-prefetch-git-27.05.drv wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:1hSrON3YQe4GEaE9UIliDvFMapbv0R78B4YHx/1vKpo2b/4N3Ng/CdeWb6nTmvBwtg8Lkbs1WegNqO5jR0pECA==
+CA: text:sha256:14rj44hl9rdcrw6wxjsy83a9wapnyjr53vfqh27xgb3nr3lrmv4f

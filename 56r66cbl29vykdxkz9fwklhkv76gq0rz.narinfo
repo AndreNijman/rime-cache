@@ -1,0 +1,10 @@
+StorePath: /nix/store/56r66cbl29vykdxkz9fwklhkv76gq0rz-rime-greeter-keymap
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/14s0pj6sfr01wzcw3s7nd2bdy4ym101snr6mmxyaggaljzm7yy06.nar.zst
+Compression: zstd
+FileHash: sha256:14s0pj6sfr01wzcw3s7nd2bdy4ym101snr6mmxyaggaljzm7yy06
+FileSize: 378
+NarHash: sha256:04rfgzdy5zv5jwslpfy0vqq0jf2r41viwnhjivi5a7gvpph34cxy
+NarSize: 560
+References: 2r06ad6aasvndi6087ni8bwgcpamf660-50-rime-keymap q76h188d5hfmxkqxkavljz0vl482sq7p-bash-5.3p20
+Deriver: 4d2was9h5axfirylc4qp7bmhsh4ilnqi-rime-greeter-keymap.drv
+Sig: rime-cache-1:4zy2ZEDqNMeb0inwlJoCzokVq0E1QR/pXuteG2xwyY0j6XpdF+rGXTadMLH+vT0ap8O4ghd6kTmz4grePDsLDg==

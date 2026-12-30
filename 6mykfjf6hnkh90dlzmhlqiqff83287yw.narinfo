@@ -1,0 +1,10 @@
+StorePath: /nix/store/6mykfjf6hnkh90dlzmhlqiqff83287yw-pydantic-core-2.50.5-vendor-staging.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1xg649lizzpvzxjv60z3r8x7yk57v1yx78rid8drljxgxxxsrsnh.nar.zst
+Compression: zstd
+FileHash: sha256:1xg649lizzpvzxjv60z3r8x7yk57v1yx78rid8drljxgxxxsrsnh
+FileSize: 1280
+NarHash: sha256:0ga85n46sgs289x7zwwjj28hrxhvglj9r0gfw7jxxs6rlzf2s420
+NarSize: 2848
+References: 7hxl62i1rizdzp2zsp6rr5lj4hqns3c4-fetch-cargo-vendor-util.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv hg9snsgxa870hravxsq86q07yyisrdw8-nss-cacert-3.131.1.drv k7qrniwcc73zc1lzns15agw38r662gqp-source.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh sn94x72r59kwi6cv2j5nh3hhp2ipb68p-nix-prefetch-git-27.05.drv wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:DNwaiBD1xPFzvoCPOe2WgnNCrHyrWqaZjHOUlm+UxhEojBPluD2A5IXHt840oNQNXh93hHs9Qz2TWoihsMcJAQ==
+CA: text:sha256:09pnzrg0h23x6c6nfmbgmj9j1hir23a9bj1bfjji0w4ihpiv23v7

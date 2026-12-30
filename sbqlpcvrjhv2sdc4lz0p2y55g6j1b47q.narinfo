@@ -1,0 +1,10 @@
+StorePath: /nix/store/sbqlpcvrjhv2sdc4lz0p2y55g6j1b47q-Net-DBus-1.2.0.tar.gz.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/19bfanxg64gk3rfpksjdyvkq2294hqzlxlrkp0zwf5wdcysffgh0.nar.zst
+Compression: zstd
+FileHash: sha256:19bfanxg64gk3rfpksjdyvkq2294hqzlxlrkp0zwf5wdcysffgh0
+FileSize: 1406
+NarHash: sha256:001r8kg0k30wlxd5814bc9n1w0as9398d532vd5wk5dy4m6prnbj
+NarSize: 3632
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:jXy1yHJzV695bpKJwEY//eHnuyytUpIILIo2EbdQrdbAOm+wrdh4Bp4DIFiLbu0y5CVEFAsGo2G0gHL3OzbIDQ==
+CA: text:sha256:17p51ab6zlsz9irx3jfgkjmhmss7wdlhfcgdmvqb51fi5kj8ffk6

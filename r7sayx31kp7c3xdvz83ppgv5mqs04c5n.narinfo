@@ -1,0 +1,10 @@
+StorePath: /nix/store/r7sayx31kp7c3xdvz83ppgv5mqs04c5n-unit-nixos-activation.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/0qrz8s33mq132b3yq8gl78czvyg6s6lnv4yvp5p2d4r3qz0j981a.nar.zst
+Compression: zstd
+FileHash: sha256:0qrz8s33mq132b3yq8gl78czvyg6s6lnv4yvp5p2d4r3qz0j981a
+FileSize: 684
+NarHash: sha256:1p404ifh3qcbb1g6b1hgzihb9lywskawjd1kjcjhziy74sg8kniq
+NarSize: 1456
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 k0xwxrmv7ny17brkcap947kq6583lczl-unit-script-nixos-activation-start k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: cp0f7rbxvb8lg2xgfzs9h7mqk4aj5df9-unit-nixos-activation.service.drv
+Sig: rime-cache-1:x+33j424+asJIuR6u/tsMKL/YIm22GjySiNwJy8XXAzN7TfTw+rrXPxynlNN3DYIaU730t17MU5sKmsO4e/fAw==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/p2n5g83pnjqq3w1dp9yn6n5paqqywf1s-autogen-5.18.16.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/1fb3m8f9pgy5cmxkkvqfq1crk4wjb77fgp873wc1ivx64ga7z43d.nar.zst
+Compression: zstd
+FileHash: sha256:1fb3m8f9pgy5cmxkkvqfq1crk4wjb77fgp873wc1ivx64ga7z43d
+FileSize: 2426
+NarHash: sha256:13zbancwd1qa085d6mgr348525p8k90p6rcyjzn6h4acyrfabxxn
+NarSize: 5968
+References: 0ik4m94nq1219n6g3ayxxgvifkkfw1xj-20_no_Werror.diff.drv 13zb70flkc960bxrsrr2mvlfha16ql53-40_suse_01-autogen-catch-race-error.patch.drv 2qdivh0p6ynnmsrhigg5w1kpib23swhg-autoreconf-hook.drv 8252d91vg1nghxz3lfqi7nzkj64angx3-guile-3.patch.drv 897rmahvd2snxk2xrm87m64v2183pd9q-pkg-config-wrapper-0.29.2.drv 9fd77y22fyg46gjcmfs4w05ll1fj2p1i-lfs64.patch.drv dqcrwn6wnqlxahx8j3r0jy4x3g521s6m-autogen-5.18.16.tar.xz.drv fzf45gsxw4rwrygr484l0ixxv39q5jva-40_suse_06-autogen-avoid-GCC-code-analysis-bug.patch.drv gz5fw48bn7kmjx4855mpdi817qawrbhm-40_suse_03-gcc9-fix-wrestrict.patch.drv k91517n06bdaz96qmv6fh32z5ydalzyc-which-2.25.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv rwph08a4zjyh2xg0pqkcnqx581y0iira-libxml2-2.15.4.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh sivr2r3ns5zvr2ixq72gqrgw0aw2g13n-perl-5.42.3.drv wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv wn2x27fsd6y26wj075kpm5qi6cbiwsy3-31_allow_overriding_AGexe_for_crossbuild.diff.drv y0wpdc9v4n9bqncf396by1xih72kgsmz-30_ag_macros.m4_syntax_error.diff.drv zbrvvmjm29k26r0wa575jpaq5k027ycs-40_suse_05-sprintf-overflow.patch.drv zvjlxic2k4kinv5mg8db6xmw4ar1jcgz-guile-3.0.11.drv
+Sig: rime-cache-1:O04j3TtE/FCuPDMnmcsLi35zhR9k9eWdHHZ5ZsVebg4yXsnSfsnGQM4VxneQadeG7YpQ7w2mCebUwPTqyH9cBg==
+CA: text:sha256:0jafx5yvcy87f67f7kkjfcqavanqg2d35sv6qh7xaq2i70pk3ckm

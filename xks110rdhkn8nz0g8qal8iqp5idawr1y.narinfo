@@ -1,0 +1,10 @@
+StorePath: /nix/store/xks110rdhkn8nz0g8qal8iqp5idawr1y-serf-1.3.10.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/0rq7ivcnb5cn95qdjx7l11kl88m0vjy9627qgs8kxx96di5ivhdm.nar.zst
+Compression: zstd
+FileHash: sha256:0rq7ivcnb5cn95qdjx7l11kl88m0vjy9627qgs8kxx96di5ivhdm
+FileSize: 1521
+NarHash: sha256:1lnz1zdvy58s62xj5mm6srxaai0i240dmc352q66fhkmgxdac2kz
+NarSize: 3648
+References: 2c7g4d1a3xwl8x0rml54xynqg3n0d39k-openssl-3.5.10.drv 4qsqby3adj17x5ml6pdwdlisfxv0kgia-scons.patch 6md6rq592d110bak2i08964i3g09c351-krb5-1.22.3.drv 7a2ch8wmsirdkirgcmy5rzjmsklvzkxv-apr-util-1.6.5.drv 897rmahvd2snxk2xrm87m64v2183pd9q-pkg-config-wrapper-0.29.2.drv 8vl5lz6q2dq801x3zfc9lq2r9v6k022m-glibc-iconv-2.44.drv cldl8ffb9c9qhw4h1vs6xvp7sypgn9a9-scons-4.10.1.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv m0n3mkr8f6ky57mc8h83qywp03h9h8cn-zlib-1.4.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv wx9yp69mbsk5p6awk5id3m8nwnbm8a87-serf-1.3.10.tar.bz2.drv ymw6qdz4dv4ch9zy4a2cx6x7ihgaraqr-apr-1.7.6.drv ziknzjcq7iifw269qnx69vfy8m6k14xg-libserf-1.3.9-errgetfunc.patch.drv
+Sig: rime-cache-1:56wLHVZFlaP8uzFsWvfvytIfIk4BFqYgwL99omAuBp8kLzVW22tI5kdCudxy7cfPP42tIciZxAGZ1Fz3rBTUCA==
+CA: text:sha256:09mviayicpgc3cj6k8skbrzyh0b447yvymbfdv6rfw4c85g5axmf

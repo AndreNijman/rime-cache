@@ -1,0 +1,10 @@
+StorePath: /nix/store/16m27rzka79p6dhmp95dz33mn7d81s3l-unit-systemd-journald-.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1washgc52rp81r3n39cd48ccvw9w7giynzk1fjn8zj1ac27r8v8r.nar.zst
+Compression: zstd
+FileHash: sha256:1washgc52rp81r3n39cd48ccvw9w7giynzk1fjn8zj1ac27r8v8r
+FileSize: 593
+NarHash: sha256:1z298avc8gvyl1s59ada208q7naqxvbsi06vzd980d8i9q4iwfri
+NarSize: 1304
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2 w2db4c15dwgb883s2zxrqzgznz4vx732-X-Restart-Triggers-systemd-journald-
+Deriver: 5arrh1jy3xag8phclrn4qf10jm5mhy96-unit-systemd-journald-.service.drv
+Sig: rime-cache-1:57KLS4taglije1RfUJ/wt2IHphiYog9u4MI/GS6d9fCDZyxVtpfe1htTsKynyVshKJEoPx9FTOroazp8IlyxDA==

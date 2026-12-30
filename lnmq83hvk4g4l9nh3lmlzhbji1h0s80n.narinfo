@@ -1,0 +1,10 @@
+StorePath: /nix/store/lnmq83hvk4g4l9nh3lmlzhbji1h0s80n-libcanberra-0.30.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1lf8ji6q20p17gd3m2wy4ix21s47m19hgb67ihhjq4xhyr2wafhd.nar.zst
+Compression: zstd
+FileHash: sha256:1lf8ji6q20p17gd3m2wy4ix21s47m19hgb67ihhjq4xhyr2wafhd
+FileSize: 1596
+NarHash: sha256:084i6mbjps4x9l0a2yxzv85cnk3ax8wihzvxizbgydwl9r255nqh
+NarSize: 3768
+References: 0zdp46diql33c2n54kdr6gizhkp29z7k-libcanberra-0.30.tar.xz.drv 1cbjjvpv2vrzs58kghhmf2qnppgd8w99-gst-plugins-base-1.28.9.drv 2cvsc2vcvdabnlvj0ivwf2zydm7ni897-libtool-2.6.2.drv 897rmahvd2snxk2xrm87m64v2183pd9q-pkg-config-wrapper-0.29.2.drv 8qxzn70f4524s6979x0lvv7p72i3qxm0-libcap-2.78.drv ajql5ayp62qz5fd1ca5gakgf3irw4k9k-libvorbis-1.3.7.drv dcdaggwg2sawkggmwk9pmbihx0rdj7fx-systemd-minimal-libs-262.2.drv ds1sjq3v1sdspy7ijmja06h93qi45k6s-alsa-lib-1.2.16.1.drv f40djrwpgrs89aysfyqspz7q74zb4l5q-0001-gtk-Don-t-assume-all-GdkDisplays-are-GdkX11Displays-.patch l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv qn5bfy843f7zl3ag1smz8gbvhvz88rsg-libpulseaudio-17.0.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv xwv6hyzqiipyj23af65knbziib3k0ycp-gstreamer-1.28.9.drv
+Sig: rime-cache-1:/TTRZIS0f8qgmxSJE3PCtbNk6V0zwjUO40bh5xYTAXfdJzDNTpVKE2H4sh2jlNLQCNAiRZGm/t+l/CrZ6zGtBA==
+CA: text:sha256:1lrf5gmirbxfnish87n568w1jz40wp73vpzi6sylmb359kgvqgin

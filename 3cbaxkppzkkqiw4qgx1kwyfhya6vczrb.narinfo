@@ -1,0 +1,10 @@
+StorePath: /nix/store/3cbaxkppzkkqiw4qgx1kwyfhya6vczrb-wavpack-5.9.0.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0bhdzhnprmp1yl4g1q6r78fvwvgqk6kmjqfgrh8bj5x1f81z02dw.nar.zst
+Compression: zstd
+FileHash: sha256:0bhdzhnprmp1yl4g1q6r78fvwvgqk6kmjqfgrh8bj5x1f81z02dw
+FileSize: 1060
+NarHash: sha256:1xkka9pgx15ax3isjjbqx47s8afwsfyv10kx1xcz1hgsgjmp7krj
+NarSize: 2704
+References: 2qdivh0p6ynnmsrhigg5w1kpib23swhg-autoreconf-hook.drv 8cyiz36r4mxfj3j65csss08s7vd9ssgw-gettext-1.0.drv 8vl5lz6q2dq801x3zfc9lq2r9v6k022m-glibc-iconv-2.44.drv jw9z27vh68fqqx3p2nym01cxw9b25wc0-source.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:xfTRei16CJnulMale97YpbuvvEsykWhwDpPt5KmBGzBwrHBy2mIzMAo/OasMv9lFDGnz9E0F8HUHeW8VPvcwBw==
+CA: text:sha256:1nnj75rj0l3gzxx69apb1kc84wwkx3xk0z9gq9mhc86vs345nhk8

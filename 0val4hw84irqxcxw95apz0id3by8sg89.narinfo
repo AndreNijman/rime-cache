@@ -1,0 +1,10 @@
+StorePath: /nix/store/0val4hw84irqxcxw95apz0id3by8sg89-jbigkit-2.1.tar.gz.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0na1jxdjsy8wysd5vrp199972kzvfnh3phqxp9yd2mby4yfg7hbb.nar.zst
+Compression: zstd
+FileHash: sha256:0na1jxdjsy8wysd5vrp199972kzvfnh3phqxp9yd2mby4yfg7hbb
+FileSize: 1410
+NarHash: sha256:1g6v88fgyygy19qxdb0rq2l48l65aj63ysrsjbpqbgr4kaxzgiii
+NarSize: 3632
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:wZfOZDNf+vHgmpdSYztVV7caO/qrGAFVLAbOfpC5YKhhSxoficvA73S2qd5+CsG7OXOGsSK2V+7u/k+jHaJvAA==
+CA: text:sha256:078mwcraz2x1i3x4vcfa3iz905pwjaxgvvnknz9mig8m10xqaxz1

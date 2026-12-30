@@ -1,0 +1,10 @@
+StorePath: /nix/store/31g3pjpvr7m14l4c09dkrqr2m82kf329-vulkan-loader-1.4.363.0.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1raz1n97qq5k9s36r5lcwgh7vrq0794mz7wixnqbzcpcvs57papf.nar.zst
+Compression: zstd
+FileHash: sha256:1raz1n97qq5k9s36r5lcwgh7vrq0794mz7wixnqbzcpcvs57papf
+FileSize: 1478
+NarHash: sha256:0zk11vb1d1dzpvca0sgf8jji0h0vzvxlbc352ckh77c0yxan1h3b
+NarSize: 3528
+References: 59qly84zc92bahv6wh8xbvq8v42l3f50-wayland-1.26.0.drv 6gip8f3ab295iwpf7ms555mg6lk47gl4-libxcb-1.17.0.drv 897rmahvd2snxk2xrm87m64v2183pd9q-pkg-config-wrapper-0.29.2.drv a02d5qyfqdx7rc9fz8vjgj95lh5b71li-source.drv ibb8cpr9kh9iv6zn66wajlnkdbm9h0aa-vulkan-headers-1.4.363.0.drv jbybnywd1g9axih3qqdaq5505rnvipv4-fix-pkgconfig.patch l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv m525j81cx6zpnmljky2kcj1wy2ac5sld-libxrandr-1.5.5.drv p8f074qwsd3rj6689wrwm1iqpdhx6xdq-libx11-1.8.14.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv yryjsv24bc7ksb5pj7hk8jh2rz0yj09g-cmake-4.5.1.drv
+Sig: rime-cache-1:wySaUIKbtFt7jUUmYF8jekwAS++4XBmEj3+PsR8VQwBB3lvUtAo9QL8HLvqq04PkGqAHTOZM2jWULxuyHIMbBg==
+CA: text:sha256:15lj4sr9il7nzp92zydnd07n65q8dfqpqyw9i4q1cb82mpqc63ss

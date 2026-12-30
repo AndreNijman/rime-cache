@@ -1,0 +1,10 @@
+StorePath: /nix/store/g37qxiwf9dck3prqbs8h1wi4n2fwf4zk-libxfont_2-2.0.10.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/0w7mqlmkmaqqm0r8s5jxzyjrfnr9m8ix955kgzq350l6jqdqzqlj.nar.zst
+Compression: zstd
+FileHash: sha256:0w7mqlmkmaqqm0r8s5jxzyjrfnr9m8ix955kgzq350l6jqdqzqlj
+FileSize: 1173
+NarHash: sha256:165dzfnbh3584rdzrgi6plz1r4skhm61ri8czsg7wq52wf36nj1r
+NarSize: 2824
+References: 1c9b7x77phyzpakqp42wf216fxg0vw01-xtrans-1.6.0.drv 76spgvcl20xi05sknipq05n9d5hw39jl-xorgproto-2025.1.drv 897rmahvd2snxk2xrm87m64v2183pd9q-pkg-config-wrapper-0.29.2.drv cbdh511hrdhyrwbwmi6rm4f0b948h5xs-libfontenc-1.1.10.drv fyh4wl4mayqv51wj5a4p63cfn5izqw2c-freetype-2.15.0.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv m0n3mkr8f6ky57mc8h83qywp03h9h8cn-zlib-1.4.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv yknz3v46ag16q24sifswxrzfmfwpfdh2-libXfont2-2.0.10.tar.xz.drv
+Sig: rime-cache-1:PLeFJZ/+8A9sBMUvjHn3cXJZF8AU2s+g5mIpMFyxJNHvayx92Hc+oBOvkP62QtCW9H5KQDajecak00rXAjv7CA==
+CA: text:sha256:0ac8bhkb3c74g2vpwms51pfqm92i9qvylg8fjvw426cbjxr4cw8b

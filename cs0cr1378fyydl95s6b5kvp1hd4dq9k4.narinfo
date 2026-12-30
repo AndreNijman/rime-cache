@@ -1,0 +1,10 @@
+StorePath: /nix/store/cs0cr1378fyydl95s6b5kvp1hd4dq9k4-gnupg-2.4.9.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/16v3yadfc50vmc9anj2952bxh2r4dgsq75kgbmhfnp6jgdr97888.nar.zst
+Compression: zstd
+FileHash: sha256:16v3yadfc50vmc9anj2952bxh2r4dgsq75kgbmhfnp6jgdr97888
+FileSize: 3809
+NarHash: sha256:0mcjhd15r694hjzmz7z1asx1vm2sy7xhmhdpwxws9sb9a6fbs43h
+NarSize: 11584
+References: 04q03grcn5qqamk2h9yzyvz3yc5pcpnq-libksba-1.8.1.drv 164m4fzfbds5vz5shhphvqhxdzx14v6p-sqlite-3.54.1.drv 18gj8a6q22j5bcxrwisfcagf1da07pvj-libusb-1.0.30.drv 39b0b1xncdm0d19z0yq69vdi782qy7y5-openldap-2.6.13.drv 3r3dvxxb7n6hkqwd7h8zq39xpy4rvbgk-gcc-wrapper-16.2.0.drv 5x6b6hskiq6vqzl6szc2wwfghmrr6m2y-tpm2-tss-4.2.3.drv 5x9cdp5zcgkvnasg8j2gd6dkgp39c6fx-adns-1.6.1.drv 6raq6z0vawrc120wcr924mdad46qqiv6-gnupg-2.4.9.tar.bz2.drv 6ydi6rgbk1qxv1bmk69klpmmf4pmj9sc-texinfo-7.3.drv 897rmahvd2snxk2xrm87m64v2183pd9q-pkg-config-wrapper-0.29.2.drv 8cyiz36r4mxfj3j65csss08s7vd9ssgw-gettext-1.0.drv 8vl5lz6q2dq801x3zfc9lq2r9v6k022m-glibc-iconv-2.44.drv aqgag5n9q1j2bzrrvk55w101iz5jw6nb-readline-8.3p3.drv b05b903620mrr0bgszwsy7d769rgd5kd-pcsclite-2.5.4.drv dv61m2cpx7vn23nxziqykzv1dki6v0xq-openssh-10.6p2.drv fhmjv71rzydp782ykrqi3w9i93mccapn-libgpg-error-1.61.drv jyx5vn5pqz1hydgqmpkxl5iw5y5d5wcn-libgcrypt-1.12.5.drv kd0kfgdd9hql8j3i5ypr82z51csilnkh-gnutls-3.8.14.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lrvah7wiwn52l3y4m5ivn63g4b3db5gg-bzip2-1.0.8.drv lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv m0n3mkr8f6ky57mc8h83qywp03h9h8cn-zlib-1.4.drv mjilps9z3kl1iwcv6m99c0rv5s49071j-npth-1.8.drv n14rxg9lby5gz2vr5q4y5nijv90cm9bv-fix-libusb-include-path.patch shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh skxn52179vdl91yymmz65rvrvbwl0wl6-libassuan-3.0.2.drv w9b5f1c0f1v69k9rmcjb5x7hqkwxlr0p-static.patch wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv zxamlsfyzvfb94kpzzlfxc9slxc8ijjq-source.drv
+Sig: rime-cache-1:Tu3Etnhe3FQRXyXzQm9pthtC7XdsMA7T3YSB3E12oyND6etCRVwGGoOiK8MBiVthnZ0p8H0eaKFcut1SUgW7Dw==
+CA: text:sha256:11xadi9fgy7l2pijsqphdkzh7g48gav4kw8zb6slqxrh0kxxjf0p

@@ -1,0 +1,10 @@
+StorePath: /nix/store/l7v077mnshx7nlch3i6r9mgwzk0jwyv0-libxcb-cursor-0.1.6.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/1f7z184694h3bvsm7wpby4h5hggl1b8mbr5q06rhbgfmp21qw7ir.nar.zst
+Compression: zstd
+FileHash: sha256:1f7z184694h3bvsm7wpby4h5hggl1b8mbr5q06rhbgfmp21qw7ir
+FileSize: 1188
+NarHash: sha256:107qrf4g5009k0knhg529azgpc641wl4yvcb08x41552mb3hiajm
+NarSize: 2888
+References: 6gip8f3ab295iwpf7ms555mg6lk47gl4-libxcb-1.17.0.drv 76spgvcl20xi05sknipq05n9d5hw39jl-xorgproto-2025.1.drv 897rmahvd2snxk2xrm87m64v2183pd9q-pkg-config-wrapper-0.29.2.drv bwq5h42maz0asyn22r0z1w9yx167x66a-libxcb-render-util-0.3.10.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv n5227gppvi44rkjcgf3y6g8di92qpg0g-gnum4-1.4.21.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vr15i5d0gnbj8b76s9lijzzdazwjzxsn-xcb-util-cursor-0.1.6.tar.xz.drv wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv yv33s2vq19ng1szvni71flqw0ix345pd-libxcb-image-0.4.1.drv
+Sig: rime-cache-1:vcWwyPEC7c9wlQrk+GNMkRab42w2Ib0RRRBhW7oC9sTDR2aqc8FFxJvowGT32EAtYn4xkjMnFf94rkDahjZeCQ==
+CA: text:sha256:0fcldzdi86b3vss29mr7ncqqkdln3qkazajpan8pkn345s9k5g8v

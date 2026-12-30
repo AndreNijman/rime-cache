@@ -1,0 +1,10 @@
+StorePath: /nix/store/hb7c62k0d6r8il6a92l39ixyi46r7wwm-unit-resolvconf.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/008689g9snjd9vqysgfhgl56q7pi7321wd4gn6151vjif5hij2fr.nar.zst
+Compression: zstd
+FileHash: sha256:008689g9snjd9vqysgfhgl56q7pi7321wd4gn6151vjif5hij2fr
+FileSize: 710
+NarHash: sha256:1b0ilksyjjrl4l02miv7lz2fl37mdbm6i2clvmdrh32dwg97px7k
+NarSize: 1528
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 3hskqrdpxlfahsglm89a7279kaiwra14-X-Restart-Triggers-resolvconf 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 khn7h0m38ysbv25ihh2cpq11g00axahq-unit-script-resolvconf-start m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: zink583mbpkk8vrwypfdn7k97p5k6zm2-unit-resolvconf.service.drv
+Sig: rime-cache-1:FoayjAvJXzugAPsvWOiShGTRTcgTG2UzKrkqQLjbzOgc8tt4xXS5C7OE8kiluZCarRhnQyAP9TDaibI0QT+LBw==

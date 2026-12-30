@@ -1,0 +1,10 @@
+StorePath: /nix/store/0rgyy9b1bmd1j23rgq5b4q2k5s4zwmwg-librist-0.2.20.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1snjb2qzsn93vwxafj9y9x45mq3jh6fvzv9iny28672m996q2zsz.nar.zst
+Compression: zstd
+FileHash: sha256:1snjb2qzsn93vwxafj9y9x45mq3jh6fvzv9iny28672m996q2zsz
+FileSize: 1315
+NarHash: sha256:02jxkywxgvd0kig80zlhmjk6j70lxaplbm9rxplvj19cai2148f8
+NarSize: 3200
+References: 0bkx8wl5ai73j2r1dazzyzvl6h35v093-lz4-1.11.1.drv 4c6gzczs7fn34jqqxqfm0a4rfs03c9d9-meson-1.12.1.drv 78wz7i6lpzkld6y75sm3hahjvbp5nmmk-mbedtls-3.6.8.drv 897rmahvd2snxk2xrm87m64v2183pd9q-pkg-config-wrapper-0.29.2.drv ffn26dxdyw5l9jj457m2x0007g2g7jzq-cjson-1.7.19.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv r989dk196nl9frhnfsa1lb7knhbyjxw6-separate-debug-info.sh rk7723wvnyddhbjdhxv9y4d0jgbfyqq5-source.drv rwwahlmnx0n0yfs57nwkn5c1d5dfm9j3-ninja-1.13.2.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:q3X+tQdAKyzCDs6vkbui3zzrUsjiivw/iCn333YaipfuakOW7iiPBNNa1rGIL4efPy+IlpRWGCwiuz6TxexDCw==
+CA: text:sha256:0krinmw4x0kqr1hlnsfbad2ccsqmyr47m6zs93x46yx8a66lla4j

@@ -1,0 +1,10 @@
+StorePath: /nix/store/jlaaanc77i95sbh6hgbqhfvlp837hs44-cups-2.4.21.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/09pbps526jl9mg7bac8zmm1pgq7nslr87m7jq01l8dfawnx3lpnx.nar.zst
+Compression: zstd
+FileHash: sha256:09pbps526jl9mg7bac8zmm1pgq7nslr87m7jq01l8dfawnx3lpnx
+FileSize: 3084
+NarHash: sha256:088yi07vbzc5r1jphw4c6bmhvgkyzs813n8h1if7gfc15mnbqla2
+NarSize: 7296
+References: 104l98hfyqbjh776s4wckkgbrvxkpadd-gmp-with-cxx-6.3.0.drv 18gj8a6q22j5bcxrwisfcagf1da07pvj-libusb-1.0.30.drv 4nyhd0vvdkp87swbaypm388rfj4vzglm-libtiff-4.7.2.drv 5g692j5vwqf8vfnld2p36n8sl0q7l518-cups-2.4.21-source.tar.gz.drv 897rmahvd2snxk2xrm87m64v2183pd9q-pkg-config-wrapper-0.29.2.drv bakj18hb4dw6577r0cc2g8qncdkbwp6c-remove-references-to.drv dcdaggwg2sawkggmwk9pmbihx0rdj7fx-systemd-minimal-libs-262.2.drv f90s04g65xv7m2a6c6kb2r95wggj7bi4-dbus-1.16.6.drv gvl0r8lw9kys47vrgx519jm2mfjr59va-linux-pam-1.7.4.drv kd0kfgdd9hql8j3i5ypr82z51csilnkh-gnutls-3.8.14.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lg3313psgc3x81l5najfz99ll2dpn76g-avahi-0.8.drv lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv m0n3mkr8f6ky57mc8h83qywp03h9h8cn-zlib-1.4.drv m32yd9hk6h7qcba40p7bwhz2axzj0q03-coreutils-9.12.drv mriikw5ih71vppvfb790rzmc2fvbi819-acl-2.4.0.drv nr4203n8myj7y4sydgn8qp398crcyz87-libjpeg-turbo-3.2.1.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh swrj00r6ymiw0954hlma035dv51hkr6x-binutils-2.46.1.drv wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv yqnzxhv9cv68wrbw3dgvrdzbsacabh0c-libpng-apng-1.6.59.drv ywlabc4fv4qwwa58z2gr0sx6zkzqsp3v-libpaper-2.2.8.drv
+Sig: rime-cache-1:cztIVNYpAZV8hUcn09onu/F4Nq+rsIBE4RN6DjdkekoNVUnPysqNjoBoVVt1udTmaJVk008HyRBmBlCf1XwDAw==
+CA: text:sha256:142wjp72jnh0q0dg67gkx0r9dpkqxfyxps9p38wmw9w06vni7skr

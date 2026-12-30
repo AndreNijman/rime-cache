@@ -1,0 +1,10 @@
+StorePath: /nix/store/823c3nc6sgcpkam0zpz94qgp68nx38s3-python-2.7.18.12.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1mpvpjn00fajrrq1yyasv03qwxvsc5xn9j0hqgdkxq1yzv5kdznc.nar.zst
+Compression: zstd
+FileHash: sha256:1mpvpjn00fajrrq1yyasv03qwxvsc5xn9j0hqgdkxq1yzv5kdznc
+FileSize: 2749
+NarHash: sha256:0fi2aswb28swy6rpz53m22awh3wgygql8k0x7as5yqv0c7jdmghb
+NarSize: 7744
+References: 277n9cv2m43kjm17ycdp7j87kfgw55b6-libffi-3.8.3.drv 2qdivh0p6ynnmsrhigg5w1kpib23swhg-autoreconf-hook.drv 4g15a356h85z80isfms1a0l8mvz8dzwp-profile-task.patch 8p5dpz5922mx9g6inlkrkan3i9hpgkfm-no-ldconfig.patch b5z3vgrkhb9cs6jayfpigf81skwn503c-atomic_pyc.patch cfk04ans56xql9l6waqhqzzd60g9rzxi-search-path.patch dd6f6sv61fpc7y3qaq4ra24s5ij23zk4-python-setup-hook.sh.drv dfyfzha1vnab8kfnxi99v9ikfdfnpm7k-deterministic-build.patch dxscwf37hgq0xafs54h0c8xx47vg6d5g-nix-store-mtime.patch gx4pa1m75g8rrrggj7gi3bg38m4lg3q5-sitecustomize.py hxv5hf508yz5ivx0l70ah5451py3ai18-no-win64-workaround.patch l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv m0n3mkr8f6ky57mc8h83qywp03h9h8cn-zlib-1.4.drv ngvvbj292ayav0bjwalcnf5lfa1gc4kx-find_library-gcc10.patch qnhv19jmlbhhd46rpghbfzxlfyyf8nrg-source.drv qyin2y9qwgbqc45cwh5mll6lv5g2vhn0-expat-2.11.0.drv shfyajpg6mdx0jykyl5pcpvp1i8xjqxx-glibc-2.44-94.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh w6rw3rf4vf5gvyry4wl267d8dy9l9v18-20ea5b46aaf1e7bdf9d6905ba8bece2cc73b05b0.patch.drv w9i722k4i69yl437i9p5znp1ihhmv8dj-re_match_index.patch.drv wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv yal5vhm4i6p6zfbl8r4vfv8r88hbzzj8-db-5.3.28.drv
+Sig: rime-cache-1:LPJ7D8Uwg0MdJOLRIMBBxCeC0gOw7W5bnsDpaJcGcwka3256aUqDiIzfLvN2ckOT8giGKPZt/g9fvZbQaAKSBA==
+CA: text:sha256:0rwv67xdvlwknqgqqcjj2fh6zk6d0vmqc2msnfp5zzi092rmp0nb

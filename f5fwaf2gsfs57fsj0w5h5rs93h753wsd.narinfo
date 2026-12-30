@@ -1,0 +1,10 @@
+StorePath: /nix/store/f5fwaf2gsfs57fsj0w5h5rs93h753wsd-rime-update.toml
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/07k5iy8rbmp75k77ja0q36iy101wm1i5bgl8r61r9lkmjixl8hm6.nar.zst
+Compression: zstd
+FileHash: sha256:07k5iy8rbmp75k77ja0q36iy101wm1i5bgl8r61r9lkmjixl8hm6
+FileSize: 625
+NarHash: sha256:099y2kn4zhhbg4xl5ksi91q1sdjs9f21l5r8n0qrcjy856vxrjam
+NarSize: 1128
+References: 9h0z4i7nc4vqzd70mxlb10l8ax4l444c-zstd-1.6.0-bin bfs8g94hav1ym6rs8xwyq159l5harhb2-nix-2.35.6+1 pzirkc56n4pvs94a6kjpvzgggmvjcv45-curl-8.24.0-bin
+Deriver: wn0yp6mz6gl8gg2y884yl0r599xz7zk8-rime-update.toml.drv
+Sig: rime-cache-1:P3khOXcThFLdC+nyyLTbO6d/Ght9R+q8kIt36oLO++ehXTAVzs+Ccm7ER72o6jpvn54y4BdtcLxH0HIdjNBPBA==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/7nmv9xiagxy7kvclyqm391x48d9jckxb-more-binlore.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/0sw8n5v15k8wkan47gww699mjpbzd57sqfayb3szyyis7kpr63dy.nar.zst
+Compression: zstd
+FileHash: sha256:0sw8n5v15k8wkan47gww699mjpbzd57sqfayb3szyyis7kpr63dy
+FileSize: 1114
+NarHash: sha256:1d4xbvi8yphacpg6lqinar52mqrh9gxc6jfnn4pasgwpmmk0cp0v
+NarSize: 2696
+References: 58qx1jywflbbwr4ixwk4z26ffi210fkg-coreutils-9.12-binlore.drv 77zg6iw39v886111rsc2d9b4qimnc7gl-glib-2.90.1-binlore.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv f6345ldjbm0d1ldz0dmmhakihpn9d5m4-gnused-4.10-binlore.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh mxcqgqgh7mah49dzadzf6087kx8xa68x-dbus-1.16.6-binlore.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv xcc83dpz7fsgavxyfk7mkfq8nvpdvy77-hostname-hostname-debian-3.25-binlore.drv xxpdiv9jdkq4hvaab6ll0hby3x4mml65-gnugrep-3.12-binlore.drv
+Sig: rime-cache-1:9E18YOsJLEw9G1CAoHDYJ14wl0qMfnMMJDoEGZ/+eyJ6hlcAlRslu1woUos30J8y7ANggYNRh5tUr4lVQxVMBA==
+CA: text:sha256:1a64s6h8dq1wmj6ilw91inb3ndzf2khkkj1n6qxfgrazd3hmm2ky

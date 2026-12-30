@@ -1,0 +1,10 @@
+StorePath: /nix/store/0ra9xy125axnlzs314rxv3d4w771j194-perl-5.42.3-env.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1qhgsl680xm43071703mfz1dsh5zs7rna5b82bz11ckgphqyk4wb.nar.zst
+Compression: zstd
+FileHash: sha256:1qhgsl680xm43071703mfz1dsh5zs7rna5b82bz11ckgphqyk4wb
+FileSize: 1399
+NarHash: sha256:1in3lbdph1ndm7xiz2qf004wsnirjlcrzw74wsx1j16fd5ybf694
+NarSize: 3376
+References: 2q4yg20v5nzkxfymxwmhn9bg638706h4-builder.pl.drv 3r3dvxxb7n6hkqwd7h8zq39xpy4rvbgk-gcc-wrapper-16.2.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh sivr2r3ns5zvr2ixq72gqrgw0aw2g13n-perl-5.42.3.drv vgm993yji09knnjhc74xhf29ixgy8z77-make-binary-wrapper-hook.drv wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:SXac+uKJKSxoJ2SA+Wq//dITEAkm4zHshcjyY+StxzHRbLEXppuSvNLSOJP5aK8iP00Eg6qL9ZFEwfBJJoulCQ==
+CA: text:sha256:034m76ij5q1dbfqs7zax6rns5i4r7wsf4dichhvds9si9dw9fv56

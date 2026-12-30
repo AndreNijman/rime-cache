@@ -1,0 +1,10 @@
+StorePath: /nix/store/hga92ikppgsxizas08vhpksm3mxvs9bn-unit-post-boot.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/0ygvn18qykzrfzlbarfivci1756cnmbz83nnh3pczqfyy5w6b348.nar.zst
+Compression: zstd
+FileHash: sha256:0ygvn18qykzrfzlbarfivci1756cnmbz83nnh3pczqfyy5w6b348
+FileSize: 705
+NarHash: sha256:0yqkmx5b5hckrmr8lmdhg695gj3hgcjy0vnk1ymh937pn16amxpc
+NarSize: 1512
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 lyl7237v43d3frmbqmhid7dc5fl0z492-unit-script-post-boot-start m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 q84gwk0gch937sr4pk0bqpfk96rjgb9z-unit-script-post-boot-pre-stop rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: 5w25wgrfxj2cv4adcchzci5hy6sh23dx-unit-post-boot.service.drv
+Sig: rime-cache-1:BGWyU40eDZVex1u2CNlraCHCtDpL+OWbQme0hzT7LqnYhN+d4EFmY2Fd1wdALBMf4o34fpUeJLDpASwUGoPXCQ==

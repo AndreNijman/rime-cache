@@ -1,0 +1,10 @@
+StorePath: /nix/store/04251ahgkcwkcrfw2ss8a3mhpp937ajc-ripgrep-16.0.0-vendor.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1nqkwxci32wlhxlack894hs3sxmi1r8akm3h8yvypjk72w042jil.nar.zst
+Compression: zstd
+FileHash: sha256:1nqkwxci32wlhxlack894hs3sxmi1r8akm3h8yvypjk72w042jil
+FileSize: 1012
+NarHash: sha256:0k8x97cax8al4wllmdr99xm2qh2hscn4dg4fzh88mkk02rv850x0
+NarSize: 2408
+References: 7hxl62i1rizdzp2zsp6rr5lj4hqns3c4-fetch-cargo-vendor-util.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv bzmcplkbk9bk9r2rsh7j8rxh3xiwkijv-replace-workspace-values.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh nxyv9rcr48v01psigg3v6a7ma7zz2nag-ripgrep-16.0.0-vendor-staging.drv pa89gr5841wqimz0ifs0adbhgxv02cr6-cargo-1.100.1.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:t3K5cTAIJF+A3lcBXYKoA9FVNNnaa1woZAyFy/fD0Uzs/NR6He7o6aVJKflnSLPSbZ6irKYEITLeafanSgIXBA==
+CA: text:sha256:0qp0mk5cb4bhbnya8xlh6w4wphpmn8zl47l64ac7qy25lywn42cy

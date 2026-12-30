@@ -1,0 +1,10 @@
+StorePath: /nix/store/4cq3wzg9fmb6n5v6g0rcfig676gh49n7-tectonic-0.17.0.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0f3agwmrm9zdcgcbpm6jjzwnqdgb8lir3iaml216m9lz1s8s4g11.nar.zst
+Compression: zstd
+FileHash: sha256:0f3agwmrm9zdcgcbpm6jjzwnqdgb8lir3iaml216m9lz1s8s4g11
+FileSize: 2242
+NarHash: sha256:0y9p89hmwv40i2wbm7wl8z1rinbr3739w83rna224y6ya9b7s4ma
+NarSize: 5376
+References: 2ac0wd2qnih1njb49nj28wscmmc1y0wa-cargo-check-hook.sh.drv 2c7g4d1a3xwl8x0rml54xynqg3n0d39k-openssl-3.5.10.drv 42ndmapy8jlh7dxc3rfn2hyxiz9himg8-cargo-build-hook.sh.drv 83d9p8ivh0aalb9c8m2mqifpp9x21nd8-tectonic-0.17.0-vendor.drv 897rmahvd2snxk2xrm87m64v2183pd9q-pkg-config-wrapper-0.29.2.drv anv7rcf1gag3a3dcsmv1kppb750f7alj-rustc-wrapper-1.100.1.drv ial1m9kzxrmfi0khywyhpm9zb8iqkkm8-cargo-install-hook.sh.drv k2spv52vm1qlx253lpwkyyj2fg649j3v-source.drv kdddddb9v5jgypyz47sb0h0ss9cy8jgb-install-shell-files.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv pa89gr5841wqimz0ifs0adbhgxv02cr6-cargo-1.100.1.drv px3vh04mjr03pr3dr7y8a9ia54s22bqw-icu4c-78.3.drv q1x3yzxgkr4mhc8lpg70ah6c8r9nbfwc-aws-lc-5.16.0.drv rw90h9dl68195v8ylbq4sa1hx6qahwcg-fontconfig-2.18.4.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vj7zf2amnajlq3wjpm3sk8zs73kdm5c2-cargo-setup-hook.sh.drv vn1bwgbl4csz873pkdwq6wj8flv282lh-harfbuzz-icu-14.5.1.drv wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv xcmzsxfvpfxz5l7jm704psvzncyb49cb-auditable-cargo-1.100.1.drv
+Sig: rime-cache-1:DMv2F95pwSfFFkzSFkZg19jkyrhm02t5Q0Vxfcj46jpdehxw+ri7E2WBDcS2OMR1Hsh4Av+mLa9WcLFO5mZ1DQ==
+CA: text:sha256:0anyrc4mdzjb2sacfk38j6hrdwisdw6lkmmy4b1anryr0bvq2sf1

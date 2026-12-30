@@ -1,0 +1,10 @@
+StorePath: /nix/store/7a2ch8wmsirdkirgcmy5rzjmsklvzkxv-apr-util-1.6.5.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1l9v5c9m9lkajhhr41r5kwkdqblc2lm0r8z4c5dmjg8k7bwj8dk6.nar.zst
+Compression: zstd
+FileHash: sha256:1l9v5c9m9lkajhhr41r5kwkdqblc2lm0r8z4c5dmjg8k7bwj8dk6
+FileSize: 1907
+NarHash: sha256:1adb410a0yjchi8lkgmkdrn3l2rbysj7k99cpj1zs1dns8fggw4z
+NarSize: 4880
+References: 2c7g4d1a3xwl8x0rml54xynqg3n0d39k-openssl-3.5.10.drv 2qdivh0p6ynnmsrhigg5w1kpib23swhg-autoreconf-hook.drv 2yx0ywmbrr6qvqfvx72mjidaqdspcglh-make-shell-wrapper-hook.drv 36jdvkwcv4w9lap4h1zi0x98nh97arpf-libxcrypt-4.5.2.drv 39b0b1xncdm0d19z0yq69vdi782qy7y5-openldap-2.6.13.drv 6p3k6fszi6x6aqxl3jjg96m7wp1p9cmn-gnused-4.10.drv 8vl5lz6q2dq801x3zfc9lq2r9v6k022m-glibc-iconv-2.44.drv abbrwdp8mac2g8lhxjr110j29r27a8cp-apr-util-1.6.5.tar.bz2.drv d5n9qjsfmb7rn7dc6x8p6dbhq3d5p9qj-fix-libxcrypt-build.patch l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv qyin2y9qwgbqc45cwh5mll6lv5g2vhn0-expat-2.11.0.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv yal5vhm4i6p6zfbl8r4vfv8r88hbzzj8-db-5.3.28.drv ymw6qdz4dv4ch9zy4a2cx6x7ihgaraqr-apr-1.7.6.drv
+Sig: rime-cache-1:qhL7/Zd8+GiUVZ0CliSjwEjO2KEmDfUvKgcOJ5lOSsbRB3756OVeYIx0S9VLsnUsyK/7XVqcJ85auzBZrRgMDg==
+CA: text:sha256:1lhrign0c2l8w7qbf0dq4drvwc8sc4c3jddw4hyap0f1zk0fwz76

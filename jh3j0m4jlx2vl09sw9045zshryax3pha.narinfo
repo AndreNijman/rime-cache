@@ -1,0 +1,10 @@
+StorePath: /nix/store/jh3j0m4jlx2vl09sw9045zshryax3pha-jsonschema_specifications-2025.9.1.tar.gz.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0p7mn7f84clnxqclavhqhhqxk33ga6kmxl31gpq8xk5m0fpmak6s.nar.zst
+Compression: zstd
+FileHash: sha256:0p7mn7f84clnxqclavhqhhqxk33ga6kmxl31gpq8xk5m0fpmak6s
+FileSize: 1402
+NarHash: sha256:1kv5x7v96dzb5qkrdr1533rd8xxqas1cc4d80993ddncki4bz5da
+NarSize: 3720
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:P258vPoUd81otX0PNEhbxrwF2dQwWj7/t10UUZYnyIZcFnhgHnSdhi9EXEr3LyLsk6xMPWaMeY2S0PZIrFUcBw==
+CA: text:sha256:1raxnc0fs85m7zcx1ji80v1pmh1x6lmdjm5n5b4kas1v2vw586b7

@@ -1,0 +1,10 @@
+StorePath: /nix/store/blzwygb3sjc658p7mjpjq5qbsag71019-libjack2-1.9.22.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1k4di91fbr5fi4s2qr94wca9b6ay87c32fd8k2bbprym6bz2816j.nar.zst
+Compression: zstd
+FileHash: sha256:1k4di91fbr5fi4s2qr94wca9b6ay87c32fd8k2bbprym6bz2816j
+FileSize: 1491
+NarHash: sha256:101f3mfk2p6wsd4m2w384z86cykrq3yvm8frr6ygpgf5sxamkiij
+NarSize: 3424
+References: 2v6krwpx2md777nz6vr7irva5mxva5wk-python3-3.14.11.drv 2yx0ywmbrr6qvqfvx72mjidaqdspcglh-make-shell-wrapper-hook.drv 5296sp4mr369bhsdb4dpxb6djzsf4y06-source.drv 72vl02aq4j6a1hkccq4zp7kmpxahq0vy-jack2-waf2.0.26.patch.drv 897rmahvd2snxk2xrm87m64v2183pd9q-pkg-config-wrapper-0.29.2.drv ar18539s4qs8wpfyrhly77mzfj9m4rmp-waf-setup-hook.drv f90s04g65xv7m2a6c6kb2r95wggj7bi4-dbus-1.16.6.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv q3wn7w5xdjibrj5bid5qhinzrfcx5kiz-libsamplerate-0.2.2.drv qyin2y9qwgbqc45cwh5mll6lv5g2vhn0-expat-2.11.0.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:qNCF8rN497Vl/nNTpejQWaSPuYu5Ls4A+eIJe0Y+9fQxJfzG5GQextsqdvtJZSY3chfw/MOIAQ+nSiNB3DpHAg==
+CA: text:sha256:1khazfy1nbi3y1vf19xdzisjhkcg6qkvra6kmj9farffchsm5xwd

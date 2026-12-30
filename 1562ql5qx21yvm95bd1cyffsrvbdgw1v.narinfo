@@ -1,0 +1,10 @@
+StorePath: /nix/store/1562ql5qx21yvm95bd1cyffsrvbdgw1v-libdvdread-7.1.1.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/175pz4n2vgryyxwz06jxw6cq6p1hs5j5d3fab3l7llv54q6j82hb.nar.zst
+Compression: zstd
+FileHash: sha256:175pz4n2vgryyxwz06jxw6cq6p1hs5j5d3fab3l7llv54q6j82hb
+FileSize: 1042
+NarHash: sha256:03vd2vg0pgzk45x8zdwj4ac5km09yj5z6mw1qnf03xc4s9z8fas3
+NarSize: 2384
+References: 4c6gzczs7fn34jqqxqfm0a4rfs03c9d9-meson-1.12.1.drv 897rmahvd2snxk2xrm87m64v2183pd9q-pkg-config-wrapper-0.29.2.drv daw3vk0fhysazsmndk460mac9x2nw795-libdvdread-7.1.1.tar.xz.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv mpa3zgfda5rxc1zpx3hj8d9076mnqifa-libdvdcss-1.5.0.drv rwwahlmnx0n0yfs57nwkn5c1d5dfm9j3-ninja-1.13.2.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:hNVrLCmHjB1BLx2k95OHNZJSGL8K3B8AFs4ZhVxcEqRetfaGfOZGHc9XX0ZIVKpQ2c6p7773IYSa29OcWQoJAg==
+CA: text:sha256:0ygyi3dn1dc6dipflgghz9r36c8vb051nhakfxi20ancy2dyjf2x

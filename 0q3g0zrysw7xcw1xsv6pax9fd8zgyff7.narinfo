@@ -1,0 +1,10 @@
+StorePath: /nix/store/0q3g0zrysw7xcw1xsv6pax9fd8zgyff7-feedgen-1.0.0.tar.gz.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/1c5nzm3ljb0zv56hw5i2i7zan0h19fpx394gi6jmw3jsmn05vmfp.nar.zst
+Compression: zstd
+FileHash: sha256:1c5nzm3ljb0zv56hw5i2i7zan0h19fpx394gi6jmw3jsmn05vmfp
+FileSize: 1388
+NarHash: sha256:112pyhyy4m40kfl1kk1zpg929y66nr66rnj79hkvdxl8mc2vd4ws
+NarSize: 3616
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:A7jTLOxDzZ/xyI/T+lt+cLfqkr+BYW8z4e9Bir8SGVcjQljCEFh9yEyfpd7405NgdbtxQ2tt4131ARrwLqksDw==
+CA: text:sha256:15ivdibxa8b54w1hy8ri9r9bwmnk9y9ig731bxp4f2b8mrlp62df

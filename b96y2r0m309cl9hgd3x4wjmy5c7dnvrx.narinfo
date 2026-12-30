@@ -1,0 +1,10 @@
+StorePath: /nix/store/b96y2r0m309cl9hgd3x4wjmy5c7dnvrx-rime-greet
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0f17a5zn9wdxk139ad3r3mg82nw11ln6l83zxc24wkwvnlp8vgp9.nar.zst
+Compression: zstd
+FileHash: sha256:0f17a5zn9wdxk139ad3r3mg82nw11ln6l83zxc24wkwvnlp8vgp9
+FileSize: 55843
+NarHash: sha256:062b83wwpg7ysc31gwdlf69njhjrcg2np8si1i56240ci7d6qj5h
+NarSize: 207592
+References: b4xqjxgsi4hi735ani328ar6rdkrwzlg-sway-1.12 b96y2r0m309cl9hgd3x4wjmy5c7dnvrx-rime-greet bs8rw60845qi994rrgr3bmyvbmgldf85-quickshell-0.3.2
+Deriver: swrah8wn9limil2d6misklfcqs18fhmx-rime-greet.drv
+Sig: rime-cache-1:i6KgwGX9PazG3iFEtPmRTNnxMY8UMVx/g/Uail0wsBBtkJRFZbs7DO8s0LlD+eIVbFqbGL3mWvEs21F5yVjRBg==

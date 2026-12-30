@@ -1,0 +1,10 @@
+StorePath: /nix/store/9iigq6cqp7ifnc9y5f3nljiibd99srhp-unit-gnome-session-monitor.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0hv5min10dj3ffq151b69c3cxilbx0ah4pv8xvffrp3678x7jzvr.nar.zst
+Compression: zstd
+FileHash: sha256:0hv5min10dj3ffq151b69c3cxilbx0ah4pv8xvffrp3678x7jzvr
+FileSize: 326
+NarHash: sha256:1q37c9n3203ka973bdghzp57ld72ch471m0l18bniq94g7yklmzy
+NarSize: 560
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f
+Deriver: 1vd2ns82bskixyyc4jx7x35gb32ig0d6-unit-gnome-session-monitor.service.drv
+Sig: rime-cache-1:kzpwbQ6UlVOA3pZVvE9BYbmwulnitak43uFPPfYt5DkNIpD+AbYtDP9aJgeNL27NuzTaAiATDV81K49qmoQjAg==

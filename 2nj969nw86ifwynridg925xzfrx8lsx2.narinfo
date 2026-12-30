@@ -1,0 +1,10 @@
+StorePath: /nix/store/2nj969nw86ifwynridg925xzfrx8lsx2-egl-wayland-1.1.24
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/1gp4g56f12p84wanbfhnb5d4yaf3dgf75ynpxyfkia0ivflhgk9g.nar.zst
+Compression: zstd
+FileHash: sha256:1gp4g56f12p84wanbfhnb5d4yaf3dgf75ynpxyfkia0ivflhgk9g
+FileSize: 46689
+NarHash: sha256:18482n7y93mgsz4yvakycyag633xm41xysvy3x32xxcwi943x9g8
+NarSize: 131264
+References: 2jpcmspgz516wfz6ajal5k064c4q469z-glibc-2.44-94 2nj969nw86ifwynridg925xzfrx8lsx2-egl-wayland-1.1.24 7kljdyfan2gaarj0zk2czzwn4pf100nb-libdrm-2.4.134 v574rxxyg72x43s7xmi632875i61m0p7-wayland-1.26.0
+Deriver: 429b4g9y6vgs84qfac1rc58lin64gx2z-egl-wayland-1.1.24.drv
+Sig: rime-cache-1:6b/QAh+zDBV8h46NpeIXQnBCaIVJfJMtpe8PPYDUrhJCvg8vKu57MGAM9AU8n/7zudvKidgZBjZ7H/v+CHPYDg==

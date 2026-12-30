@@ -1,0 +1,10 @@
+StorePath: /nix/store/mzi8435x3iwfp11z13m59xfv6jqmqx8h-unit-acpid.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/19l0r6v4qwmx5as45k3jbhmcx456rla37mj7msxgbbfmxb64bv9b.nar.zst
+Compression: zstd
+FileHash: sha256:19l0r6v4qwmx5as45k3jbhmcx456rla37mj7msxgbbfmxb64bv9b
+FileSize: 721
+NarHash: sha256:1r6pwfkazrd3c16c0xr6aj1skxad0zx8wnzss52zq8vax3lgsg9l
+NarSize: 1496
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 5ips99np02910g13bbq6iamjzzc2nywb-acpi-events 6x9hhqzzj1krywch2fg6w2bl44jhiygn-acpid-2.0.34 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: izhrxqk7issxj9i1fpj9q08dbv15zkmm-unit-acpid.service.drv
+Sig: rime-cache-1:oEY0Zy825cR65hYbJ22PUCmdED3ublFQX/rXc9I/jORh3hBaRz7pIxAFn1vih1z0k/yAgnuuZ//Sp3Eh7IlUBw==

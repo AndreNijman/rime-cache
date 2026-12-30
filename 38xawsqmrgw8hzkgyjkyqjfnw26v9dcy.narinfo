@@ -1,0 +1,10 @@
+StorePath: /nix/store/38xawsqmrgw8hzkgyjkyqjfnw26v9dcy-rpds_py-2026.9.1.tar.gz.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1vz3fj01kglsx51a7459m94axwgb6ddnkpssvcg6cwgzwzs3bhim.nar.zst
+Compression: zstd
+FileHash: sha256:1vz3fj01kglsx51a7459m94axwgb6ddnkpssvcg6cwgzwzs3bhim
+FileSize: 1398
+NarHash: sha256:0nj7c9pqhnqcmy4ngisgpgqgfp15g84jnsiy8n3jyvdrzx9k0q1x
+NarSize: 3624
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:uM0rzlb1BmPjLuK4bnmtVEwORAqrVo/tzahlalQg09cko/seTKgbWZ8WJdcxyqwmv92bLvJM6rQk4fHx2ZN0Ag==
+CA: text:sha256:1v7x40avgx5gkrym6l3vf2fvjq23hw2ds4cnvxc8sn49bvxkgc69

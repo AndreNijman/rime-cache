@@ -1,0 +1,10 @@
+StorePath: /nix/store/db16hsiqns7si8ziyrin5v654q5qiwcx-speexdsp-1.2.1.tar.gz.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/18x846ygnh4gds93bcg193dyrxnas1yh1bmxznd52w6i81s6ypy5.nar.zst
+Compression: zstd
+FileHash: sha256:18x846ygnh4gds93bcg193dyrxnas1yh1bmxznd52w6i81s6ypy5
+FileSize: 1408
+NarHash: sha256:129fzg5rb8sndl50yw3jw8kdwai6xb9nfc41jsfkhybclk00687p
+NarSize: 3640
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:EWN7U+1LLpadMIeY4A9XJf16OmTvA8RGYg7femaENZvNyGJH6fjT1b0PsZY0slJ/ETIEexAWeeahd1stXIt2DA==
+CA: text:sha256:055m42wywhzgl7m7jc8p7kz6vl5hh0iahi9dwq0xg0822a8awy8b

@@ -1,0 +1,10 @@
+StorePath: /nix/store/kh1b79z3vx4z3smi8nzi0n42y9bpkqds-prefetch-yarn-deps-27.05.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/0vg6301h20sg46gr2b5dsl0aj3s4i6sk8ygnx41rg24i12i8jx30.nar.zst
+Compression: zstd
+FileHash: sha256:0vg6301h20sg46gr2b5dsl0aj3s4i6sk8ygnx41rg24i12i8jx30
+FileSize: 1214
+NarHash: sha256:0vj5h7q37kkq8zmgk2pcw2adscwzscdcqdpwvdqiz7whhyn45f17
+NarSize: 2888
+References: 09ykfnx3fw3ghrm90lxp0gi97mkaprrl-nix-prefetch-git-27.05.drv 1l32dab9qids3vjd4vggnid6nx327k9v-lockfile-1.1.0.tgz.drv 2yx0ywmbrr6qvqfvx72mjidaqdspcglh-make-shell-wrapper-hook.drv 672n1fl8ii448n0mb85z50lfslk30w00-index.js 9pld0bc720srkxf3qsl6ngxw8rzml5lw-nodejs-slim-26.15.1.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv m32yd9hk6h7qcba40p7bwhz2axzj0q03-coreutils-9.12.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv x0xjgfa179fisrzphna2xzlyv33aniad-common.js
+Sig: rime-cache-1:yROVHthcL4/nCE32CfuyQQyni58HbbVvwBsO2QFplzp3O20rZvjHpV8XlSTsTIqwvLPAT+4ZjLBjLQMnTpmSAg==
+CA: text:sha256:1xn48a9lcbs95lglsxws3slp7h64w9xs6rhfss6s1nwasdzqcpv6

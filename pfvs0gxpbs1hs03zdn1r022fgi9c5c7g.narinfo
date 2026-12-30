@@ -1,0 +1,10 @@
+StorePath: /nix/store/pfvs0gxpbs1hs03zdn1r022fgi9c5c7g-unit-rime-host-udev-rules.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1wqz9y5ldn2f6pj4p29vadpk9x209n0rx7ghznjv5k6nk1jldhqz.nar.zst
+Compression: zstd
+FileHash: sha256:1wqz9y5ldn2f6pj4p29vadpk9x209n0rx7ghznjv5k6nk1jldhqz
+FileSize: 749
+NarHash: sha256:19b1qm761f6kzqkilivp7rksjkgccq4yiw3imqbi23bxm2wazayh
+NarSize: 1608
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2 ybkbfp8vxgs6m339ns1r0kf5ld2d02jv-unit-script-rime-host-udev-rules-start
+Deriver: dv8z9df28zdwdv13iywb0kwfs26qfqav-unit-rime-host-udev-rules.service.drv
+Sig: rime-cache-1:/ApgXGTU6yMMedtL51OqgIVyKvtqEUdA5/dmYiWZIul4F5o6TB/ymsvcSOH8i4YFTS8eAsD6k+dpl/ZzpPMXCw==

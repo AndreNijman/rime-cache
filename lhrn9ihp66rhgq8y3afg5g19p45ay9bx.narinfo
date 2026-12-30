@@ -1,0 +1,10 @@
+StorePath: /nix/store/lhrn9ihp66rhgq8y3afg5g19p45ay9bx-flaky-3.8.1.tar.gz.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/06szrkny88gn9l2kb00n3rwz6pxd76ykc6z8x48zcjgr7izd3s8d.nar.zst
+Compression: zstd
+FileHash: sha256:06szrkny88gn9l2kb00n3rwz6pxd76ykc6z8x48zcjgr7izd3s8d
+FileSize: 1389
+NarHash: sha256:1lazyhl9fwsdyqw1vs0vhzjzgxnsjm0yhaqd9b5f1bqy28x2myrk
+NarSize: 3608
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:r7DrZXbj6iWE/saDlG85nIIVt73zhZtKHHPIcje4BbOlt0+pzk5gBlutYAEGoDu6qbZVD2wIfaAcFhx8g0mrBA==
+CA: text:sha256:1l6lhycmgvhx5sbapy4z6ph55jhfvn56lpjyrh70dadfd29dlzz4

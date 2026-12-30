@@ -1,0 +1,10 @@
+StorePath: /nix/store/x1hf1nj91zdw542s7jqd0xwxkrcw61x7-mtdev-1.1.7.tar.bz2.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0ljn1zwch15aaicg85wphx6g34wdpx82fgcyiqqnrd6r1krws73p.nar.zst
+Compression: zstd
+FileHash: sha256:0ljn1zwch15aaicg85wphx6g34wdpx82fgcyiqqnrd6r1krws73p
+FileSize: 1390
+NarHash: sha256:00w81v75qrii98da1w4y8gpsdsc21ig70225a54ajrbvwwad2m71
+NarSize: 3616
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:C6XKB5WuJiqGrvyZ6ctxD7skpLlQt+gxz77SvObmHl3NDH8WBr6HEIBFFIeL5hp3Eepv+jq9nXBBjnGg/61BBg==
+CA: text:sha256:0y4s5l5hz81kahm8j5l8qqc5l3zs7w1xfz819yzhnmncipnp7xk6

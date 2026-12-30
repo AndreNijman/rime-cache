@@ -1,0 +1,10 @@
+StorePath: /nix/store/l2csyxi5fx1kdajd53wia8vk4h80yjsb-unit-kmod-static-nodes.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0ahip4vpmsn3bvlfb6y7ac1rjh16xs585r2kmg5zd9iccbs4zabv.nar.zst
+Compression: zstd
+FileHash: sha256:0ahip4vpmsn3bvlfb6y7ac1rjh16xs585r2kmg5zd9iccbs4zabv
+FileSize: 584
+NarHash: sha256:1hbpa3xndcs1jc947m2dyzyh9hw9bfxig56a037nz55231j6aqrl
+NarSize: 1296
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: 9z70il5k600547kdd38wwaz34m0v3dhg-unit-kmod-static-nodes.service.drv
+Sig: rime-cache-1:hUeDz03+Sl8jQFsUP+qp0qHy1NPezZcmdvR30Aan4EcSXRRzcMdg0LuBhX7ZgZEEY4DxQHKCrPc5qHpn3Yl7Dw==

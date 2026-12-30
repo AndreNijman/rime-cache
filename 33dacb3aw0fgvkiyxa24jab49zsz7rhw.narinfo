@@ -1,0 +1,10 @@
+StorePath: /nix/store/33dacb3aw0fgvkiyxa24jab49zsz7rhw-setuptools-build-hook.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/091w5q55c57hghbif21kzhds00i941gxjb881jmv2x3nryhp8vs4.nar.zst
+Compression: zstd
+FileHash: sha256:091w5q55c57hghbif21kzhds00i941gxjb881jmv2x3nryhp8vs4
+FileSize: 975
+NarHash: sha256:16b8vp6fwdghz7px802gqjivj7v8ih6gb0f2maq5y9lls03sn9i1
+NarSize: 2544
+References: 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv 823c3nc6sgcpkam0zpz94qgp68nx38s3-python-2.7.18.12.drv fscd8f71wmpwphcmi5mx8qnif2402x9m-run_setup.py h9vn2sf6z5ikr4cfpsb8scz4z3aiqk6q-setuptools-build-hook.sh l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:cjXd/bejySA9brkfREtvZyrCGVMvVg8SiUMkjve54vMzdkb5WApSYjSSqMwsiPVdpHqz1FmaDbvsHf/EzryPBA==
+CA: text:sha256:16m5rxhs8imfbj58zmj08jfd6a1kml72giq1kqavv8b7c6gcbrwi

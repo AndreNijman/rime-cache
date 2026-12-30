@@ -1,0 +1,10 @@
+StorePath: /nix/store/1kwa3skaj87bq2v89giyiwjkr2n6sk9l-initrd-linux-anticheat-7.3.9
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1p19l97h7wngjrkcb52bw37vk9xailbyzqf554b4yyzagsydwl7q.nar.zst
+Compression: zstd
+FileHash: sha256:1p19l97h7wngjrkcb52bw37vk9xailbyzqf554b4yyzagsydwl7q
+FileSize: 35884765
+NarHash: sha256:1bbadw3r8syh3g812glbhp1gh744lpclkafr6lpr8kvlqg3w8gf4
+NarSize: 35966840
+References: 
+Deriver: l15jlvzrmfm839cl1anj7ql39rdxhz7g-initrd-linux-anticheat-7.3.9.drv
+Sig: rime-cache-1:1Sn7OoJByUk5WCUXyjBqVzFddVSdajL3oaFdNzGd+a7ADaY6hfY/GCgaMGo85rtWCy/bQ7w2TLsU1Rx17FSlDw==

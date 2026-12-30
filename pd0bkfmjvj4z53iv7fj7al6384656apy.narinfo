@@ -1,0 +1,10 @@
+StorePath: /nix/store/pd0bkfmjvj4z53iv7fj7al6384656apy-pipewire-configs
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0jhgz2i96dkfflqmx3j70mspw1643jjnbvnxdcxyngwcrr11gfy9.nar.zst
+Compression: zstd
+FileHash: sha256:0jhgz2i96dkfflqmx3j70mspw1643jjnbvnxdcxyngwcrr11gfy9
+FileSize: 204
+NarHash: sha256:08261fh951w7p9dd7lmiwfgifha44mzbn5lxljf3mwd6h8gkjipb
+NarSize: 720
+References: d6dg20avgq3ab9xgjnmf6f24smal1q2y-pipewire-extra-config
+Deriver: dk5bkc04fplg26q0wrad8lc3l1x5w519-pipewire-configs.drv
+Sig: rime-cache-1:Q944D3h7Gb0egJWCZRavicHIolr78BKTdNSDsKkf11FCmgEimaqVH/X/CLT4z+S52AQGJu21pXDT2HW2B5NsDg==

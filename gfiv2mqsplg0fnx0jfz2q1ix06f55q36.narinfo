@@ -1,0 +1,10 @@
+StorePath: /nix/store/gfiv2mqsplg0fnx0jfz2q1ix06f55q36-libXdamage-1.1.7.tar.xz.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0f7fqz4k17v7fqlkc8rcanvy3gdwlcxlwc9qayk33nsb30r39ihv.nar.zst
+Compression: zstd
+FileHash: sha256:0f7fqz4k17v7fqlkc8rcanvy3gdwlcxlwc9qayk33nsb30r39ihv
+FileSize: 1397
+NarHash: sha256:1bg9zy9wc6nwmn7bw8l5hbd8a0xql11rijhijk677hdadm18pzak
+NarSize: 3632
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:Po922/U5LYYFzjUIFmYDgoHC3Xku49f55YkrdUawHcyyniNlR43/nVnUBXmWt99k2j0wXbUAf0WNUm4BCy+tCg==
+CA: text:sha256:077ri0dq1yarg5rs47sfn2l0bvbkgqy15xnhixx1c16q6213s75l

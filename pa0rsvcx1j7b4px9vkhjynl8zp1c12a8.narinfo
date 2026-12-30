@@ -1,0 +1,10 @@
+StorePath: /nix/store/pa0rsvcx1j7b4px9vkhjynl8zp1c12a8-unit-sshd.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/12bb7qfy4ga90cbfl5fwxcdbzfdm0h21qhw9dl7inlm9jwwy1dsl.nar.zst
+Compression: zstd
+FileHash: sha256:12bb7qfy4ga90cbfl5fwxcdbzfdm0h21qhw9dl7inlm9jwwy1dsl
+FileSize: 816
+NarHash: sha256:0xjsxhqyhx11nc80n97bl5g782nb7pkjnwyd01q5llvdyjqm3v3a
+NarSize: 1848
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f 8x2548x1lz99xmxrbvfglch0b39j93g7-openssh-10.6p2 aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 pqq1f96f3aadcd53r7nq7k3hyc2l29ha-nss-mdns-0.15.1 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 qw73gfx1j9wwb8fdcyg11vwr9vylkkn1-X-Restart-Triggers-sshd rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: sbrzq4jnbccc2qj8jslcm87xj1567iy7-unit-sshd.service.drv
+Sig: rime-cache-1:dc1UHbkPVez3fsqjMYG5HM2anuUquKMbaeEbb2bd3QSm7FXTtV9JrJb8R3mVY+4hikhNcJG3tL1XcMGasJ3vDg==

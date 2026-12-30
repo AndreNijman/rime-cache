@@ -1,0 +1,10 @@
+StorePath: /nix/store/5fyk0qmrn0fn7c2ydk9jdl6sn6j5ckrb-python3.14-shellingham-1.5.4.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/17w6zbnhsax11njb5q24g5knpggpc0fp7w4vw44c52hkffx15f4d.nar.zst
+Compression: zstd
+FileHash: sha256:17w6zbnhsax11njb5q24g5knpggpc0fp7w4vw44c52hkffx15f4d
+FileSize: 1998
+NarHash: sha256:1mpqgaqa38ayqid3iyyvbccq2pbv8akaw5j9983bzwgcqrrxlysn
+NarSize: 5056
+References: 048qzh24lyfqjm3mvplcn6mx6xayrl6l-python3.14-pytest-mock-3.17.0.drv 1nw0xx8kbnk8hg7xwqm09plvz718mbfh-procps-4.0.7.drv 2v6krwpx2md777nz6vr7irva5mxva5wk-python3-3.14.11.drv 3r7dxhrqy926cav8my0kvx3cpwvch67z-pypa-install-hook.drv 963viz4n9iynqma1gahyq0chgylvr48w-python-catch-conflicts-hook.drv bbvpv0yjc5nc5hh86w5jddg7ns90kpsa-source.drv cxrlyz1ahm7w4gr5h03s4cvaj622nrgz-python-output-dist-hook.drv dgwhy8b9s1813bd9fpzsr34pk8ik5bsb-python-metadata-check-hook.sh.drv ds5vg6lgyydijkscpj9f2y1d4skfli2b-python-remove-tests-dir-hook.drv h0alw79a4h4sybxcpmams2hig0rk5jbs-python-runtime-deps-check-hook.sh.drv h2pd1jjxx8dmkrvk8pr9cv1svmh4hfmx-python-namespaces-hook.sh.drv i7acnlp8gjdnp7mjm19bbh100djkyd04-python3.14-setuptools-84.2.1.drv jj98js6x92dnc7w8kd8d2hj3ybps2vxa-pypa-build-hook.sh.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv n44pk678qx28j4b4wwnnddhpscxhxs4w-python-imports-check-hook.sh.drv q15snnn72pzylvkggg0g4ca4gxl34fif-ensure-newer-sources-hook.drv rnfs4gzfw47jl6fsfwl8xjf5bm6das8a-pytest-check-hook.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv ycy9wdc6w1h3vglajr1hk8y4m9fk3lx1-wrap-python-hook.drv zcfh7wwp4gsgd92yb1zfk23152f5rljw-python-remove-bin-bytecode-hook.drv
+Sig: rime-cache-1:ai65A8Ml/r4vWqBUfXG6G+fc62DpTk6WGRsY/Rj/wXF54i6P9fNUna8Gf7gaCs0RXQx0v/H0IHJf6unvG/jFAQ==
+CA: text:sha256:0jh1wx96m29h8g56aj525sfbj1vfx6m565al6f8bkxx16cjqi418

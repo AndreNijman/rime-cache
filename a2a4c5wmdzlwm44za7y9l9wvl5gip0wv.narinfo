@@ -1,0 +1,10 @@
+StorePath: /nix/store/a2a4c5wmdzlwm44za7y9l9wvl5gip0wv-libxcrypt-4.5.2.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/06fqajyg1i8745qikhh9zlgzqh0wj05alhq2iz2bm10sqibgz3rk.nar.zst
+Compression: zstd
+FileHash: sha256:06fqajyg1i8745qikhh9zlgzqh0wj05alhq2iz2bm10sqibgz3rk
+FileSize: 1031
+NarHash: sha256:10knpij72aiw1z48jh113xihamq6dbcp5jjpjyv7ignhi8a7wi3d
+NarSize: 2504
+References: 0ic2sz7pmm23pa0hfdq175kvz22fc7p5-perl-5.42.3.drv 55d91flpk4776srkw66wdx69wll7b5zr-libxcrypt-4.5.2.tar.xz.drv c9wqj29c0ywhx6s9pbm00khjskhrskns-fix-symver-on-non-elf.patch l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:hbIHNB6fAnFpR/ysuCLvQukS+N7VIkdZWGmIfKzTdC8bnsjE0RkLZEB2CtrHt2I/JS0SoF7enMYu6q15zXxhBw==
+CA: text:sha256:0xis9p158ksvrpb2v5hbhz3wbqid4rvarc7nh5ffsb5j5fq7knp3

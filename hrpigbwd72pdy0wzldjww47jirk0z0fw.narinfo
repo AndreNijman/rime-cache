@@ -1,0 +1,10 @@
+StorePath: /nix/store/hrpigbwd72pdy0wzldjww47jirk0z0fw-0003-Fixed-undefined-ssize_t-for-clang-3.8.0-on-FreeBSD.patch.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0fkpj7gklxsc163i676058l2riq1f3mpqn3fm752w84pw364zv68.nar.zst
+Compression: zstd
+FileHash: sha256:0fkpj7gklxsc163i676058l2riq1f3mpqn3fm752w84pw364zv68
+FileSize: 2082
+NarHash: sha256:1phai9avzfv5wa8q2linf1ijvpr9k3nzz49i7q4dxccjr3ji1f6r
+NarSize: 5488
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh m2p1d6gs6bb5h6zd1hxj51l8qasdvw63-patchutils-0.3.3.drv ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:KUFkVoq3aI3kT4mY1vMFg+8Bs7r5xUPXdB+Jelf1rwWgrVflhDGDoiOk+xGeMP7OK/CctxbH5/4Yscj1TxcTCw==
+CA: text:sha256:1bphsj0xqvl5ji7s73d5bnwxnd20w39rm4bgmdls4mll8xgm15sh

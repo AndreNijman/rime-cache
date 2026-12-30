@@ -1,0 +1,10 @@
+StorePath: /nix/store/g1gkgx3wz75518h88fxx53bb4qmcfq9n-qtbase6-setup-hook.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0jcj47w9232n961w58wa2ji8d90y8k855wrq27c9yzrl6gvv8mxa.nar.zst
+Compression: zstd
+FileHash: sha256:0jcj47w9232n961w58wa2ji8d90y8k855wrq27c9yzrl6gvv8mxa
+FileSize: 974
+NarHash: sha256:1yrpryhrjz7rj02avaxbmzy8pdv14b5xmqbxdwl7087lrldsv7pw
+NarSize: 2600
+References: 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv b6bbs8crpj5ywr9ln4sh8ch7xfnbxjxb-fix-qt-builtin-paths.sh fnlxs85f252l513i9zrj9g0jcb23kc6i-qtbase-setup-hook.sh l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsmscjybgdssc6x0y13hf0qd6zzcy1ya-fix-qt-module-paths.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:/dZ2YMcdKoNPMCzsO/2Cs+j/3TRcw2F3KUdcCfzt4ajQA32Q7d3TEVbKXBgtQtt4Dp0g8heLqtcHC/KYj0QABg==
+CA: text:sha256:14wsxjbxqzcppw3dckhdlk9q9ix0ia4a9m4ns67p9dhyq0zl6hcm

@@ -1,0 +1,10 @@
+StorePath: /nix/store/wdar6wjf10jnvl6fvyff7bfnqxp6zkrh-rime-luks-tpm-status
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0n7viq6blansazr0szfwkahjy29qqy93m9n5ifpjs9kapdwyi6j5.nar.zst
+Compression: zstd
+FileHash: sha256:0n7viq6blansazr0szfwkahjy29qqy93m9n5ifpjs9kapdwyi6j5
+FileSize: 406
+NarHash: sha256:13m4cj7pvci72hsh2979i6r9l4b4gngcw1rxwy96zs9m1smybcwz
+NarSize: 872
+References: 16yp75x3xx64qrl3kksxjmgrpqjy3mr3-rime-luks-tpm-status.py h0mb91rlfw4zxsf3mcc9pxxr8g108b7a-util-linux-2.42.4-bin jyygdml3nkdsmmwc3lvm8ks2pgz2lahq-cryptsetup-2.8.9-bin m25558qh08q0f75xw8nkmffjhnrm55n6-python3-3.14.11 q76h188d5hfmxkqxkavljz0vl482sq7p-bash-5.3p20
+Deriver: jxgx4y7ya3w0pff7yld7d69l5ni20mmn-rime-luks-tpm-status.drv
+Sig: rime-cache-1:VGxe3CBW2u6WoluABKIepDlSl298q4HsQtmUprY54DfE2WTMglNsqu6BfIMbAW4050bfTTOZC/WCXSLgo21OCQ==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/9zzjaaims97j2w5ibs7l1flxhpak807c-valgrind-3.28.0.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0nksvdr2bd9c5wyqddh3bx3fm4p3blgc8m5n6v0fg8rph1f0adlk.nar.zst
+Compression: zstd
+FileHash: sha256:0nksvdr2bd9c5wyqddh3bx3fm4p3blgc8m5n6v0fg8rph1f0adlk
+FileSize: 1787
+NarHash: sha256:0i42zx9yk2kmr2rv7rmwgyjsida2p07yvr7q7max4qh8a80lvsx7
+NarSize: 4544
+References: 2gwg3lbxv8n6qalcgmnz1g5kf9vr8wvl-use-appropriate-march-mcpu-mfpu-for-ARM-test-apps.patch?id=b7a9250590a16f1bdc8c7b563da428df814d4292.drv 2qdivh0p6ynnmsrhigg5w1kpib23swhg-autoreconf-hook.drv 897rmg9hfpj4q6jqk1n793vnhvxm48vq-valgrind-3.28.0.tar.bz2.drv c6vrfajh2gkzzrfz0vnfrxcaq05g8vbc-attachment.cgi?id=148912.drv hqnnf8m4a1zb87z2344n8bs5k1d993pr-attachment.cgi?id=186451.drv jsma2l187qvnd7p6c6h5p22hjnw2k371-gdb-18.1.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv r989dk196nl9frhnfsa1lb7knhbyjxw6-separate-debug-info.sh s6iz2ps4m6gkbyydis3vlg6yczqar83c-i686-test.patch.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh sivr2r3ns5zvr2ixq72gqrgw0aw2g13n-perl-5.42.3.drv wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:EBErRGXTbso2Aad93piVO6ny9HVnDASZk/80cEyN9FG/r5Mjvek3a5RxHWQospTgYin7mInKwP9n6L/jvetVAQ==
+CA: text:sha256:1f5q1rwms9bqkj8pziz7gja9q4dppy692v2qcqbjh4d91m80zavc

@@ -1,0 +1,10 @@
+StorePath: /nix/store/xg42r75jiw8bz7swsg4j8bp9g871xw3z-lief-1.0.0.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1x687z8szxak6862js4cs48zqq0a8y3rdazh90qqd4w7jjvl015l.nar.zst
+Compression: zstd
+FileHash: sha256:1x687z8szxak6862js4cs48zqq0a8y3rdazh90qqd4w7jjvl015l
+FileSize: 1643
+NarHash: sha256:0d8fh47215skxgx2hdzny06nimcxiir4j16ifrlxbqq70jqwk9h9
+NarSize: 3944
+References: 2v6krwpx2md777nz6vr7irva5mxva5wk-python3-3.14.11.drv 2zanw2v2h2bgl415b2sjyvlnl0p52n0x-python3.14-scikit-build-core-1.1.2.drv 48zx9nfzq3j4ng5xqgna0yzrsbvj3nb0-validate-pkg-config.drv 5mbc44rzdbl52zi46ks5spv4p0vf4c1q-python3-3.14.11-env.drv aj23dp2933ipd164m4y02yfjkskihdwq-python3.14-pydantic-2.14.4.drv fg20dc3g076znpx1msr4v73nacbzy9ln-python3.14-pathspec-1.1.1.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv mfgnwlm5i38dq60zvpp3a0rbp56m909a-source.drv rsn3vgh1zac0wg72lhb4mncb469lj5gf-python3.14-build-1.6.1.drv rwwahlmnx0n0yfs57nwkn5c1d5dfm9j3-ninja-1.13.2.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv yryjsv24bc7ksb5pj7hk8jh2rz0yj09g-cmake-4.5.1.drv
+Sig: rime-cache-1:T8c6KV4Gw8gtesuumY7qrXdgi+wnlQbyP7MV2Nqdp0gM3F7C9BNm7W9p/5NyAO1qJvZ+Dadso5PW6HNPUTQQCQ==
+CA: text:sha256:13gnsxwyadk3vjln1j00awqcr834k036b3acmy8p6mv3ymr4hjzj

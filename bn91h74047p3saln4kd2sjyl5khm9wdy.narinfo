@@ -1,0 +1,10 @@
+StorePath: /nix/store/bn91h74047p3saln4kd2sjyl5khm9wdy-libxaw-1.0.16.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/04sca7i8pkxwl21rrrisy62aqmsr3r9d2ja1mxv0mrrsf426nphc.nar.zst
+Compression: zstd
+FileHash: sha256:04sca7i8pkxwl21rrrisy62aqmsr3r9d2ja1mxv0mrrsf426nphc
+FileSize: 1265
+NarHash: sha256:0jkhbjyi3hnd51n9g66khdcj10c00181l3fm3akdgf4922x37hz5
+NarSize: 3280
+References: 76spgvcl20xi05sknipq05n9d5hw39jl-xorgproto-2025.1.drv 897rmahvd2snxk2xrm87m64v2183pd9q-pkg-config-wrapper-0.29.2.drv b9i7l2jlrcfx0g3nmlrdqza0pr1v3rvl-libXaw-1.0.16.tar.xz.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lf25z8f45mfxf1b8lwjp6qsjbw8y8ysb-libxt-1.3.1.drv lngqk3nsx59d5lfqd0nvrkn54i4dyfap-libxext-1.3.7.drv lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv p30h1lrll0dvdrnqm51ksd383zmmqmca-libxmu-1.3.1.drv p8f074qwsd3rj6689wrwm1iqpdhx6xdq-libx11-1.8.14.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vcxcgihdw9brz7zqh3djssca045jb82f-libxpm-3.5.20.drv wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:+mHKujFr3rz/RNOTVSy+Y5Lsg9aB+UnXD+fD0gCKe/TUicEfbBcixkKr2mfKw4tTHGsNHTQlAxfWawMwz3D6Dg==
+CA: text:sha256:1rh8kb07fnlc806r4r6y5c7g9s9b97wm5zyrlkz2v3xd951rmb24

@@ -1,0 +1,10 @@
+StorePath: /nix/store/9f72jqajwxxl52mzkmlh84nxsh38q29x-libcaca-0.99.beta20.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0f6z0131jjz46vxyyn8cdpqn8g4l0g1prh8jwv5pc6jd38m6d9w8.nar.zst
+Compression: zstd
+FileHash: sha256:0f6z0131jjz46vxyyn8cdpqn8g4l0g1prh8jwv5pc6jd38m6d9w8
+FileSize: 1381
+NarHash: sha256:0q20r1l5s4q7k8pamyyjhgjx87iqc57hjv3w7803lcg3lf3mw4fx
+NarSize: 3376
+References: 2qdivh0p6ynnmsrhigg5w1kpib23swhg-autoreconf-hook.drv 69nhnbwz7kklfb4qa5cs6pynidi09b1d-source.drv 897rmahvd2snxk2xrm87m64v2183pd9q-pkg-config-wrapper-0.29.2.drv b8i8iqlp0mf8maa24qs3dqaqn8r9gdf7-ncurses-6.6.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lngqk3nsx59d5lfqd0nvrkn54i4dyfap-libxext-1.3.7.drv lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv m0n3mkr8f6ky57mc8h83qywp03h9h8cn-zlib-1.4.drv p8f074qwsd3rj6689wrwm1iqpdhx6xdq-libx11-1.8.14.drv qx3q7hcmyygdzhcfdf3sxb8h479kh2p0-imlib2-1.12.7.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv yhc2h5wv03qln41nm7w94f5inhp84l3r-CVE-2026-42046.patch.drv
+Sig: rime-cache-1:UQhL5C9JIUCuG2dse7N+aovGPIfHGyYUTQ4rOMMSIR8GFaytNODe2z/T6+MVvv4fSqBvt6wFTYH2Y5ZkOKRUCA==
+CA: text:sha256:0mffwwiyi19h732n84ps0bqjy2siyby2v2n2kcbw3s0dkqalv0vq

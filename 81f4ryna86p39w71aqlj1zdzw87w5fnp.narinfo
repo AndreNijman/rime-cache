@@ -1,0 +1,10 @@
+StorePath: /nix/store/81f4ryna86p39w71aqlj1zdzw87w5fnp-unit-nvidia-powerd.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0a8lfwnh7r63px1jybkpzkg7s0h0yzz50dg2dh42lnpbkh90jdfk.nar.zst
+Compression: zstd
+FileHash: sha256:0a8lfwnh7r63px1jybkpzkg7s0h0yzz50dg2dh42lnpbkh90jdfk
+FileSize: 712
+NarHash: sha256:08l3jckngy9pkvjy394x4xjhnlf20b5fqbjp8xmjrn4bmv3dih15
+NarSize: 1568
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 h0mb91rlfw4zxsf3mcc9pxxr8g108b7a-util-linux-2.42.4-bin k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2 z4ax3ra6i44rkyrmyd7fkip1mfkiwy4j-nvidia-x11-620.85.02-bin
+Deriver: hnh2qix0a06sxw1bbxkb1aql5grmp3wh-unit-nvidia-powerd.service.drv
+Sig: rime-cache-1:iQFbvNMvAyFO1/ScU9rQaixGfb3IjLYe23ZWF6kVDg1Y7GYmzfk8LqOx28CViaYlCMqijpQ2HAz63RwBDeKvAQ==

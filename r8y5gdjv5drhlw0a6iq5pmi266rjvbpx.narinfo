@@ -1,0 +1,10 @@
+StorePath: /nix/store/r8y5gdjv5drhlw0a6iq5pmi266rjvbpx-X-Restart-Triggers-systemd-sysctl
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/1fxgaa3hr0zmah217671bg0m7jvbl0wf0nw1490c4a9yrva1m7ii.nar.zst
+Compression: zstd
+FileHash: sha256:1fxgaa3hr0zmah217671bg0m7jvbl0wf0nw1490c4a9yrva1m7ii
+FileSize: 138
+NarHash: sha256:1x7rll2b0svq09mmd6psjz6ysr96cnbpjlbkii7r6bpsn3q3vnd1
+NarSize: 184
+References: 5nw7splyacnl0b3mbh8gmw9vc7aprj5k-etc-sysctl.d-60-nixos.conf
+Deriver: q4jnjgxbafcp018dr921im8ccs2c1kf1-X-Restart-Triggers-systemd-sysctl.drv
+Sig: rime-cache-1:80ae5L7hNG5xFsJdpIRHwNtUk6Z6XwMHe8edDNKQC2EWknoocUMkHfpeupOizR5bgszWm1q6Ns30Y+BP8DeYCQ==

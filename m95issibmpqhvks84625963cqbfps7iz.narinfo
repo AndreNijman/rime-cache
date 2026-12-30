@@ -1,0 +1,10 @@
+StorePath: /nix/store/m95issibmpqhvks84625963cqbfps7iz-qttools-everywhere-src-6.12.1.tar.xz.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/0wxb8vhjiv8360a12bz31q9fyv41k6cqhg84bfbnwi0a21br3j8k.nar.zst
+Compression: zstd
+FileHash: sha256:0wxb8vhjiv8360a12bz31q9fyv41k6cqhg84bfbnwi0a21br3j8k
+FileSize: 1415
+NarHash: sha256:182mim6p5s5skq80lb81nyga68rx6gk5qbd9dmigf6arhfk5yl6j
+NarSize: 3712
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:gWSkGlZ+NjoZ2QRiigUWEG61IDSbV8rg7xLbHLaLkIOnPJcGJ8BBpW9EMFbGIKCStIC2KktVta/9Wrh4CF/RDw==
+CA: text:sha256:05gmmxdi2wa9c1mizx6q9jkcdnk8ccp02rh19ifdr6wvg9rix25w

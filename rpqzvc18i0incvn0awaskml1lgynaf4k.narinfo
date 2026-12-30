@@ -1,0 +1,10 @@
+StorePath: /nix/store/rpqzvc18i0incvn0awaskml1lgynaf4k-unit-rime-firewall.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/091zgssapwwhagbwwmnfzvv730yz7fa3r3kckcvrih5nxi6qiq09.nar.zst
+Compression: zstd
+FileHash: sha256:091zgssapwwhagbwwmnfzvv730yz7fa3r3kckcvrih5nxi6qiq09
+FileSize: 868
+NarHash: sha256:082dnrrp8a1vh36l6m1lwq4p6zgyh9w2fjvb1ag9mhdqxxygymw6
+NarSize: 2200
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 2lxvv61pwinlzy6i1y4ikxjbxwbdk20y-rime-firewall-0-unstable 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 c4cz0a5nqx3daw89m1acgwc08y3g5naq-nftables-1.1.7 k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: q38lilz2j9p8sa6cv40glcsg87bxhi8d-unit-rime-firewall.service.drv
+Sig: rime-cache-1:JEfBI4hijUBL7fOBG4X9JzxpQUYx0SO/a34GL/7aXlr95U4a5j8kjv2C2cMLZT72P1lfIzQ6OxwohOd0YS0KCg==

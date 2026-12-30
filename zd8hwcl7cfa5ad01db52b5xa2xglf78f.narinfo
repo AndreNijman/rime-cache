@@ -1,0 +1,10 @@
+StorePath: /nix/store/zd8hwcl7cfa5ad01db52b5xa2xglf78f-ghostscript-10.08.1.tar.xz.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1vyc5jfhjbvvlkm8vgws4gp3643zvapkq3fcg75w2l26x0ygwanc.nar.zst
+Compression: zstd
+FileHash: sha256:1vyc5jfhjbvvlkm8vgws4gp3643zvapkq3fcg75w2l26x0ygwanc
+FileSize: 1435
+NarHash: sha256:14i3v1xhih78sp9g7b0j2kikcgcqzx24j7wlh8q4l0zgqiqrwfp6
+NarSize: 3696
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:JrySYECQwakl+uzzzCheKAIIYa9P2rXq2xCJgYNAQPNDErk0w4KmllL8526D4HA3NqRbTzxomFf+3oBejTlKAQ==
+CA: text:sha256:1jwm9f22mzwkxblwpxf3rxq3kp012j5lm2j4qzgj87kn98av1fvs

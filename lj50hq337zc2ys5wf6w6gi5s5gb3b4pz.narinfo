@@ -1,0 +1,10 @@
+StorePath: /nix/store/lj50hq337zc2ys5wf6w6gi5s5gb3b4pz-libao-1.2.2.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/135iwfmp1da3il35m5f0v561s0mcyy52pcgvav1qk6f7vcd8hc33.nar.zst
+Compression: zstd
+FileHash: sha256:135iwfmp1da3il35m5f0v561s0mcyy52pcgvav1qk6f7vcd8hc33
+FileSize: 1287
+NarHash: sha256:1lflhvd9j84kax7lfdan01kzi3rifk7gbriwvr90yy78hjh2kf2i
+NarSize: 3200
+References: 0g2azda84iljdrbib285yk84cx50rvrz-nanosecond-header.patch.drv 2qdivh0p6ynnmsrhigg5w1kpib23swhg-autoreconf-hook.drv 5arz25bxc23sbzbawsfg6mzcfgv7fg9s-source.drv 897rmahvd2snxk2xrm87m64v2183pd9q-pkg-config-wrapper-0.29.2.drv 8qxzn70f4524s6979x0lvv7p72i3qxm0-libcap-2.78.drv ds1sjq3v1sdspy7ijmja06h93qi45k6s-alsa-lib-1.2.16.1.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv qn5bfy843f7zl3ag1smz8gbvhvz88rsg-libpulseaudio-17.0.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:aoUUzGPIusPZYEYqS6vqs0xWyRr/B1Ao0mxMKXVUXHKIOjZcOKKC4txKmCFpQew0cg2bp82CMR4MovfDMqjTBA==
+CA: text:sha256:04z8i5dxw0kq5xm5c5pja5x4c1izx16psjyrnzlvb585yhk227hq

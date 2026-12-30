@@ -1,0 +1,10 @@
+StorePath: /nix/store/lps4i8dlz90a8vzx7vf7wy61l5hh9iwn-rime-anticheat-1
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0fbm3bvlx9jxa05sngi89q3mjvbx0imjzm0la4hp1x8lfg6b798w.nar.zst
+Compression: zstd
+FileHash: sha256:0fbm3bvlx9jxa05sngi89q3mjvbx0imjzm0la4hp1x8lfg6b798w
+FileSize: 9362
+NarHash: sha256:17f2zqqqnvyihsbcmxc4wciiq34dnvqk8g64ig2vp1q2ij3ll35q
+NarSize: 28136
+References: 4a3i91iidc91phg066iq79wkjadk4fqs-rime-boot-install-hook l13fxypi51hm8kqdk2978nndj6xwawga-kmod-with-openssl-34.2 m25558qh08q0f75xw8nkmffjhnrm55n6-python3-3.14.11 ss742lqndr46j0jp7f3hyi8ndbrac3x1-rime-boot-1 yxvwvf10zxgi7p7irlzh7q9lr0x18i6a-rime-boot.json
+Deriver: a6shv1yblv4xyas59i20ghlrlallv52g-rime-anticheat-1.drv
+Sig: rime-cache-1:x+od84+eIrexa5JCfHlNRPXnCC5oG29eIx1FlvoMAnY7/k/hvqBm4FfUkXg0VWBXggaa4jOZ2pXlCEUY/fYoCQ==

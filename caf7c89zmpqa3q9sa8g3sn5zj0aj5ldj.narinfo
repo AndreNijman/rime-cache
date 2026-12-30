@@ -1,0 +1,10 @@
+StorePath: /nix/store/caf7c89zmpqa3q9sa8g3sn5zj0aj5ldj-unit-libvirtd-config.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/14nvimc98zzzng7fns2vd9nj1lz7br1483dpfhybb1yps1rynjz6.nar.zst
+Compression: zstd
+FileHash: sha256:14nvimc98zzzng7fns2vd9nj1lz7br1483dpfhybb1yps1rynjz6
+FileSize: 704
+NarHash: sha256:1jfcm3rm7zxw1r5mmjw76n6kf3jxdda076hwfcqamrbc4x0r0yd3
+NarSize: 1672
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2 wy2j0k97qgnld30s7bfjk1zq9lc424xl-unit-script-libvirtd-config-start
+Deriver: bn5ymq81zqw4blsqc3vbjf3l9faj33zp-unit-libvirtd-config.service.drv
+Sig: rime-cache-1:SNR8hMZIwSRA9sYY4TK9nqolArFytTkI+whsyd4s7UYL3Z0rpg61szEab4V/PTMHJ4fJnPxUUPbnBBdCJrz8BQ==

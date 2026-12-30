@@ -1,0 +1,10 @@
+StorePath: /nix/store/b15y4xmwvd19h62lifyvx1nl6xanrnyd-libshout-2.4.6.tar.gz.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/01hp92am2n303r4ygrf3wlx4924gpr4jrbzwk31ha4mn8snn3rqj.nar.zst
+Compression: zstd
+FileHash: sha256:01hp92am2n303r4ygrf3wlx4924gpr4jrbzwk31ha4mn8snn3rqj
+FileSize: 1406
+NarHash: sha256:0kp4rf31q1cs6vk8zyx2qm3dr38v5b3xi8jviqf26cy6xwcp224w
+NarSize: 3640
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:gTWta6QZ7+k5bdRJxjgyzT/uc6dBMqDKuWWfzuUkeMiuJg9wZHY76WwVlrJd+/heMks+VhaoKMURE9IFt5cyDg==
+CA: text:sha256:0b8mzbsbr0bih1vglwgk5wjklqhl3sn8yl7jzwnrkz347nrgf06d

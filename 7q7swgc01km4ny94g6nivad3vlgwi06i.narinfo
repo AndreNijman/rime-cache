@@ -1,0 +1,10 @@
+StorePath: /nix/store/7q7swgc01km4ny94g6nivad3vlgwi06i-linux-rime-7.3.10-modules
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1rva1l054y6k8bnjdvihb4a9d4wn8kqrsn1l9vhraac9p9kiv9vv.nar.zst
+Compression: zstd
+FileHash: sha256:1rva1l054y6k8bnjdvihb4a9d4wn8kqrsn1l9vhraac9p9kiv9vv
+FileSize: 170777289
+NarHash: sha256:16bc4b9i79qiig9smcjzmwv4ij0fvf9cq96zn3rf24ngz54n0d3w
+NarSize: 180799584
+References: 
+Deriver: 58gm31qcvjkhrsk0x6snrssrbh6xys99-linux-rime-7.3.10.drv
+Sig: rime-cache-1:dsnWh+rgQEz33HtF1aNpxGbdWl4wke3IMT/d8ejrruyLMh9EL0PrqUDycDcg2k+qpgHDcVJDMu6ErMVNbnBwCg==

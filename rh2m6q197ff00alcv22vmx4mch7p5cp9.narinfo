@@ -1,0 +1,10 @@
+StorePath: /nix/store/rh2m6q197ff00alcv22vmx4mch7p5cp9-dconf-system-config
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/05hscl28f60l7xqpg0fzyhhslzg1r5wa8alzlim7sb4fl03qnfi6.nar.zst
+Compression: zstd
+FileHash: sha256:05hscl28f60l7xqpg0fzyhhslzg1r5wa8alzlim7sb4fl03qnfi6
+FileSize: 248
+NarHash: sha256:19d5pii0zsiy36fyxq61rdjhlsz2jgnnr77nacd20z4mhnpk30rn
+NarSize: 800
+References: ddixpa8n7rpqqv91mpcbcw86fch5cqc8-user fhrl4qzqd2jc74k6hsayj6arngdfzxxy-cosmic-session-1.12.0
+Deriver: x4x1z1j8sz2plby1bdhzx84a1kc7iwgz-dconf-system-config.drv
+Sig: rime-cache-1:4LOq8/GDjJL/wQg2vvZwhXzdEJJaq9YB36fiqS73kVJmTKCZvrEXe+4uycH1VyRQlyex1aKyXvHAzSHXYGEkBA==

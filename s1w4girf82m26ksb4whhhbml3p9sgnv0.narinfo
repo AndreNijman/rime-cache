@@ -1,0 +1,10 @@
+StorePath: /nix/store/s1w4girf82m26ksb4whhhbml3p9sgnv0-at-spi2-core-2.62.1.tar.xz.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0lyc7iikknysv1iv2a8jkxhdprq0mldg1ymin84i7x80z7m0bbd4.nar.zst
+Compression: zstd
+FileHash: sha256:0lyc7iikknysv1iv2a8jkxhdprq0mldg1ymin84i7x80z7m0bbd4
+FileSize: 1398
+NarHash: sha256:1mxcl23qqf30igxhxkz5ldfligazrf85f4qpx84x4q0j2p9p5xxp
+NarSize: 3656
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:ZBZz2GYCI375oKunjPeVMsnO5L8GRwz/cy1oNBQecm3QqdGm/8y1F/TLNhxi5E2hSlnXY6UIbu/rhR8NB5oWDw==
+CA: text:sha256:1s7cy3fga5bgq4yhwl7ls22wd0rncp95bdca59g4qiznvsn5b8d7

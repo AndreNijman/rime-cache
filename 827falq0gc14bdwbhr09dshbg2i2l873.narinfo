@@ -1,0 +1,10 @@
+StorePath: /nix/store/827falq0gc14bdwbhr09dshbg2i2l873-libssh-0.12.2.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/0qmi0zvb7dkw7wkagdv0nc3b33nj3mgb9cmn3k9pm492h9yx77x3.nar.zst
+Compression: zstd
+FileHash: sha256:0qmi0zvb7dkw7wkagdv0nc3b33nj3mgb9cmn3k9pm492h9yx77x3
+FileSize: 1346
+NarHash: sha256:15zng1a25bn2d37byl02irzxi2q7n161sbiwxicm4ax97b6hh2iw
+NarSize: 3024
+References: 2c7g4d1a3xwl8x0rml54xynqg3n0d39k-openssl-3.5.10.drv 897rmahvd2snxk2xrm87m64v2183pd9q-pkg-config-wrapper-0.29.2.drv cqi8v0gvyraark3g8p5ynj78blq2viql-libssh-0.12.2.tar.xz.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv m0n3mkr8f6ky57mc8h83qywp03h9h8cn-zlib-1.4.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv y5cngh4pm5sxynhsaggm86yc9q505fwv-libsodium-1.0.22-unstable-2026-11-26.drv yryjsv24bc7ksb5pj7hk8jh2rz0yj09g-cmake-4.5.1.drv
+Sig: rime-cache-1:QLaIWNmBSTlb9P57eImvK3f+YXiCupGrRbrc/cvw5z9bly9MltpVd3FBSfk+mG4cct+2xcEzKAK1fCJyGfn7BQ==
+CA: text:sha256:0qmhmlj7wwixgvvynjg647ckf7gd2sx45sfsn5x43s7xm83qhi2b

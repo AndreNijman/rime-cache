@@ -1,0 +1,10 @@
+StorePath: /nix/store/ffnqqzm7lkxhpcvyk63kr7907448nisy-unit-rime-terminal-migrate.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0ibh68jv0fc880h86jdyv8j1aja6d08vxvd0qjyj32hvk36j4z3a.nar.zst
+Compression: zstd
+FileHash: sha256:0ibh68jv0fc880h86jdyv8j1aja6d08vxvd0qjyj32hvk36j4z3a
+FileSize: 726
+NarHash: sha256:12sj6a76xh3i4577qxgv1d798msrgy2bxd8rkw60l0sayhnyck63
+NarSize: 1568
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 2q0vzhfrhk966zqbls6rambjq40gmfa6-rime-terminal-0.1.0 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: dzwickllw71w6zk8nlc4ilgzbklmvv2n-unit-rime-terminal-migrate.service.drv
+Sig: rime-cache-1:yzVADRPvkFXMcsqwUw4LXu8FpxNkvH0J1UgKhTWx4fMzpoxExrBFVU+QBJ/22sha3NQSt3vF9IuDp9wrgOa3BA==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/s7nrkpps2biv856jjgynqn3vbiw4vsd0-ripgrep-16.0.0.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/12i9501ipgvaxpgk9i2ws39aj2ssf1ckx313cfxqxg5bmr9nwprq.nar.zst
+Compression: zstd
+FileHash: sha256:12i9501ipgvaxpgk9i2ws39aj2ssf1ckx313cfxqxg5bmr9nwprq
+FileSize: 1956
+NarHash: sha256:0mk2vp6qv3csrjizsnrli0cclrqqhhapcvwg5zb3gbhn4w9b7dvc
+NarSize: 5016
+References: 04251ahgkcwkcrfw2ss8a3mhpp937ajc-ripgrep-16.0.0-vendor.drv 0j3fnc97gdgwxx5fncxkx8i6hqv8gibn-pcre2-10.49.drv 2ac0wd2qnih1njb49nj28wscmmc1y0wa-cargo-check-hook.sh.drv 42ndmapy8jlh7dxc3rfn2hyxiz9himg8-cargo-build-hook.sh.drv 75fjm6xwb02nv60qj72d255ad4yr45jm-writable-tmpdir-as-home-hook.drv 897rmahvd2snxk2xrm87m64v2183pd9q-pkg-config-wrapper-0.29.2.drv anv7rcf1gag3a3dcsmv1kppb750f7alj-rustc-wrapper-1.100.1.drv f68bciknli680j6dncdwrhaac1iqrlv1-exec.drv ial1m9kzxrmfi0khywyhpm9zb8iqkkm8-cargo-install-hook.sh.drv jfh4wifpzg2m1fdrd2h1s1z6vr6hc6pr-source.drv kdddddb9v5jgypyz47sb0h0ss9cy8jgb-install-shell-files.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv pa89gr5841wqimz0ifs0adbhgxv02cr6-cargo-1.100.1.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vj7zf2amnajlq3wjpm3sk8zs73kdm5c2-cargo-setup-hook.sh.drv wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv xcmzsxfvpfxz5l7jm704psvzncyb49cb-auditable-cargo-1.100.1.drv
+Sig: rime-cache-1:peWReY7Lu3SUi9MQZMVy6XPMyUD7a4EXJBoZ01VWZUG4Yixi6z+xkXguweZZG9nte4lO+0wEqLEdiuwAysU5Dw==
+CA: text:sha256:10r5zxfg88qsr2j0bxqhlg27vah64qjdilzpvciy1ld6cc36jaga

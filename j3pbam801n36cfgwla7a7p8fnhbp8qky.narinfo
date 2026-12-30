@@ -1,0 +1,10 @@
+StorePath: /nix/store/j3pbam801n36cfgwla7a7p8fnhbp8qky-linux-anticheat-7.3.9-modules
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/12k7c2m7yz7ph1ypcs1j9zf7jv14l2y95j22kgrqrk6sjmaqvq6p.nar.zst
+Compression: zstd
+FileHash: sha256:12k7c2m7yz7ph1ypcs1j9zf7jv14l2y95j22kgrqrk6sjmaqvq6p
+FileSize: 828560
+NarHash: sha256:1lizgsmfcq4a30dh07jwbch5h35hmmjd0jzrxkz3d2y493cja8c4
+NarSize: 6259016
+References: 1mqzm1x24gzans769vdgv53r5g82pl78-kmod-nvidia-open-ublue-7.3.9-ogc2.1.fc45.x86_64 f0bnqjqbb7wrqsd70nxysrvvv1zjivld-kmod-xone-ublue-7.3.9-ogc2.1.fc45.x86_64 gs9fvm3x0w73g0kq6ixsf5l3fkyknv5a-linux-anticheat-7.3.9 pcsh8785y10h73nzya70mq07w6732his-kmod-xpadneo-ublue-7.3.9-ogc2.1.fc45.x86_64
+Deriver: g3g2zq2sz28fc923m2iy2yj09cx7siyd-linux-anticheat-7.3.9-modules.drv
+Sig: rime-cache-1:erI5SDLCd7EG94UndwuJjKb3N5+HiI9v1nTe1tr1X9tPvQqg6Yze30wohaTv0KkRSMO+prRvLQsP3zEuD+nOCg==

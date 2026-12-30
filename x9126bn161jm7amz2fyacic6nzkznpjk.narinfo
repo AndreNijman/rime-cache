@@ -1,0 +1,10 @@
+StorePath: /nix/store/x9126bn161jm7amz2fyacic6nzkznpjk-libelf-0.8.13.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1i06jxvfmvn5r98fm6bg3s452sgklkk85fs8hfysnbh28src0m0a.nar.zst
+Compression: zstd
+FileHash: sha256:1i06jxvfmvn5r98fm6bg3s452sgklkk85fs8hfysnbh28src0m0a
+FileSize: 1009
+NarHash: sha256:1g3sy45kbajyffw88x12r9006vz0i19xr733zy45vlfz8084c3w5
+NarSize: 2512
+References: 21qssx8jl5688qmn5qnyrihfw9fibqv5-preprocessor-warnings.patch 2qdivh0p6ynnmsrhigg5w1kpib23swhg-autoreconf-hook.drv 8cyiz36r4mxfj3j65csss08s7vd9ssgw-gettext-1.0.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh laq79hy1y0jm6bwsqpp0mwxfvwl909dq-fix-configure-main.patch lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv lzmxj8jf7dsy73injx2q3x6j329fjlk2-dont-hardcode-ar.patch shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv z2if1nfq3m5k3dbrpky7dyjp6h3f44a8-libelf-0.8.13.tar.gz.drv
+Sig: rime-cache-1:E/APSsR6WO1GgcDWGzlSy8pfPWjMVBOjVHlsbiAOmNuZ/CUw38LvMQtqva+2KtDe+ihqjs8qer+bNqF4vPyDDw==
+CA: text:sha256:0irm276rdzbd6biggn91r0drkficlqidrbaxglfl15kf5mmddr7x

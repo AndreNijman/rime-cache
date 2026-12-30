@@ -1,0 +1,10 @@
+StorePath: /nix/store/0ia8nxyx3sz1zrv47nc7dirkv29ibchi-unit-rime-update-check.timer
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1kbn1cg64krsr4b2wdifndd2yc39ihqn0nzy98w1cq6nn9qv4wgk.nar.zst
+Compression: zstd
+FileHash: sha256:1kbn1cg64krsr4b2wdifndd2yc39ihqn0nzy98w1cq6nn9qv4wgk
+FileSize: 224
+NarHash: sha256:1f3awazp9pdsn80yvr3sfi592x14ngw1fj45l5xpbp26mfd2wiy1
+NarSize: 424
+References: 
+Deriver: hm86929n63x9kjvfqsl0qfm1k7d8qzqs-unit-rime-update-check.timer.drv
+Sig: rime-cache-1:R/3Kud09q9XLgbAj74XKYbsMrECQH/8EU5afaUy95DCg9sKZG2viax5Aa4aowUpAp84htcX5RfYtN5usuvdFCw==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/n043sskgclwcb1z6dr2yfkmjslazhdgp-unit-avahi-daemon.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/07jkjaqvz1cxnhp6hw9fb81k7hnvrhi1vpj0xn0s4z4z45sqby81.nar.zst
+Compression: zstd
+FileHash: sha256:07jkjaqvz1cxnhp6hw9fb81k7hnvrhi1vpj0xn0s4z4z45sqby81
+FileSize: 1295
+NarHash: sha256:0wncs5df9dz9i17bfwv7kyyddlv6dsdwgi3cc6bpb3b2c7cwxi49
+NarSize: 3280
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 3n2zk9ag900s70448qjbalr2ncvd74b6-avahi-daemon.conf 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 pih005vslq33s1w3ms9zmz85lkzpvs21-avahi-0.8 pqq1f96f3aadcd53r7nq7k3hyc2l29ha-nss-mdns-0.15.1 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2 z4f6a0hi5lpjg2m58chclch2xh51n8rr-avahi-daemon-ready
+Deriver: fvdna2019izy0wv57v3h3xfaix9qvni9-unit-avahi-daemon.service.drv
+Sig: rime-cache-1:WsNUrWfd6/oTeKGp9NseCtoobfXtwA/sjexEZIAcD9nfv0MXRYUmZ6SMxMx9bQixcCTzqvKQkBBcd+Omk9lgDg==

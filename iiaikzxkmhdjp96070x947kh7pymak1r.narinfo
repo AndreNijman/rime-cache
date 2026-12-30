@@ -1,0 +1,10 @@
+StorePath: /nix/store/iiaikzxkmhdjp96070x947kh7pymak1r-gst-plugins-good-1.28.9.tar.xz.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/1dzajnfppbfm8ghkqw1x1zn60jiq7cyn6d6p7j64b0m8rcm5xba3.nar.zst
+Compression: zstd
+FileHash: sha256:1dzajnfppbfm8ghkqw1x1zn60jiq7cyn6d6p7j64b0m8rcm5xba3
+FileSize: 1417
+NarHash: sha256:0q1bdslx6qi3ff23xw6pqlfnyccmvqfr3yxjvmda5kpinlwcncwk
+NarSize: 3688
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:xMsJHdMNdKAnzSoLige5icpZeT1MNZUct4AX0y2S40pgsTjM/Rz7+RNPTJ411ETbG1hes88d8xsMXx8plWRnAA==
+CA: text:sha256:1s5q1nf9d8f90xs4j1v2120pr47dvxlin8jih877dw92sx8rld58

@@ -1,0 +1,10 @@
+StorePath: /nix/store/snrq5ybwiilgvvssqv4wv7aan21jxhjx-opencore-amr-0.1.6.tar.gz.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/0xm9f6fj7vdap10bxvqk4jvzfrsnbvhkl19q2qph8fawsr7fsw5b.nar.zst
+Compression: zstd
+FileHash: sha256:0xm9f6fj7vdap10bxvqk4jvzfrsnbvhkl19q2qph8fawsr7fsw5b
+FileSize: 1402
+NarHash: sha256:1830rrnb7hxway0wl1fcaav4zayzjp94bba2z97cv14azg40fflg
+NarSize: 3656
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:gd1LCsCPSWM8jo1hNkJ5Ay9/lqmTR0bdZK90mn7R7RLW7+9p7RhTynqkVopGZzYQ5DmHBtuhnzWKEyMdEUBQBw==
+CA: text:sha256:14kb29nkig3dydjqy42mmv5m8l1q40vccrivw6369vh6hjhwpa2s

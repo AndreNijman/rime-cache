@@ -1,0 +1,10 @@
+StorePath: /nix/store/0qfmyr1ljkghvcazg6m9n3gwgl0dpkys-zimg-3.0.6.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1iyx7lzs4s86s4w4k02a7nfkcq5vpz2pk1qv9v653nvcbvdvmjvk.nar.zst
+Compression: zstd
+FileHash: sha256:1iyx7lzs4s86s4w4k02a7nfkcq5vpz2pk1qv9v653nvcbvdvmjvk
+FileSize: 886
+NarHash: sha256:197qrydyvx0z69a6pf79gllnsk9za0pvg08adcb8bic7jd5jrx50
+NarSize: 2232
+References: 2qdivh0p6ynnmsrhigg5w1kpib23swhg-autoreconf-hook.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv xym0h7nn137smp6i3gz4dwrnrj64g6ka-source.drv
+Sig: rime-cache-1:7z41e+fFTAXTnpixORmkdVWLuL6FSnirGaTJBFyrdik1EjGRQKpxX+Ze1TE18hQNSGYQg8eNQxvz44NoCwIoAw==
+CA: text:sha256:0wrfjbx3vbpxx8xrcxpssmqcl1df3bm3lb3kpb23ihbsr0d5aicd

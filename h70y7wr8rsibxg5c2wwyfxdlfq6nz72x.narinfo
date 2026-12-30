@@ -1,0 +1,10 @@
+StorePath: /nix/store/h70y7wr8rsibxg5c2wwyfxdlfq6nz72x-libipt-2.2.1.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0g1ql4fbrj28j2n5cii82swyh7715vss3aad1prn5kvdclyxvf0a.nar.zst
+Compression: zstd
+FileHash: sha256:0g1ql4fbrj28j2n5cii82swyh7715vss3aad1prn5kvdclyxvf0a
+FileSize: 790
+NarHash: sha256:1krvzvaa91ar72v09szdw673n8710yzdnvxlwmi4pqfs2f33zwny
+NarSize: 1808
+References: 0cadc8rf5d3x6hwrdxd9rw1rnv8ix1ad-source.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv yryjsv24bc7ksb5pj7hk8jh2rz0yj09g-cmake-4.5.1.drv
+Sig: rime-cache-1:gH/5I2wZSf866n+039XlPFnCWdn1f8Mxz7BQAxRaz2Nr77ebKBoQh0o79GzV7zm08s1XgeF5qQ3xOYbbsfhnAw==
+CA: text:sha256:0kbn2xdhgjap744vlwa3va665lzprx6f4pfh89s8h8jpn5mrgr7k

@@ -1,0 +1,10 @@
+StorePath: /nix/store/r19xgxwk7jkjazpwyq57mp5phkg54hdh-ldacbt-2.0.72.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1yyh1bq5v2q1r8yrw8y06i3lry549w958ws4qbxxlvh1b97sdyfs.nar.zst
+Compression: zstd
+FileHash: sha256:1yyh1bq5v2q1r8yrw8y06i3lry549w958ws4qbxxlvh1b97sdyfs
+FileSize: 1257
+NarHash: sha256:1d9h8c553ls0ldhkg2ydplwyhv2afh76097l5b1wf653gz5ldm6b
+NarSize: 2968
+References: 2194z2pvavylfcq5kpma7rzdwpyhf6m0-make-byte-order-checks-portable.patch 4c6gzczs7fn34jqqxqfm0a4rfs03c9d9-meson-1.12.1.drv akskqb7sdhd0qmpvv3pfdhv5j68an9wy-0001-abr-drop-support-for-dynamic-loading-libldac.patch imvbs3w625ary8wlrsb9vzb7p74nvgdp-source.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv rwwahlmnx0n0yfs57nwkn5c1d5dfm9j3-ninja-1.13.2.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv yckjxmr4a5kj3xn6bsydaxfs2cx84a3l-meson.build
+Sig: rime-cache-1:2CBLX+ehYiKWXGuxJn+VE47ymx9EA99xTcyuA8PJNaukPkKpEQDsHtuTMMugDbH33TyJbHh+Cy6TIsQIJTVqDA==
+CA: text:sha256:1bswgchc70fa8lp34y8lz82kcjr1ljvwjpbvp85mzalg6ryv1w2y

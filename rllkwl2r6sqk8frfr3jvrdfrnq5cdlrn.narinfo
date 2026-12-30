@@ -1,0 +1,10 @@
+StorePath: /nix/store/rllkwl2r6sqk8frfr3jvrdfrnq5cdlrn-appdirs-1.4.4.tar.gz.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/1a9m0w5zrk2qw8zng8ng3ygnly672w1gy01bza288rv9ccjn74ly.nar.zst
+Compression: zstd
+FileHash: sha256:1a9m0w5zrk2qw8zng8ng3ygnly672w1gy01bza288rv9ccjn74ly
+FileSize: 1393
+NarHash: sha256:0zfcxvdmcxh699hnyvjb4ibm8y5clx31wxdbn98gp9zcrvf4c9ja
+NarSize: 3616
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:9fCjL3FP2e8BUPVPWu+5I45HntkGD8oV/Yv/JkBvHkFDRL48sICBkCJ/hUP62QNqmexa2rQwdj6/g8yTrqYmDw==
+CA: text:sha256:1mzrmpih16hcjsg2qxhqfpws4dnnyd8ygkwfjra0n0xqa1fiw0l2

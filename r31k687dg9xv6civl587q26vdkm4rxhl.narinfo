@@ -1,0 +1,10 @@
+StorePath: /nix/store/r31k687dg9xv6civl587q26vdkm4rxhl-procps-4.0.7-lore-override.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/12n00i1vzzn9xlpv57x1yyb26zy082yna11pv3bil2zjr6ip20dv.nar.zst
+Compression: zstd
+FileHash: sha256:12n00i1vzzn9xlpv57x1yyb26zy082yna11pv3bil2zjr6ip20dv
+FileSize: 1047
+NarHash: sha256:0j4hrzfjfx8kgwyb8j83ax6jfj285v1jvj9ffrbnzj6akc6d0ymv
+NarSize: 2632
+References: 1nw0xx8kbnk8hg7xwqm09plvz718mbfh-procps-4.0.7.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:Uw40LsaGjKTiGUVbhirqWn1lG0gHpEtBuxSJkqGqP2HhdB/DZPGPMzoXkYTE/UpL7rX+DiABIJm4XgnK1Ld2DQ==
+CA: text:sha256:16jmkipx4nh7lr4qdpp0kkzgb369vldh13v790f5vgj95js2lv6b

@@ -1,0 +1,10 @@
+StorePath: /nix/store/8svh2rmzsaa83jy95v9zzfq1krdi48ya-unit-plymouth-halt.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1n7i1qympcg0qkyk666a9pgb2w5i2n4bkwbiy1gfh56prpk1kq69.nar.zst
+Compression: zstd
+FileHash: sha256:1n7i1qympcg0qkyk666a9pgb2w5i2n4bkwbiy1gfh56prpk1kq69
+FileSize: 543
+NarHash: sha256:0rds949rnh04hl56arkmblpsmqx7cwwqrk2pgrgb62amip8jcvd6
+NarSize: 1208
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: 2cia9zhzcdq55lsnd4x71w4ha9awhb4c-unit-plymouth-halt.service.drv
+Sig: rime-cache-1:UO0K5Sc7pCE6XalWY3jgynAFtxJOxX+NnTuuZAbHsbqDuAQEF3CEm34cBvUKtOcIYOc3xDcyavKG3MKalDmqAg==

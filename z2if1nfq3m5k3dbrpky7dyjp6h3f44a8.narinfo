@@ -1,0 +1,10 @@
+StorePath: /nix/store/z2if1nfq3m5k3dbrpky7dyjp6h3f44a8-libelf-0.8.13.tar.gz.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0ky020w33czl1y4qgmfjdk6s1mlfx5ixkhld59201rmrb6j14qb6.nar.zst
+Compression: zstd
+FileHash: sha256:0ky020w33czl1y4qgmfjdk6s1mlfx5ixkhld59201rmrb6j14qb6
+FileSize: 1409
+NarHash: sha256:0zfc1l3p0rmvxfwqif36xm2p0nb6y3l7iarsvnpzmfhbyjxmvphl
+NarSize: 3664
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:ae2WSYXO380uscLUV7zpK7YvX9lMEvHvFNlkr54Q7EFBEoQ42QuCqiQRHGYUz6oyU73k9RmA/M7beHirKQFSCw==
+CA: text:sha256:0r36qdzjgj2sdcx2kkc5z1gfxvvz4p0c5m4pnd1qjficjyxx4qqf

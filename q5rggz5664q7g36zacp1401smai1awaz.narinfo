@@ -1,0 +1,10 @@
+StorePath: /nix/store/q5rggz5664q7g36zacp1401smai1awaz-libpciaccess-0.19.tar.xz.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/13nxbzmmvzwpx9rfyak0xywvf5hcgdyv1lbz7x1vkdrr08z1skdv.nar.zst
+Compression: zstd
+FileHash: sha256:13nxbzmmvzwpx9rfyak0xywvf5hcgdyv1lbz7x1vkdrr08z1skdv
+FileSize: 1406
+NarHash: sha256:17xf50x9g6r63llzapg8r6n3siz5ax6dbs52n5bmypi8360k94n7
+NarSize: 3640
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:eQhRSvnUhkcEYBUncfWvEJ0G4VwiGtz08czA5cmfIUqrxC5y8+V+dxG52GA1QlvbJCcGwdhZG7PS3OS0YdadBA==
+CA: text:sha256:03xsjmlrqpna28z7nhpkwa4sha5y57c36qvf5drdyz4jz099rh8w

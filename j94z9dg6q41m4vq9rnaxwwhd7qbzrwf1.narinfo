@@ -1,0 +1,10 @@
+StorePath: /nix/store/j94z9dg6q41m4vq9rnaxwwhd7qbzrwf1-openapv-1.1.3.0.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/0vmdg9lfc4nf466rxrqccygcs9j8z386j2plqcnm2ci4bffb43sy.nar.zst
+Compression: zstd
+FileHash: sha256:0vmdg9lfc4nf466rxrqccygcs9j8z386j2plqcnm2ci4bffb43sy
+FileSize: 913
+NarHash: sha256:07iw1a55rr8067sfyi3mg8wnhrq8f988azq074l6vwls46xzp8k2
+NarSize: 2056
+References: hacfm44d5nbakfppmw0mpiwm5drwsh8m-source.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv rb4g1x9hvq4vji15cg5vkpscr14lji87-os-release.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv yryjsv24bc7ksb5pj7hk8jh2rz0yj09g-cmake-4.5.1.drv
+Sig: rime-cache-1:izzoOCtq1flMyL+6ouBorDakRMx/E6RNdBAcLif1omqahL6cCbvOdxM15BHYD0b0q2r+F5YJRPG5c2N9jyb6BA==
+CA: text:sha256:0arbwy5irj5ny6bsp1mymd6c0hsps1ajiqcfslvkjlhsada6g37r

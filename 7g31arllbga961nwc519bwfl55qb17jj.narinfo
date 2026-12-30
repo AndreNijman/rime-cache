@@ -1,0 +1,10 @@
+StorePath: /nix/store/7g31arllbga961nwc519bwfl55qb17jj-libdaemon-0.14.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/09l6s9wihb5c11rlrn84zyx7iy6qsqvfrr1vz1gcrskqka8ac6hz.nar.zst
+Compression: zstd
+FileHash: sha256:09l6s9wihb5c11rlrn84zyx7iy6qsqvfrr1vz1gcrskqka8ac6hz
+FileSize: 858
+NarHash: sha256:0lq5pybdzdbm2fjg69yv9xbp2fhxpv7bn80zh6qzbjanf8y94vmm
+NarSize: 2208
+References: h84ba3j2wvycp3kkrbnzlpabqp934s58-libdaemon-0.14.tar.gz.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv pml074rz39xzsk2xq6h3r9k0lwj5986h-fix-includes.patch shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:5xbDs0yZGfwJFi6a20gZjsgvLnK1sLWanotkAIZU/RKSEJ56wBPSNlj5E3fzmiaszvhyYmtlwckoF0F3Y5oJBA==
+CA: text:sha256:0vasz59bp7p9x7ap11y1bd3686mr199k7gz8zfmlhn9wz81xz3g6

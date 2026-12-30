@@ -1,0 +1,10 @@
+StorePath: /nix/store/jr5p0jbs8jz541pcpyznk70scsb12mfi-unit-pipewire.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/0q5483zap3hqky6b4gggjzldaghnrwffk6by4z1jq8mwbrpq6909.nar.zst
+Compression: zstd
+FileHash: sha256:0q5483zap3hqky6b4gggjzldaghnrwffk6by4z1jq8mwbrpq6909
+FileSize: 611
+NarHash: sha256:0qvmz53m0yz2lh8qx4m4l05i28m618bbqcxysdyjsgly3crs7rx5
+NarSize: 1392
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f 8y5054579pvkb8b7sf9j8a5i7w4sgz74-pipewire-ladspa-plugins aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rgprvlkfaz366cs0q30pblhnxcxa99nz-pipewire-lv2-plugins rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: kji8l8mymvzip7xhzzd742cdrn976782-unit-pipewire.service.drv
+Sig: rime-cache-1:3tVqhhB3+hONfBNjJDAS4ay5+vqqXFjx+qHhza6UAhZHfauEj+dRoZS5FZ7TsGya+BNWc1AV48fLD+evLo1KDg==

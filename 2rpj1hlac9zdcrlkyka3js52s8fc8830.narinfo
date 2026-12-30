@@ -1,0 +1,10 @@
+StorePath: /nix/store/2rpj1hlac9zdcrlkyka3js52s8fc8830-dbus-cplusplus-0.9.0.tar.gz.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/0zv6jc0wyqnkhl13w5mmf1133yng122mp40mh7zn576a92wzj8zy.nar.zst
+Compression: zstd
+FileHash: sha256:0zv6jc0wyqnkhl13w5mmf1133yng122mp40mh7zn576a92wzj8zy
+FileSize: 1410
+NarHash: sha256:0yyhxq4c37i9x6csmqkg9lfi7infz8c7avw0q4bvxy2liq6hacqg
+NarSize: 3712
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:/1Z8DnYOhaLev85drNO5rRZgV3gkIfZFEoFEp5EueulnXBJn8AvGo97d39GgrO2RTRNaplcE7TzGkPYwUP9OCw==
+CA: text:sha256:1y490ap5vvhbmvgj95iv94mzcz9knp514v04m5iva79b6r85g9ia

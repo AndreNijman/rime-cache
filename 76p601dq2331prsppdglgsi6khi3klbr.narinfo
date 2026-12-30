@@ -1,0 +1,10 @@
+StorePath: /nix/store/76p601dq2331prsppdglgsi6khi3klbr-unit-cups.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0kcsvpkk8gy77zx6z961ihgsq6i958kzli49y9l87cvwnknzclms.nar.zst
+Compression: zstd
+FileHash: sha256:0kcsvpkk8gy77zx6z961ihgsq6i958kzli49y9l87cvwnknzclms
+FileSize: 685
+NarHash: sha256:1gfyzmzqs3n69h1yffxvpjd041gk2319an7s1j2bvina88lj0mdw
+NarSize: 1560
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 byf4ga08k85xixa7jl25dbg4h5f2vqip-unit-script-cups-post-start gl5z3hgdvg6ksh06qz4psknzpv1apmx0-cups-2.4.21 h1fbld523whp0qc8xyd3bmd72934vwz8-unit-script-cups-pre-start k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: k28pcbsrw576gv9p4bgcajr4yhvr2zhs-unit-cups.service.drv
+Sig: rime-cache-1:n5Z8qt7v6pi1uSwhOnIswqey3uDvACEX8Wx1YUMwcySISqHF7k+ToTcl4OQ8lU936g5UhsTxZLE2iMqTNImVDw==

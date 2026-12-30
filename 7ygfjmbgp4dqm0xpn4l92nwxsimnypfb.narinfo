@@ -1,0 +1,10 @@
+StorePath: /nix/store/7ygfjmbgp4dqm0xpn4l92nwxsimnypfb-rime-vendor-claude-desktop.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/0v0sh0hviv3gi02lw8lqra82dypqpq7j8fklabhmdxc5qqbnzhgv.nar.zst
+Compression: zstd
+FileHash: sha256:0v0sh0hviv3gi02lw8lqra82dypqpq7j8fklabhmdxc5qqbnzhgv
+FileSize: 998
+NarHash: sha256:1bj7z6a1563dsszcrlczks35w0avl2g7cjks2l5sy4zyjyhn17ii
+NarSize: 2560
+References: 4vfq3ywgg08h0x63ya44n5pm8wnj3pfg-claude-desktop_4.4212.0_amd64.deb.drv 5wid0a0l12rifm7rwy39n3gk8f002yjv-rime-claude-desktop-packages-4.4212.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv wwzxhirlqlwbhkj6czfrw6hm7zqfsdkl-rime-vendor-verify.drv x8xx3ardwa32n3df3njr3rvhwiyrflcv-InRelease
+Sig: rime-cache-1:F/WOAsMZ4xcDvfKmsoQ/g170QamFZRmgPgjmI3ZJH+qU/4kb3Wh007FJ/sw0b1QaIogeYLiV423BrH5CfjKoBg==
+CA: text:sha256:1dn2pbasxj2d2djdff6bl5hd6nyc33lzs1s2bn03cb39n0prdirh

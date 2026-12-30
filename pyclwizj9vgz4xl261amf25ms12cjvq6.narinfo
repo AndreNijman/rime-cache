@@ -1,0 +1,10 @@
+StorePath: /nix/store/pyclwizj9vgz4xl261amf25ms12cjvq6-python2.7-typing-3.10.0.0.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/0r56qdpii6ppbrpysc3qk157x1zw9clf3rwsv8s5bbi0wxmwvi1a.nar.zst
+Compression: zstd
+FileHash: sha256:0r56qdpii6ppbrpysc3qk157x1zw9clf3rwsv8s5bbi0wxmwvi1a
+FileSize: 1407
+NarHash: sha256:0vvv9zv939ml328rl26mk0m3gg4h51rr7bxbr7nn1vy8x31lzf2r
+NarSize: 3544
+References: 7dnhi74m7zph7hqa4yl2fahxb9m0ilax-wrap-python-hook.drv 7rf08gwyckjyxsb8zysk0l90xggkxbzv-setuptools-build-hook.drv 823c3nc6sgcpkam0zpz94qgp68nx38s3-python-2.7.18.12.drv 9rj88wn84wqlvdrkb4gq3y520cf2zimx-python-imports-check-hook.sh.drv b7h3yzz3amfbzia619f12p0z91q0mb2z-pip-install-hook.drv cxrlyz1ahm7w4gr5h03s4cvaj622nrgz-python-output-dist-hook.drv d0rmip5i11lw8xrjvqa3shcl6rjixrf5-python-catch-conflicts-hook.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv nfp85r405hy3za4ar5yhgxkf1yz533ma-typing-3.10.0.0.tar.gz.drv q15snnn72pzylvkggg0g4ca4gxl34fif-ensure-newer-sources-hook.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vkmc98xcrkj6idcg6r5gib48y1apv2cd-python-remove-tests-dir-hook.drv wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv zcfh7wwp4gsgd92yb1zfk23152f5rljw-python-remove-bin-bytecode-hook.drv
+Sig: rime-cache-1:XamrVBb4jQrneUMziqOO378zLijHJ3AJqFCspi8gLohOrdR+8s1TvRku7n/ODCNWBYv7yCNq9oBhcHT3ck92Bg==
+CA: text:sha256:0qwd1lwp0ik30y23949zak036sblkj2in0hldrd7fm088pwdxgkn

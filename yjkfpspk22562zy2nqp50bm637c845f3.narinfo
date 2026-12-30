@@ -1,0 +1,10 @@
+StorePath: /nix/store/yjkfpspk22562zy2nqp50bm637c845f3-rime-pam-env-empty.conf
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/1gi3l3rhkk48v5v3pnvzw22y1fjl2l2100s2kysp296pmlzxfshg.nar.zst
+Compression: zstd
+FileHash: sha256:1gi3l3rhkk48v5v3pnvzw22y1fjl2l2100s2kysp296pmlzxfshg
+FileSize: 73
+NarHash: sha256:0ip26j2h11n1kgkz36rl4akv694yz65hr72q4kv4b3lxcbi65b3p
+NarSize: 112
+References: 
+Deriver: a3yr3i12ynldr0fnd96jr43ksvkykbk1-rime-pam-env-empty.conf.drv
+Sig: rime-cache-1:S/pj9nasHqAEGHSLYrjGwglrHZou+16dxjheeN6bvyo6jgovGzcJUK7un6VQL5PqqFYWplFG4WCn58YxK31dAA==

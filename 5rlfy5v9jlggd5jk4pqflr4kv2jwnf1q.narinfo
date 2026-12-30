@@ -1,0 +1,10 @@
+StorePath: /nix/store/5rlfy5v9jlggd5jk4pqflr4kv2jwnf1q-graphics-drivers-32bit
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1wdb2v4rvwnq78p6vsmasyhmfhfs4byahj75fc8qi5wz1h7yrxgn.nar.zst
+Compression: zstd
+FileHash: sha256:1wdb2v4rvwnq78p6vsmasyhmfhfs4byahj75fc8qi5wz1h7yrxgn
+FileSize: 2083
+NarHash: sha256:161lcdrm1l2h3iqza0qx8jhlw1nqjdsr7767lww28c2y1cv4yy6s
+NarSize: 39272
+References: jhwjxwksgdlgq2876qmzwz36l140ddnb-nvidia-egl-external-platforms-x32 mljwvflzixm8m0iwir6b6h4rmv58qv37-mesa-26.3.3 ps8jkl6xffkyql4wf1f1b5m7bdl6xwq7-nvidia-x11-620.85.02-lib32
+Deriver: aysgii1hm6a20dk9sdzxpd9vdka74bpk-graphics-drivers-32bit.drv
+Sig: rime-cache-1:EGpafMbBjB+ZqgYoz3IFSwowgnWpCQmWRMulJsxPb0TqTVNvm5vWqFMSJHgGp8RtKlk0XkA0mFhXpyluBku1Bg==

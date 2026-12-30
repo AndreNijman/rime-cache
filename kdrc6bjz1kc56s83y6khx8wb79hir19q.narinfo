@@ -1,0 +1,10 @@
+StorePath: /nix/store/kdrc6bjz1kc56s83y6khx8wb79hir19q-nspr-4.41.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0n6vazypdzjhy19xga48mbhyvxzf4c7lycsjrybckwimzcxiiqnb.nar.zst
+Compression: zstd
+FileHash: sha256:0n6vazypdzjhy19xga48mbhyvxzf4c7lycsjrybckwimzcxiiqnb
+FileSize: 1081
+NarHash: sha256:1n397z415cmh4a2d019qms1lp6d4r8rgd4kvw188lj96bfg8xkkz
+NarSize: 2568
+References: 3r3dvxxb7n6hkqwd7h8zq39xpy4rvbgk-gcc-wrapper-16.2.0.drv 66600paax3x0rmba4j2bc6m99la9bkv8-0001-Makefile-use-SOURCE_DATE_EPOCH-for-reproducibility.patch hk23mi99p8iw5fyyk3snl7yx1v9vxcdj-nspr-4.41.tar.gz.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:Cwr+zCxxSJClL+R7f9Q2EG7WhWrtrg+0yoGsosZpn9zkW5zSt0gtRspeaTCGYx1kfOE2QIGu62PfySJrwcRfCA==
+CA: text:sha256:0b6hw1knfn2p5rfgfdc4b6f9f7k36wxvvza07z2n6nf4sgxci56x

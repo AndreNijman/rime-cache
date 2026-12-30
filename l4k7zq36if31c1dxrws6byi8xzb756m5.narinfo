@@ -1,0 +1,10 @@
+StorePath: /nix/store/l4k7zq36if31c1dxrws6byi8xzb756m5-tap_py-3.2.1.tar.gz.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0dj8j61safqvn6h228r25zld6gyjrd1ghy5k5a6ia832mha70xa7.nar.zst
+Compression: zstd
+FileHash: sha256:0dj8j61safqvn6h228r25zld6gyjrd1ghy5k5a6ia832mha70xa7
+FileSize: 1387
+NarHash: sha256:0z1jrhbv9ydwplbrzmr4knjdszh9gjqss238przgqd7pl5vnrjg6
+NarSize: 3608
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:HrAN7DQKXRihObs2hCdmpokYqYf5IyQaALkjLvoCOPsUbHyUpXn5vaIXRuiQ9pHfzp3X5ZI7lwJ2THUX0uOCAQ==
+CA: text:sha256:0qqv9lbj30w03jg5ifdp21iq8yfpinnpj9c187830d43m7k43yp1

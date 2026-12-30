@@ -1,0 +1,10 @@
+StorePath: /nix/store/35qg3brlqasnhb47vmqqk6b0dhhgfk3g-bundler-2.7.2.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/1an5kxpwlbwcqqrr6irg9vk9az4sr2n6v8d4m7cfn4kf1nmbxw78.nar.zst
+Compression: zstd
+FileHash: sha256:1an5kxpwlbwcqqrr6irg9vk9az4sr2n6v8d4m7cfn4kf1nmbxw78
+FileSize: 2596
+NarHash: sha256:09ir9hm46c0isyrswa185m4ws85r981k7d8ffmx1i5gs182kl24l
+NarSize: 6096
+References: 2yx0ywmbrr6qvqfvx72mjidaqdspcglh-make-shell-wrapper-hook.drv 73297iv2jlaz935nxhfmj3l7yjrrw4jn-bundler-2.7.2.gem.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv p7fds8ah5r6pqr62z3jrizngqpxzy1qw-version-check-hook.drv qjj178v5f2afrzqkp6mvpzsyi1856mf3-gem-post-build.rb shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vqgqi0w19ha5qxpjv82i9hp8y7jrb0ff-ruby-3.4.13.drv wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:aZLIFgsfiE3RxAy9FUmqR2RtR6mxl5Kq0S9GRl1mN+V1V/vzXHs/6RAXIZ4fgzMbh7jYdVqZuSRmXyeWO65WBw==
+CA: text:sha256:02mcalgfywym21mi8b8jd773dz7pfy9nqlsgb0439qpqdxn0i0bm

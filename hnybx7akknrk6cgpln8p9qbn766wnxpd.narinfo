@@ -1,0 +1,10 @@
+StorePath: /nix/store/hnybx7akknrk6cgpln8p9qbn766wnxpd-Python-3.13.18.tar.xz.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/11p7ca61zpwnlmkiayd4sl6i9agi1h94j6c5m5c8blrwqs5af7x2.nar.zst
+Compression: zstd
+FileHash: sha256:11p7ca61zpwnlmkiayd4sl6i9agi1h94j6c5m5c8blrwqs5af7x2
+FileSize: 1405
+NarHash: sha256:05v1i6k94q8cd53rzgczkklin5whah1baga4lj9f02nlcd848ih7
+NarSize: 3640
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:l2Vz/u5vn/wrBdPvjgKe5ONwkp+EVOQr/1y0wxYLG8GYU4PinOTgYgHQI8209JsZR7uJ3dBbtFuNWNjEM8V2Bw==
+CA: text:sha256:0qb32kjxw4f0mlcj39xc9rjgzfjsfa05m8pncbfp01zll1gbwzm3

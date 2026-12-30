@@ -1,0 +1,10 @@
+StorePath: /nix/store/qm51bgpya5cgc0s3bjrwcqc16401680j-unit-auth-rpcgss-module.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0aq9l0nnpmc4rjgwnzhg39qwz4ddqjryps6a3xj33spsjyr67nmi.nar.zst
+Compression: zstd
+FileHash: sha256:0aq9l0nnpmc4rjgwnzhg39qwz4ddqjryps6a3xj33spsjyr67nmi
+FileSize: 554
+NarHash: sha256:0fbyflrkyz2vyg2m78shf9kx6yfnnvb89r9dhzvb53hzvr2n0waq
+NarSize: 1240
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: gv1m75c4rs8mv9yanldbv10hmms3dbsq-unit-auth-rpcgss-module.service.drv
+Sig: rime-cache-1:2c70h/QNRR+SaqmD9PNssAvl2vj7lG5MmQEd+O98wEfVjWXPfALXbQlf+45SRDupTKK8UYrfR48SIe2wz7NrAQ==

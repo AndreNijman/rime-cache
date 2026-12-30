@@ -1,0 +1,10 @@
+StorePath: /nix/store/xxf3qalldnqzjlwj3knjs76x96c9yj3y-lame-4.0.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/0vvqgvbhrh1cfrfr05dgx0dhzdc8qzqyz9iq8bmankrmspjbxpry.nar.zst
+Compression: zstd
+FileHash: sha256:0vvqgvbhrh1cfrfr05dgx0dhzdc8qzqyz9iq8bmankrmspjbxpry
+FileSize: 1279
+NarHash: sha256:0z15713n06vdq5jzpkdsdv8qi091kmb0x7w2xgbpp48v8469sdmq
+NarSize: 3160
+References: 3d0ibbvx9dfx3lms0mdgwi6622rk1q9b-nasm-3.02.drv 897rmahvd2snxk2xrm87m64v2183pd9q-pkg-config-wrapper-0.29.2.drv b5byxnbmjkb21gz8vah9sigkfhji34s1-fix-setlocale-without-iconv.patch f4wi9zv532w1si33csnbcfcb51mr99dq-export-hip-pinfo-symbols.patch h5bslvprdd1kz1h3ax35wm6vd1k2s47s-libmpg123-1.33.7.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv ma77f4mrjij47sg8jaczcgzk3hpms52y-fix-utf8-id3-tag.patch shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv xbmz5bd4ff6w7pds6xky4637hiaj39rf-lame-4.0.tar.gz.drv
+Sig: rime-cache-1:wDeryFH4C/7oGAGq+1+y92ytVGtmHofIQqwo5gMH1Xhzsp57Z0FyGC8/EyznakbLzsDHhQsQALSW88PJClLDCQ==
+CA: text:sha256:12gnhp9v6wfmxddx0i0vr0d1khdg6808jq5mk6nfic05sx4mh9gg

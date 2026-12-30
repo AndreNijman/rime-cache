@@ -1,0 +1,10 @@
+StorePath: /nix/store/6m4lz701bgbzzbcjmm4xi9wj357civpl-ppc64-explicit-elf-abi-support.patch
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/0vihf423iv37crrj4njxhyih0j6yxfkc47g3vvvkr86whhd4l14h.nar.zst
+Compression: zstd
+FileHash: sha256:0vihf423iv37crrj4njxhyih0j6yxfkc47g3vvvkr86whhd4l14h
+FileSize: 719
+NarHash: sha256:0g99wci5kwf61c0g7gk251pirsc2sp7yygc3zknhw39y8wii4brj
+NarSize: 1696
+References: 
+Sig: rime-cache-1:xsWbzcLB1JNi+4KYYxnIUicUAKN0ZzoieKnTaphZmmkGWkwIZgtAknHGdKQPv0AJwoJ72jATC9lp9xoc3+hPDA==
+CA: fixed:r:sha256:0g99wci5kwf61c0g7gk251pirsc2sp7yygc3zknhw39y8wii4brj

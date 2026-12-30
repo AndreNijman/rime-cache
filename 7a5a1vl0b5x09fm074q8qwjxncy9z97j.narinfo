@@ -1,0 +1,10 @@
+StorePath: /nix/store/7a5a1vl0b5x09fm074q8qwjxncy9z97j-jre-generate-cacerts.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/1amn5glna20sc455fvfri1mk8ga9ccqmzpasnqb35l3xfx8q6x9v.nar.zst
+Compression: zstd
+FileHash: sha256:1amn5glna20sc455fvfri1mk8ga9ccqmzpasnqb35l3xfx8q6x9v
+FileSize: 1481
+NarHash: sha256:1xiz4pdz0w20f355i68gdqrgfvyjq5w0ddpvfzvrhp7wsq8zx1dw
+NarSize: 3576
+References: 0ra9xy125axnlzs314rxv3d4w771j194-perl-5.42.3-env.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh pyrmc40lx9xa6i6css2ifnkiznpapmcg-generate-cacerts.pl shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vgm993yji09knnjhc74xhf29ixgy8z77-make-binary-wrapper-hook.drv wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:FV7Z9KrM83TBuLyjJMOJ85cf/AZ7k4oPfGkVQ+AqY+SuRTa8BU5T896e3KKZzQPMYNR11EEAfyVXq30DbuO0Bg==
+CA: text:sha256:0i2d04ixrdbzvi5q69bqv63457q2d6hblzk4j110fykaxf4ns71w

@@ -1,0 +1,10 @@
+StorePath: /nix/store/miknw5kb4b5h3mgvz1pmdqq0czrg23s0-libproxy-0.5.12.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/11hqbhiqncn4j42c9bdkvjfrsag6ln3m1mcn7mwwng9vxv8jp8pr.nar.zst
+Compression: zstd
+FileHash: sha256:11hqbhiqncn4j42c9bdkvjfrsag6ln3m1mcn7mwwng9vxv8jp8pr
+FileSize: 2013
+NarHash: sha256:0vl388kvrhh36b3v8b1nnnqh2vfdwrkrw1c6ynw33i1cq8iims11
+NarSize: 4672
+References: 4c6gzczs7fn34jqqxqfm0a4rfs03c9d9-meson-1.12.1.drv 897rmahvd2snxk2xrm87m64v2183pd9q-pkg-config-wrapper-0.29.2.drv 8fc08dvv689yh1gx8f5fjlq54yjz8dfx-curl-8.24.0.drv hlwjj5w1m2mb5524ajsld9gcrwzr8hll-duktape-2.7.0.drv im64jw6k7nf4bqgx8a3wrs09wr9xf2jl-gobject-introspection-wrapped-1.86.0.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh l9sq83x8c062k1bd9lkp0zfggazxmby2-gsettings-desktop-schemas-51.0.drv lcbw02cgcqq0yxfbrrmg5qblg47csmgv-skip-gsettings-detection.patch lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv pchml5wnvijjwjrydwd0l46a5rplxsw7-gi-docgen-2026.1.drv qpsrma1s6q4j85hcwm7fd1ibnd2vrb0r-hardcode-gsettings.patch.drv rwwahlmnx0n0yfs57nwkn5c1d5dfm9j3-ninja-1.13.2.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh snzl9l9n2yiqv370lwy3qmdxwgqzhf9p-source.drv v0y0az3ngfjajkj2cdgnr5k6sra9zsq9-glib-2.90.1.drv wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv yianhghs2akb576y8sck762jnfnqhs32-vala-0.56.19.drv
+Sig: rime-cache-1:tZlEx/l0x1OkEo4dgPmVtaYLhNtzbnRnXIQPHIe4Nvel84N9hOFXfY51gOuv30Pm2Nd8FIaXBYb4OfJbgafMCQ==
+CA: text:sha256:19lxpb6hv3cpz8553dxpcfwjvamrsvhcx4af98v0kzn6k64hq1kf

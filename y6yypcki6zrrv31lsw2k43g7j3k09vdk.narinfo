@@ -1,0 +1,10 @@
+StorePath: /nix/store/y6yypcki6zrrv31lsw2k43g7j3k09vdk-xvfb-run-1+g87f6705.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/004arm97gjkq5c4hz34xig6n4ww8fxz3s4jhxfai96cmn2i078s2.nar.zst
+Compression: zstd
+FileHash: sha256:004arm97gjkq5c4hz34xig6n4ww8fxz3s4jhxfai96cmn2i078s2
+FileSize: 1705
+NarHash: sha256:0043q86dldawz57v7qvh6dfw0rcq9hk2yb5zgl9lj6mvy19f3fjy
+NarSize: 3848
+References: 1aycqkmc1rzqqhrhghw4k0z0rgkpnyyk-xauth-1.1.5.drv 2yx0ywmbrr6qvqfvx72mjidaqdspcglh-make-shell-wrapper-hook.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv 9yhdfawjqnmsm4g3g4ax16hwdg9p0r1c-gawk-5.4.2.drv by574sn4h6wp6vcmlsdjw1z4fs5li4hl-source.drv ddqbx27bx2lm3q9z71p640arfp83s798-fonts.conf.drv i79nkjpqg5z4xqh8bnjdmq74pk62wrlf-xterm-414.drv ixd3x1xh140nvrs688mvh8kbhb04l0b0-getopt-1.1.6.drv k91517n06bdaz96qmv6fh32z5ydalzyc-which-2.25.drv kdddddb9v5jgypyz47sb0h0ss9cy8jgb-install-shell-files.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lfmirdvi18nnx6imma549w5a4p878v8n-xvfb-21.1.25.drv m32yd9hk6h7qcba40p7bwhz2axzj0q03-coreutils-9.12.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv zgh0iymq230b9yncv7cz8cp5k0yz4sgc-util-linux-2.42.4.drv
+Sig: rime-cache-1:vjtwTDqDNwuxxeGVRzTSvVPp4NDy/qsNGe6+yWRyxU9DHDCRrfdZ2+dMgj/w3G49zn4/Ko0G26rWSjqKbn0GBA==
+CA: text:sha256:0gn483fmcdxw0ahi7wh26s4wwr743qrn2l97v6cbfwhrs3dsr4d9

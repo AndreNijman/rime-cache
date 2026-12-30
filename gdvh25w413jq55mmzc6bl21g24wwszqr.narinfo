@@ -1,0 +1,10 @@
+StorePath: /nix/store/gdvh25w413jq55mmzc6bl21g24wwszqr-pkgconf-wrapper-3.0.11.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/17bmmlxqgh9pblgvr155mld1blly1r6p8lac8gfn0v4nm99yjpdy.nar.zst
+Compression: zstd
+FileHash: sha256:17bmmlxqgh9pblgvr155mld1blly1r6p8lac8gfn0v4nm99yjpdy
+FileSize: 1673
+NarHash: sha256:0xdwpdxgphwg0y6fkbxnd2cblcxn3mrgg3l6dr0wskqdsbj8576s
+NarSize: 4480
+References: 0wnr6v0wkzcl2lv93i4vzqaf5zjr3azh-utils.bash.drv 1h3dpd9w730i9bqspa2dz8llm6sqvlan-pkgs-config-setup-hook.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv ax6bq3bc0jkim8nfzv806xdq347qrfy3-add-flags.sh.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lypyhrdqir7lhwhsvrr1cp85ywh3dhas-pkg-config-wrapper.sh r0y42qdpgy0ayr4kcfc4nijbgajbr03h-pkgconf-3.0.11.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv zy3017mrgcmcrwn8pjd6hilv1x3ik3wx-pkg-config-role-hook.drv
+Sig: rime-cache-1:xADO0UdZhKHStzKFNJFT1ysZXYIej3xIAcJnXKGImiOaxSnLMvORjaiF9pVdAgZ7t0+UKrr059SWaXawORhBBg==
+CA: text:sha256:14j3f31zwynlrp21hp9195gkydb65mj1wmqs1ksy2j2xk2622ddd

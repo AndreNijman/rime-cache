@@ -1,0 +1,10 @@
+StorePath: /nix/store/3k97sky5iip2id882zmzinarj0niw2hr-unit-nfs-idmapd.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0n0wrffr3yky0vj7knrsvaj9rm11rhryp2vhjmxzydj4pkj2gydy.nar.zst
+Compression: zstd
+FileHash: sha256:0n0wrffr3yky0vj7knrsvaj9rm11rhryp2vhjmxzydj4pkj2gydy
+FileSize: 570
+NarHash: sha256:1idab9np4prbfid9rhqzs3ly0f6z9y4l687ar1jdw83x4n4mi6y6
+NarSize: 1272
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 hsagi7rl33h3flqr2lg3pbiqgaqgr7d5-X-Restart-Triggers-nfs-idmapd k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: v9wyjh10fcc09a4cidgcb5k08aqgndyz-unit-nfs-idmapd.service.drv
+Sig: rime-cache-1:dCxNAQg7YLxwHEJaP1mT6rxpDC4ZLbHeE3NEscf5WVpruzKA7inJI9OwtCDKK1dA9H29IrfRR3Xv461e2aL3CA==

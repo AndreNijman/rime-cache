@@ -1,0 +1,10 @@
+StorePath: /nix/store/g6jmb43lmqw5r4yhparvxfiw5qcx2qcf-unit-kmsconvt-.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/00a4w53qqg7yvdkw109q9gfvi2847yv33kz6ygczadcj73ibh8is.nar.zst
+Compression: zstd
+FileHash: sha256:00a4w53qqg7yvdkw109q9gfvi2847yv33kz6ygczadcj73ibh8is
+FileSize: 768
+NarHash: sha256:1bac477jf7cvqf0lhmhlwjwnds4njiw748l3xl1a4gm36894mlcc
+NarSize: 1576
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 6vnw19bdcrwj8bqa4p19x6a9x25l6v7l-kmscon-10.1.3 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 qcsy4ph0p9mbmdfmlfzkfr9mjrvwjbvm-kmscon-login rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2 w5nbc6l3vn0ga7yka9bzzz3axxnj11zf-kmscon-config yq2cmbglk9np1z2li4bj5lrmwwilsl9r-xkeyboard-config-2.49
+Deriver: j8kfan7zg8jd9llxjkmh0v1pvd5m6fai-unit-kmsconvt-.service.drv
+Sig: rime-cache-1:enaUXP+JN/tmzjxgHA7qmqDrf4e4Lb92OeVEIPSetsraCgxEds+t19pq5O8SETt+hDM3s7H3pw4Ir5mApbU0Bw==

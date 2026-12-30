@@ -1,0 +1,10 @@
+StorePath: /nix/store/p9vyic6f05n281q5078nc1ykjsiz0l65-yara-4.6.0.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0fq608y871gq8vr4cq5rydyqxdli0smrg6kgl29mbgb8mrd0mxaa.nar.zst
+Compression: zstd
+FileHash: sha256:0fq608y871gq8vr4cq5rydyqxdli0smrg6kgl29mbgb8mrd0mxaa
+FileSize: 1223
+NarHash: sha256:05a0ch9y2v63p1wcd2hbh52q42pnpzidipbpvp4lj5r2b7fh8qnq
+NarSize: 2712
+References: 1yy5k8ghxx742l5pkzprbppf6hl4ihf9-source.drv 2c7g4d1a3xwl8x0rml54xynqg3n0d39k-openssl-3.5.10.drv 2qdivh0p6ynnmsrhigg5w1kpib23swhg-autoreconf-hook.drv 3dlpk683x65p7d7k88nsiw5h9a6fgi30-protobuf-c-1.5.2.drv 897rmahvd2snxk2xrm87m64v2183pd9q-pkg-config-wrapper-0.29.2.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv wzj4waw6dmx1i09f3mwsy8b17aksvkh3-jansson-2.15.1.drv yyyd868r56yam6higbm5swikf00695x5-file-5.48.drv
+Sig: rime-cache-1:5rCLlcrmSNRedqzi1aXTWSo31+93dZbl0PTpQc2Br0Juv16XjAcYZpCf7RuKXoMXnYyd88iZHOfJtmxpcQQQDQ==
+CA: text:sha256:1sndy1iym8iyy2w9h0sb843nh51k0djsnr7vv5cxhlbvg48apwca

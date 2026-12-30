@@ -1,0 +1,10 @@
+StorePath: /nix/store/wq7ss2f1dzd5921qxlnbv0p4p5qbp2nh-unit-usbmuxd.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/00fgp4gx61flyjbl77j5laa2gay292f68ckkws4216v9z5k1g1lr.nar.zst
+Compression: zstd
+FileHash: sha256:00fgp4gx61flyjbl77j5laa2gay292f68ckkws4216v9z5k1g1lr
+FileSize: 675
+NarHash: sha256:078v6bf6bcw6370jlw3imk1kgs46kb56jr8c244pf0xx2kin49fd
+NarSize: 1480
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rdrf660vc08zp4gl7hq6ba9hanchkz74-usbmuxd-1.1.1+date=2025-12-06 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: 3rn79mcnd7xz066kmwbya40cvi9z1jph-unit-usbmuxd.service.drv
+Sig: rime-cache-1:0Qth8DHLa+RAEm6pZlIaSiGlYZ4+0Wk+OkzofWuN5qSgvecAX7u3Jn8TuyUXWcfGI2a2Ja2tFlB0X/VfKxssBg==

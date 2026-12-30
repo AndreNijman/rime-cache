@@ -1,0 +1,10 @@
+StorePath: /nix/store/3vz3cddll5z6nmx8j3632b2q29g6yf5y-unit-mpris-proxy.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/1b27kxmh3kqghicq32vfkkbjasjwiw13pr0js2xs3xyagdnmw11h.nar.zst
+Compression: zstd
+FileHash: sha256:1b27kxmh3kqghicq32vfkkbjasjwiw13pr0js2xs3xyagdnmw11h
+FileSize: 562
+NarHash: sha256:0byw3v7i55g0fl626i2a681haia6m28qz2kg7qrfwcja7r40p9xf
+NarSize: 1232
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: f2hvkyip3xn0mkjwpxa2l4f81pkabr5f-unit-mpris-proxy.service.drv
+Sig: rime-cache-1:HYsNxOqT5AHRiAFpl+sfsMUBEuLhahEkSCazIVOuBqm/YZY/ardnHNwXwsZ1iVQPPZzROxdyyGinyOhlPcNBCQ==

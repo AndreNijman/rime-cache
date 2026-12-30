@@ -1,0 +1,10 @@
+StorePath: /nix/store/sgc0qhm7vriqbjy72611v6y9hiakwm78-libopus-1.6.1.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0dwswz0qmyxm4bncx6h48wlgha9gsqa6fh4bd5b3yd6f7sgfg486.nar.zst
+Compression: zstd
+FileHash: sha256:0dwswz0qmyxm4bncx6h48wlgha9gsqa6fh4bd5b3yd6f7sgfg486
+FileSize: 1262
+NarHash: sha256:0xw0qd9fs52gv5pwig07g10j2wxr5i5ihi4crwzyary0pk5sg4s4
+NarSize: 2896
+References: 2v6krwpx2md777nz6vr7irva5mxva5wk-python3-3.14.11.drv 3ca5s98ga2f6n91yc6rww29bl1sjbp70-test-timeout.patch 4c6gzczs7fn34jqqxqfm0a4rfs03c9d9-meson-1.12.1.drv 7wkl41ifc3ixk8b5h5b7y9c3d1clk879-source.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv rwwahlmnx0n0yfs57nwkn5c1d5dfm9j3-ninja-1.13.2.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv x53sivngfn4mngkc4q10l1di1p173hhp-opus-models-a5177ec6fb7d15058e99e57029746100121f68e4890b1467d4094aa336b6013e.drv
+Sig: rime-cache-1:OSOSnTFc7cVVebe/dFiVV94/ChNShJsBnBRUatShmPuZkH/u8yT88yQPIy0Fc1CMcsKBH8a+DjZQoVj/l9g8CQ==
+CA: text:sha256:0gr6xln8fpnaa5dvv19qcxxy4y37qpf52da8p1z20y5f93qc1c6d

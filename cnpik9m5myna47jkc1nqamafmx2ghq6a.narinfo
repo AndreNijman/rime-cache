@@ -1,0 +1,10 @@
+StorePath: /nix/store/cnpik9m5myna47jkc1nqamafmx2ghq6a-unit-network-local-commands.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1kfxydkhap96aq91z5il28zilfkphzl9x3mc41l8mvx39i505pc3.nar.zst
+Compression: zstd
+FileHash: sha256:1kfxydkhap96aq91z5il28zilfkphzl9x3mc41l8mvx39i505pc3
+FileSize: 733
+NarHash: sha256:1mlpw5rxzi3bzlgdshxb3g4zan7a8gvwz7nyrgqla6nzjr45yyqp
+NarSize: 1664
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 cwbsmhrwnr0whj1z3ycglvsg4zgbrapj-iproute2-7.3.0 k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2 yld92cq9a73625q19gxsv2cs05n77s3j-unit-script-network-local-commands-start
+Deriver: f1fd8dj9gpkg2qfg8yg9lzrmh0kyvi6j-unit-network-local-commands.service.drv
+Sig: rime-cache-1:S2xL6rZNUMd+v8ScpGMrqNk/2CTB6dpjwuJqv3CT8UdyuafQdWwxW8k2ihCMrudvJ3FBuhXK+XER1PP3FJG8AQ==

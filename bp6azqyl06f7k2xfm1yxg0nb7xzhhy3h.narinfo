@@ -1,0 +1,10 @@
+StorePath: /nix/store/bp6azqyl06f7k2xfm1yxg0nb7xzhhy3h-qttools-6.12.1.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/04n4c1gpg8r4dzzxa4x8x5p7mp4n0pbs6ph6cyzbm0b6g9mmmqpd.nar.zst
+Compression: zstd
+FileHash: sha256:04n4c1gpg8r4dzzxa4x8x5p7mp4n0pbs6ph6cyzbm0b6g9mmmqpd
+FileSize: 1521
+NarHash: sha256:16i0rqbgi7vb35nyn4bgfk4lvd64s5rz459lxpa3m6jwkcpmjwjz
+NarSize: 3608
+References: 897rmahvd2snxk2xrm87m64v2183pd9q-pkg-config-wrapper-0.29.2.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv m95issibmpqhvks84625963cqbfps7iz-qttools-everywhere-src-6.12.1.tar.xz.drv pyyh9c74n5cw79cqv7ky7xq1jrnpf3g5-qtbase-6.12.1.drv r989dk196nl9frhnfsa1lb7knhbyjxw6-separate-debug-info.sh rwwahlmnx0n0yfs57nwkn5c1d5dfm9j3-ninja-1.13.2.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh sivr2r3ns5zvr2ixq72gqrgw0aw2g13n-perl-5.42.3.drv wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv yryjsv24bc7ksb5pj7hk8jh2rz0yj09g-cmake-4.5.1.drv
+Sig: rime-cache-1:zAod6CBYddy56FZZHapBa2v9O34jBELJVODNEdndn/zfQXSMK38ocjY26Mddgjsr9aRmHZMVUcIUAc19u4CWAQ==
+CA: text:sha256:0dk83byxijrhqk4ng0ccbwk6315ig7hsn006spx3y1y8y73lgdci

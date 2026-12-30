@@ -1,0 +1,10 @@
+StorePath: /nix/store/anccg7r5876hv1h3ha57gac2hibs18zl-resholve-0.10.7.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/15s8yrxj3cam4kmb2ryf8h8z4wyhk792ny7riihfym8dlrnv6wcp.nar.zst
+Compression: zstd
+FileHash: sha256:15s8yrxj3cam4kmb2ryf8h8z4wyhk792ny7riihfym8dlrnv6wcp
+FileSize: 1949
+NarHash: sha256:1a3xw82n9dc7dz9482xaqcxx8l89ym07jlp9a1m5wh9yj9psc0wc
+NarSize: 4704
+References: 7dnhi74m7zph7hqa4yl2fahxb9m0ilax-wrap-python-hook.drv 7rf08gwyckjyxsb8zysk0l90xggkxbzv-setuptools-build-hook.drv 823c3nc6sgcpkam0zpz94qgp68nx38s3-python-2.7.18.12.drv 9rj88wn84wqlvdrkb4gq3y520cf2zimx-python-imports-check-hook.sh.drv 9yhdfawjqnmsm4g3g4ax16hwdg9p0r1c-gawk-5.4.2.drv b7h3yzz3amfbzia619f12p0z91q0mb2z-pip-install-hook.drv cxrlyz1ahm7w4gr5h03s4cvaj622nrgz-python-output-dist-hook.drv d0rmip5i11lw8xrjvqa3shcl6rjixrf5-python-catch-conflicts-hook.drv d9b24ksv70i1lmlm832a6isyykfrrab2-python2.7-configargparse-1.5.3.drv jnhh7q21z657vixr6v78rhjaxaxck20n-source.drv kbvlq6llwa0q1y9ssb1fyr05m2klmhjh-python2.7-oildev-unstable-2024-02-26.drv kdddddb9v5jgypyz47sb0h0ss9cy8jgb-install-shell-files.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv mmv446z0599fa8y76zfh5d9d84l4yd0f-python2.7-sedparse-0.1.2.drv q15snnn72pzylvkggg0g4ca4gxl34fif-ensure-newer-sources-hook.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vkmc98xcrkj6idcg6r5gib48y1apv2cd-python-remove-tests-dir-hook.drv wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv zcfh7wwp4gsgd92yb1zfk23152f5rljw-python-remove-bin-bytecode-hook.drv
+Sig: rime-cache-1:7za0xBml1nxfBwRBqiEvyBEG7H+DyQhDeKY2IsJkooN64DmimJNvJ/coHc2kCOCtAqIYz65r/rbfaEBfvDwWBw==
+CA: text:sha256:18iz7wbypipzdwhkwm7vwqaasijz2yqsk6x5bv4a9x2pzmf7nysr

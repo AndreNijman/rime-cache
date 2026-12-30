@@ -1,0 +1,10 @@
+StorePath: /nix/store/s05pkzqblcwyhmqgr3n6vv79mg9kahv6-zram-generator.conf
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/1a2l497vrxgjxi5w1mjimi22f2lx1mvl7ifjbzwhapsr01r2riiv.nar.zst
+Compression: zstd
+FileHash: sha256:1a2l497vrxgjxi5w1mjimi22f2lx1mvl7ifjbzwhapsr01r2riiv
+FileSize: 162
+NarHash: sha256:1a24jg32qdn805rnanp6cga1j4jd729zqsm2bpyzvrwl4c7yz0x6
+NarSize: 224
+References: 
+Deriver: bw2apwjwpi5dgrq85sa4zl273686z0ck-zram-generator.conf.drv
+Sig: rime-cache-1:CoomiBGAXS0+5Fv37lsaf+94A/DUzVVW6YHqBGwrqY4lWhsyhEGC86bJd2T+GfdGP2LviePCNrkVzGfwwywtDQ==

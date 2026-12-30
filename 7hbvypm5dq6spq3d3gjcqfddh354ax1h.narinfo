@@ -1,0 +1,10 @@
+StorePath: /nix/store/7hbvypm5dq6spq3d3gjcqfddh354ax1h-libepoxy-1.5.10.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0g9h1ba5np5vgzj38sny7b8psbqg93cc94hffiyzyrxvllyz2rxy.nar.zst
+Compression: zstd
+FileHash: sha256:0g9h1ba5np5vgzj38sny7b8psbqg93cc94hffiyzyrxvllyz2rxy
+FileSize: 1392
+NarHash: sha256:09kc50gwkqmg7pqsfyidqn5f6208571lqcp9050r0v6w2gw81v3v
+NarSize: 3312
+References: 0bg3hgr1b0hhngnwka6kxr0qz6c62wqn-source.drv 2v6krwpx2md777nz6vr7irva5mxva5wk-python3-3.14.11.drv 4c6gzczs7fn34jqqxqfm0a4rfs03c9d9-meson-1.12.1.drv 796dnsf95f3yi1sd4gcsl6ijcknvlxq0-libgl-path.patch 897rmahvd2snxk2xrm87m64v2183pd9q-pkg-config-wrapper-0.29.2.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv p8f074qwsd3rj6689wrwm1iqpdhx6xdq-libx11-1.8.14.drv qp6qhjqdcz4g8yl7yi5n9in0rvny9naq-util-macros-1.20.2.drv rwwahlmnx0n0yfs57nwkn5c1d5dfm9j3-ninja-1.13.2.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv z09b3qbr61gjqyarzga8v0ni3ifw0y17-libglvnd-1.7.0.drv
+Sig: rime-cache-1:Jxx8MHq73tcAl2PWfn9ZNLwiK9+fMqbgrr9uEhQpSjXVD+s8JIi6Bsnaocgq5YeAHx0E9+aOvms/Gbhlah/qAw==
+CA: text:sha256:0ihgql3vp0hyn7091788ikr3niv0mfjlbsr5770pdmcnvv01np39

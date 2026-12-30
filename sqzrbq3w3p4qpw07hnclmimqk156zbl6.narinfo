@@ -1,0 +1,10 @@
+StorePath: /nix/store/sqzrbq3w3p4qpw07hnclmimqk156zbl6-unit-wayland-wm-.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1ycc9s3970bn9xz81x8gcd33dd2cb0fjybl6073ri4f5nzjrb46i.nar.zst
+Compression: zstd
+FileHash: sha256:1ycc9s3970bn9xz81x8gcd33dd2cb0fjybl6073ri4f5nzjrb46i
+FileSize: 324
+NarHash: sha256:0v92ppjy50qwfwvg7wxsqph3764xv39pbqp4j7h15q3iixgg05an
+NarSize: 552
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f
+Deriver: a2i5psh743f4z1cvx23qwc0x12fvvppz-unit-wayland-wm-.service.drv
+Sig: rime-cache-1:wRwh3XMLBGodfxJtGC93wCF2xI71+Im5icQVOjLkmqFhgaKPOGv5CGoXlsddcpagQYvpsvE10JrHT8CzyjoUDw==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/mf0jy2k28xjgnv635x6asfrwvfsvsmz0-unit-systemd-random-seed.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/19zwyakji7360z15hay7qk1204n1jlpdqc8q2pz8bp8hwmcbbjby.nar.zst
+Compression: zstd
+FileHash: sha256:19zwyakji7360z15hay7qk1204n1jlpdqc8q2pz8bp8hwmcbbjby
+FileSize: 538
+NarHash: sha256:0lvkm79036yp6vl3j7xvxibq833jgd2q6yijd4a6w41qxcmwh7jd
+NarSize: 1208
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: k2zsilfzapj7l48fcgk9h0cvrpszp725-unit-systemd-random-seed.service.drv
+Sig: rime-cache-1:NikjygdWjkd2r5ln88lOMnua4+8LEA5mYQcwwcLkGWr6UGhrELQydSDIzIrXHqGkRqBr+DfKqYxJ8X0njMj1Cg==

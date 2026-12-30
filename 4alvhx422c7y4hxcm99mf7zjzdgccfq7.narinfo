@@ -1,0 +1,10 @@
+StorePath: /nix/store/4alvhx422c7y4hxcm99mf7zjzdgccfq7-merve-1.2.2.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/12rrfznrfdqrglryd6sgi18rkwwvl6mm7wbw8ir0d3hwxv0icaxk.nar.zst
+Compression: zstd
+FileHash: sha256:12rrfznrfdqrglryd6sgi18rkwwvl6mm7wbw8ir0d3hwxv0icaxk
+FileSize: 1099
+NarHash: sha256:0pqg2x68d9m0857p074813ndlw94f2ynqys4fi3gmrc2kr3hvp4z
+NarSize: 2496
+References: 48zx9nfzq3j4ng5xqgna0yzrsbvj3nb0-validate-pkg-config.drv 49nxdpaax15kybl2g513pyilkmh3jp2n-source.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv pkjc4kvzj2c4xr814zz8zrh9ra0vxba4-gtest-1.18.0.drv pl8s6ayg3118y2szqyrqyw2bsg3vn1gf-simdutf-9.4.0.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv yryjsv24bc7ksb5pj7hk8jh2rz0yj09g-cmake-4.5.1.drv
+Sig: rime-cache-1:pc+o1ZYvZneJq6MOuNEKOJZLXfQrpPp6nFCk4NQQN9g44hyneZ75grblkWe8VDV7PPaFVMgcLAlkzLP+MDHBDg==
+CA: text:sha256:0pi6mnc0fwav3s688qxyz89yjfrhsv552hivvqrnw4ss78kawlvl

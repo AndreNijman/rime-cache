@@ -1,0 +1,10 @@
+StorePath: /nix/store/1h3dpd9w730i9bqspa2dz8llm6sqvlan-pkgs-config-setup-hook.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1w7bav16l8ld93l5zwa5rgighdq1d9hkyz3vqbjg9vcazgrry1lh.nar.zst
+Compression: zstd
+FileHash: sha256:1w7bav16l8ld93l5zwa5rgighdq1d9hkyz3vqbjg9vcazgrry1lh
+FileSize: 849
+NarHash: sha256:12vgzfdb2nskfpsaqfgwhh0pbk57pddq37j7j8xv10b4fwfdi816
+NarSize: 2176
+References: 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv c4akajrb4jg50k72jw7zfbyv8z139ri0-setup-hook.sh l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:kcMPVODGdBpeEecWdBfx4wrNk39ESqDdnEOqgoZtT5yvY19MPIKfEKWLVZMvveMGCTNikK/lQrZR65Am63ITCw==
+CA: text:sha256:0cnb2347vpxrs8j9yl48zkxx5apyz8xjjnx2yn9d679fcczpzxcy

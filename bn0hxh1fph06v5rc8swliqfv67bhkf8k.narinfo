@@ -1,0 +1,10 @@
+StorePath: /nix/store/bn0hxh1fph06v5rc8swliqfv67bhkf8k-spandsp-0.0.6.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/10crrr49xj8bw5cndmprf8fmd9x755knxbfp91cfj8j66fxs3mj6.nar.zst
+Compression: zstd
+FileHash: sha256:10crrr49xj8bw5cndmprf8fmd9x755knxbfp91cfj8j66fxs3mj6
+FileSize: 2992
+NarHash: sha256:0bjakrmjkhxli69b025zsd0akdijjd4x1drl8zqx4va4d9pc4hwg
+NarSize: 7312
+References: 05rjd3zgkv43bc8wvm7sxl4pw712l61f-libsndfile-1.2.2.drv 0ic0jjg4wz36szrf4aj80p8cfkl2d3ir-netpbm-11.16.4.drv 0si5q69fb436ki1s69qxmclb9pyv88qv-1f810894804d3fa61ab3fc2f3feb0599145a3436.patch.drv 2cvsc2vcvdabnlvj0ivwf2zydm7ni897-libtool-2.6.2.drv 3r3dvxxb7n6hkqwd7h8zq39xpy4rvbgk-gcc-wrapper-16.2.0.drv 48ihr8r3x17167sy27hw1vffgj4ln3f2-Fix-tests-pcap_parse-build-on-musl.patch 4nyhd0vvdkp87swbaypm388rfj4vzglm-libtiff-4.7.2.drv 9ki4ysgwdx7fdc4h9fg5af9c4ql6cihw-fftw-double-3.3.11.drv axl9qgy1n8wk4kq33gba2hm7687zqzg4-Check-for-feenableexcept-explicitly.patch cykgdkmwn584y5q0bv0wp9jwy20izsj5-audiofile-0.3.6.drv frdhf13syy4d752pv0cmm56zf40l617n-f7b96b08db148763039cf3459d0e00da9636eb92.patch.drv ha2ai4jgdbrvprfvc2zqyamg04msl1lv-libpcap-1.10.7.drv k91517n06bdaz96qmv6fh32z5ydalzyc-which-2.25.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv n9qjjlvld6jp3z68fcl0jjz0srbgx2ia-autoconf-2.73.drv r47z6bqyiq9wkjz94r709xqxa2fxva1r-automake-1.20.drv rwph08a4zjyh2xg0pqkcnqx581y0iira-libxml2-2.15.4.drv sglxfm6fbf335yr8rbdqw0rnklrdyql0-sox-14.9.0.1.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh szki7xy13j3cq1sih4n3wgizh0wzdp1p-spandsp-0.0.6.tar.gz.drv wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv ync0k2gpblgk0rnk4623ms39rz0bf37j-fix-bit-operations-ub.patch ypy98zpv2xvx38zmqg1f592w76lg04dg-f47bcdc301fbddad44e918939eed1b361882f740.patch.drv zgh0iymq230b9yncv7cz8cp5k0yz4sgc-util-linux-2.42.4.drv
+Sig: rime-cache-1:8yINLY/N5Bkw6uVxrdX3KxLFJnvCT2q/5FmrThx/HHJ7LwvbJ9bDaFjn+siU1RBU7H1gvZ6ukfa9MJNhctgmDg==
+CA: text:sha256:17g3d511v4fphdlncr3ia11187s7m90zia98r26f4v3xjf933ihh

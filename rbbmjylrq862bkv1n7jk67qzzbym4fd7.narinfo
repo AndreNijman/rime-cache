@@ -1,0 +1,10 @@
+StorePath: /nix/store/rbbmjylrq862bkv1n7jk67qzzbym4fd7-libbluray-1.4.1.tar.xz.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1sd44k1935x0grsq7q3h6bhkinq8dc605y486kjf142gk7vm03vf.nar.zst
+Compression: zstd
+FileHash: sha256:1sd44k1935x0grsq7q3h6bhkinq8dc605y486kjf142gk7vm03vf
+FileSize: 1398
+NarHash: sha256:196gxam46sh68n238cqsb4agwws42v572vmirxzvq6gx6lfhy10r
+NarSize: 3640
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:W2mEe/fV2AOUJDjitlivH7AUEHM7s7o+s3pzwl1pMJ5W+davm4VWFo03pVNyCcPM1pXu+j62q86e8AeyU8JOAw==
+CA: text:sha256:1vcf93h1mm0h55mdzav60prh9nigd3jd82lnk4ajqbcvkpgi0bdp

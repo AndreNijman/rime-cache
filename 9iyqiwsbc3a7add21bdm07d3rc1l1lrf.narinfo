@@ -1,0 +1,10 @@
+StorePath: /nix/store/9iyqiwsbc3a7add21bdm07d3rc1l1lrf-unit-rtkit-daemon.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/12aghm3k9lr92ha9fzch3riknw84qcp9wp4ddxrq1mx33jcvkin4.nar.zst
+Compression: zstd
+FileHash: sha256:12aghm3k9lr92ha9fzch3riknw84qcp9wp4ddxrq1mx33jcvkin4
+FileSize: 852
+NarHash: sha256:038m1kxbg71xxcvd54x1mjayx7gz2g04122036fbwjgicgjzgkxh
+NarSize: 1856
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 jzk3hzwm2jn6ydqa0ki8b6jq9iira25i-rtkit-0.14 k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: 8zkf4ykxgld38dfhyzs3ghvl3viwp4iz-unit-rtkit-daemon.service.drv
+Sig: rime-cache-1:xycMxym/TFnxU/4X6ZASfdYRsgVBz4ji70rpZJ2ecyGxEc+THebyKp7IyyV15oXO8EU5RtOo/MNXd/jq+f1UDg==

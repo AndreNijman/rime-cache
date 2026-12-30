@@ -1,0 +1,10 @@
+StorePath: /nix/store/83d9p8ivh0aalb9c8m2mqifpp9x21nd8-tectonic-0.17.0-vendor.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1w4b6kbqwqnh97jj2nkafmvbp6jiqmvq3v9rgvszqypw28yqkvcj.nar.zst
+Compression: zstd
+FileHash: sha256:1w4b6kbqwqnh97jj2nkafmvbp6jiqmvq3v9rgvszqypw28yqkvcj
+FileSize: 1010
+NarHash: sha256:0qff3iy0y5was0qk021g0cj5q3dg8zphx4g9j47xcyr1qf8jl8is
+NarSize: 2416
+References: 7hxl62i1rizdzp2zsp6rr5lj4hqns3c4-fetch-cargo-vendor-util.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv bzmcplkbk9bk9r2rsh7j8rxh3xiwkijv-replace-workspace-values.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh pa89gr5841wqimz0ifs0adbhgxv02cr6-cargo-1.100.1.drv qlnzy2n9am01f60wwm1h5kch1hkyz924-tectonic-0.17.0-vendor-staging.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:4flYHcHOsjtkaFcDvhp+DMV7U5N1xBG0PsOh4J3BmfSn7DWTtPLyzYgUG+3s9qLpCral6hUsjah/J7tLxmuVAQ==
+CA: text:sha256:0mgl7xza441x9s3ykbib8v263bgs175758n79mc9sgp0vnz27shl

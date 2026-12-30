@@ -1,0 +1,10 @@
+StorePath: /nix/store/p0ngcl1xlbbnwsd73lh0mgsqclddgvd1-libxcb-wm-0.4.2.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/063hdc2irvqqdkf3mz8cvcgvmad1zy5xizch76hb8sp096py5dlx.nar.zst
+Compression: zstd
+FileHash: sha256:063hdc2irvqqdkf3mz8cvcgvmad1zy5xizch76hb8sp096py5dlx
+FileSize: 1047
+NarHash: sha256:0yv0fnpzn8995fwgdqrs25zqfqm48w1zhpi7w893l8bws93frmfc
+NarSize: 2544
+References: 63fwkcxq041s53d8n9i0415l1bfm4sy3-xcb-util-wm-0.4.2.tar.xz.drv 6gip8f3ab295iwpf7ms555mg6lk47gl4-libxcb-1.17.0.drv 76spgvcl20xi05sknipq05n9d5hw39jl-xorgproto-2025.1.drv 897rmahvd2snxk2xrm87m64v2183pd9q-pkg-config-wrapper-0.29.2.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv n5227gppvi44rkjcgf3y6g8di92qpg0g-gnum4-1.4.21.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:8oEWfFCqt7n5tfmglWSwUADoyxwDdV1hzguZ9aixAzWGsEYSF0LenAS/LaMbZZi6iSUOvS74cVUKoarK3W8xDQ==
+CA: text:sha256:0d1l97p878nynb444mzr2hkp0mmcvx0vf8gnmn5rknvj9dwx5lzf

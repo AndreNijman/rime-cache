@@ -1,0 +1,10 @@
+StorePath: /nix/store/13zb70flkc960bxrsrr2mvlfha16ql53-40_suse_01-autogen-catch-race-error.patch.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/0syhgiayaxr8l0gzs420ibq0jdjzv361l3d3q0fh23cxqawa7pfj.nar.zst
+Compression: zstd
+FileHash: sha256:0syhgiayaxr8l0gzs420ibq0jdjzv361l3d3q0fh23cxqawa7pfj
+FileSize: 1442
+NarHash: sha256:0zzaqwh1504w0hpy6az1d4yf6ldps1bgg92g7mdgwwlrzvrmzqmi
+NarSize: 3808
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:Tc5x6Wih/oF4IjYMIT6UqW5lpfJ/ew6HGQHTT6s6xDYjsxIB1hfWklDDDCscJBiMI0W7+eMiLupGAn+Pc7IdBg==
+CA: text:sha256:0iqpfi5zqclpdq7r4hldaqsxws6b963qqxibnbrgwri92wc5kdra

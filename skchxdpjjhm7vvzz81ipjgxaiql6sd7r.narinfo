@@ -1,0 +1,10 @@
+StorePath: /nix/store/skchxdpjjhm7vvzz81ipjgxaiql6sd7r-jbig2dec-0.20.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/0s5v8yzyvj3jvpai25h96bminyn85yhm9cmj2sd1bc0gfy4c6yvd.nar.zst
+Compression: zstd
+FileHash: sha256:0s5v8yzyvj3jvpai25h96bminyn85yhm9cmj2sd1bc0gfy4c6yvd
+FileSize: 1128
+NarHash: sha256:0bfj6gb33cr7iwwsxmwakr1cl2z6m5yns2ychmjybqgfazs6d094
+NarSize: 2560
+References: 2cvsc2vcvdabnlvj0ivwf2zydm7ni897-libtool-2.6.2.drv 2v6krwpx2md777nz6vr7irva5mxva5wk-python3-3.14.11.drv azh59npsfqk2ncrj4qg0pzld8rwxyylv-jbig2dec-0.20.tar.gz.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv n9qjjlvld6jp3z68fcl0jjz0srbgx2ia-autoconf-2.73.drv r47z6bqyiq9wkjz94r709xqxa2fxva1r-automake-1.20.drv s8bw48nxm73lw26lbqyqvharkpjqaqxq-CVE-2026-38076.patch.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:5+YQDy8tY03tonrn+nDi3I/yYQSsFeV+c9Pj/JVEr/70osuTEXMNImeHOOBE7MywXP/6jeCfm567N6AlybX5Dg==
+CA: text:sha256:1cpkd5kkry6vfhmqc95y1866004kgwxz2k0g84nsmg4p90jsvvqf

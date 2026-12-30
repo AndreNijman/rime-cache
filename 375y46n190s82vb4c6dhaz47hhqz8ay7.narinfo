@@ -1,0 +1,10 @@
+StorePath: /nix/store/375y46n190s82vb4c6dhaz47hhqz8ay7-gnumake-4.4.1.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1zz01sg3wh2iv42qi6y9a959bz694aj0kmgb04fcr21wwa29sm1p.nar.zst
+Compression: zstd
+FileHash: sha256:1zz01sg3wh2iv42qi6y9a959bz694aj0kmgb04fcr21wwa29sm1p
+FileSize: 2007
+NarHash: sha256:1xdhj032vpzxqr49w1p7hmzd16mxgq3073kzyrn2xx0zr9y7g23h
+NarSize: 5224
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh m2p1d6gs6bb5h6zd1hxj51l8qasdvw63-patchutils-0.3.3.drv ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:exqauwRmrp/eEpKbbn1uRTOpuKq7mDo9FX84CiJg9FQv97p8JoV2oN4+aVKc1Y9UrRlsfBQgkH2LBdZOQ3g/Ag==
+CA: text:sha256:0n04hwppm3qkjlk1v3blfiki571l1acd0ndyh3m9jfh7pnanwd7g

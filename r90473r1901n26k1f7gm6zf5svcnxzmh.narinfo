@@ -1,0 +1,10 @@
+StorePath: /nix/store/r90473r1901n26k1f7gm6zf5svcnxzmh-perl-5.42.3-binlore.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1igwbcfaf7vgx5px386fcdbsv312i1439la10sv3rfwfg3n5cl85.nar.zst
+Compression: zstd
+FileHash: sha256:1igwbcfaf7vgx5px386fcdbsv312i1439la10sv3rfwfg3n5cl85
+FileSize: 1197
+NarHash: sha256:0hz3qygs81c099ijnyvfiih3xgp28554yc1dxxjglvh7i0q5ppda
+NarSize: 3800
+References: 6m2l7h1f5556gpz1y9qz353aphyc5zsr-source.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p9vyic6f05n281q5078nc1ykjsiz0l65-yara-4.6.0.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh sivr2r3ns5zvr2ixq72gqrgw0aw2g13n-perl-5.42.3.drv v5jxmpi0w6zmm6v94fd11zd9942m79lg-yallback-0.2.0.drv wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:9JpxT6E3ocOP6NAz0nHak9SvqtBx3eo1+J1DH96kifRAw5IgR6LMyfx88uJgGu36xf4ogyA2hz8iVKOIwCXPAQ==
+CA: text:sha256:0y2b4nl7m8v6pbf9pxn50iy4k92p9hccib2nch9cnzg7wsr7xkl8

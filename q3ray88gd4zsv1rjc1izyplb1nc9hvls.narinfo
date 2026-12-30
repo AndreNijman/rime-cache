@@ -1,0 +1,10 @@
+StorePath: /nix/store/q3ray88gd4zsv1rjc1izyplb1nc9hvls-unit-sleep-actions.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/15v0kyc6rid3j0ia6872l7psnv1wmrpg68yrgi03kzy63n6i502i.nar.zst
+Compression: zstd
+FileHash: sha256:15v0kyc6rid3j0ia6872l7psnv1wmrpg68yrgi03kzy63n6i502i
+FileSize: 703
+NarHash: sha256:00i44k8p7isnd4q0il8hbjdwi74rxsbawjwkc5pw541jf9v056cj
+NarSize: 1536
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 4gpikxba0qjwnz19c6qrjj01vpgff7hr-unit-script-sleep-actions-start 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2 yjjm1vc0vr65q3mh1xlsb70czavbjfb1-unit-script-sleep-actions-pre-stop
+Deriver: qlxk2zr424cmrqkfdghvn2b6yhp4g1la-unit-sleep-actions.service.drv
+Sig: rime-cache-1:25qksdlYiZ3/ri0Stq3u1iCAUNLFI7O2Mn9edCBV/To4iENQZW6ahQcYP8AbS5m+IGM800rqVN6oTm1WgvuTDQ==

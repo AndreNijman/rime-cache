@@ -1,0 +1,10 @@
+StorePath: /nix/store/1w6c4f50x2sd518cradrw7fycncva1p5-wireplumber-configs
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0026qpihb3bv1w00rfkgmrzw9gi6sz60q2qyp9ykw24bapq42mn4.nar.zst
+Compression: zstd
+FileHash: sha256:0026qpihb3bv1w00rfkgmrzw9gi6sz60q2qyp9ykw24bapq42mn4
+FileSize: 262
+NarHash: sha256:1lbrmqywxjpkgg4d059xpb9rc8hwzcngmd286a2ilwapbm7n25si
+NarSize: 1032
+References: 15b2gvqr65v9jc4vv9184bb489yqd5ra-wireplumber-extra-config rki2n0wgr7xf6g0351lmjdd10siqw4hz-wireplumber-extra-scrips
+Deriver: 5f7pkrfy9ykx2g38qcvy1cn3bwbl7x9w-wireplumber-configs.drv
+Sig: rime-cache-1:ffPovNBQLvddgG/I1PdNpYDS/oU0Oai0ksNG4njP0tyeWYs/fRWdaCmYv5Pj2QZU3H11A5cDNY480jVrXEK7BQ==

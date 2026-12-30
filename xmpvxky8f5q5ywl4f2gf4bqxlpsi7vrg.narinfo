@@ -1,0 +1,10 @@
+StorePath: /nix/store/xmpvxky8f5q5ywl4f2gf4bqxlpsi7vrg-libxkbcommon-1.13.2.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0n3syczpbk7jrl7214qgbvi2j2n8j0d3bbdb3hkyqwnl4573v9sq.nar.zst
+Compression: zstd
+FileHash: sha256:0n3syczpbk7jrl7214qgbvi2j2n8j0d3bbdb3hkyqwnl4573v9sq
+FileSize: 1934
+NarHash: sha256:1g8nwlnw2dwh4lbpk46vyl608qjlny41360zilnma05nb0lzji7b
+NarSize: 4736
+References: 291kkqyyi0fyqad129qxdbsly6rg7i3n-bison-3.8.2.drv 2v6krwpx2md777nz6vr7irva5mxva5wk-python3-3.14.11.drv 3ac3xv6rjw3az8pgd54s385lan3ld08h-xkbcomp-1.5.0.drv 3iigvy45iignhknx43qkj6ib1ip6pfp0-xkeyboard-config-2.49.drv 485imfrskh6acl5y7glpb3ykl16mrj8b-wayland-scanner-1.26.0.drv 4c6gzczs7fn34jqqxqfm0a4rfs03c9d9-meson-1.12.1.drv 59qly84zc92bahv6wh8xbvq8v42l3f50-wayland-1.26.0.drv 6gip8f3ab295iwpf7ms555mg6lk47gl4-libxcb-1.17.0.drv 7l982nyxq6q2b9x4kafw2rh04zjyi6j8-source.drv 897rmahvd2snxk2xrm87m64v2183pd9q-pkg-config-wrapper-0.29.2.drv g298fs0f82kby68sa8bqn19nqm7vl3ii-doxygen-1.17.0.drv kx3js4zln9fysccz6j0m8b0f9bavn7rl-setxkbmap-1.3.4.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lfmirdvi18nnx6imma549w5a4p878v8n-xvfb-21.1.25.drv lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv p8f074qwsd3rj6689wrwm1iqpdhx6xdq-libx11-1.8.14.drv rwph08a4zjyh2xg0pqkcnqx581y0iira-libxml2-2.15.4.drv rwwahlmnx0n0yfs57nwkn5c1d5dfm9j3-ninja-1.13.2.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh spn9alddrwbi0s776gp77q0ldgsfhacw-wayland-protocols-1.50.drv wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:jm3tv9dGPf0af4jZsML9GeEoQPgQwF1oaDppvbn+rtBUPjb34kTREadF4+u9wSujbMh6TRBQMqPoTpQ+2ccWBA==
+CA: text:sha256:09qzb5bx6csn77czm8649ssd91dvbm153k6897vbh7mgbjj7dlcs

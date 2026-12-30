@@ -1,0 +1,10 @@
+StorePath: /nix/store/5cmchyj42927nfw10qqj4zbbz379a41p-libXinerama-1.1.6.tar.xz.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/04wk23p8v9wcjyq6yrd9aglszhh6cdny09r6bzvl5ifj5smfychp.nar.zst
+Compression: zstd
+FileHash: sha256:04wk23p8v9wcjyq6yrd9aglszhh6cdny09r6bzvl5ifj5smfychp
+FileSize: 1408
+NarHash: sha256:1jysblhchy7hpmspi4q8qgasx3lh19kb0a382605vkhr2kwpg8p2
+NarSize: 3640
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:AX4kFrM8vjVsv6EbzVltooT4QTg91NE3pvJKo/R5tL1p9HjP3F0DMHuaIG8zZLLEmxo6L855MxFnMdhGxHVqBw==
+CA: text:sha256:0s145rvzdig4sgw82p0xrh3sm88chcliifk5bh05snjcb2hpm1gx

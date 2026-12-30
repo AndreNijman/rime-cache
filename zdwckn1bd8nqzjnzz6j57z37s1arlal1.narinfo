@@ -1,0 +1,10 @@
+StorePath: /nix/store/zdwckn1bd8nqzjnzz6j57z37s1arlal1-unit-logrotate.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/077pa4kg63dhxr19gx3bhvw5msrvxhnhx0k8j6pfz06xjy97d7wb.nar.zst
+Compression: zstd
+FileHash: sha256:077pa4kg63dhxr19gx3bhvw5msrvxhnhx0k8j6pfz06xjy97d7wb
+FileSize: 1009
+NarHash: sha256:14p2vrw4w4baq55hgi37vv3kkx882y6ylzx0vqmw6hqfwr7pqvg6
+NarSize: 2248
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 n6habrwfg04z03pi6629bzdiw8rrylyw-logrotate-3.22.0 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: cr3nkr9pmylgm2ssai9kqn31n2wvnf8q-unit-logrotate.service.drv
+Sig: rime-cache-1:RrGTHWQcSfwgIwF4GdUATr5Ay7BbDnq0LluUXp/XEFUfPL1TkSLP5I4SaOSMfySgMXsFQB+27E3eBmeq5CmXBg==

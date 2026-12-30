@@ -1,0 +1,10 @@
+StorePath: /nix/store/ik1985j1ggjkq3dpwlvm60sg917qq41i-rpm-6.1.0.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/1898l2cyi3xzyv8y9yjpxsibsq3frixncwxdfkvrqp1dd2zwmq2p.nar.zst
+Compression: zstd
+FileHash: sha256:1898l2cyi3xzyv8y9yjpxsibsq3frixncwxdfkvrqp1dd2zwmq2p
+FileSize: 2595
+NarHash: sha256:0klfq2s9gbmgzy721giq4vk3n9sr7ydzpqxdg60mdfv0sa1wqqdm
+NarSize: 5984
+References: 0s4qyh91idi29h9pvw1phrib9qcjc7xy-libarchive-3.8.10.drv 0z7503sbk11vrqgyzhwchay7ayghjzl2-elfutils-0.196.drv 164m4fzfbds5vz5shhphvqhxdzx14v6p-sqlite-3.54.1.drv 20n75kkakzbj7391c45k90m7asnijchp-rpm-sequoia-1.10.3.drv 2v6krwpx2md777nz6vr7irva5mxva5wk-python3-3.14.11.drv 4g85axv19pk044q8az2i9l2cwc5cb2pw-lua-5.5.1.drv 897rmahvd2snxk2xrm87m64v2183pd9q-pkg-config-wrapper-0.29.2.drv 8cyiz36r4mxfj3j65csss08s7vd9ssgw-gettext-1.0.drv 8qxzn70f4524s6979x0lvv7p72i3qxm0-libcap-2.78.drv aqgag5n9q1j2bzrrvk55w101iz5jw6nb-readline-8.3p3.drv b2i8fcpskdwijr3g0m4382bc7aw01gxs-libcap-ng-0.9.6.drv cs0cr1378fyydl95s6b5kvp1hd4dq9k4-gnupg-2.4.9.drv galhbcbzvjf53n0h8gdh43wj0d5j2i59-xz-5.8.4.drv h3r0p2dckmqphswfla1vqxgyivr4qb6a-systemd-262.2.drv jb00xnk3m6wm8crqfjbwsc2dlkqfpgky-audit-4.2.2.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lrvah7wiwn52l3y4m5ivn63g4b3db5gg-bzip2-1.0.8.drv lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv lxq1rf5vqqjplrjhlvxbpr48nw9n2bly-scdoc-1.11.5.drv m0n3mkr8f6ky57mc8h83qywp03h9h8cn-zlib-1.4.drv q561dg5g6csz3cnp0m378j64dqajb2yc-source.drv r989dk196nl9frhnfsa1lb7knhbyjxw6-separate-debug-info.sh s2phhnabpzqwygpkx69mc0c10s0zkj73-zstd-1.6.0.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv yryjsv24bc7ksb5pj7hk8jh2rz0yj09g-cmake-4.5.1.drv yyyd868r56yam6higbm5swikf00695x5-file-5.48.drv znidsg9i0241nqbq4cl0djsh7glqy1a9-popt-1.19.drv
+Sig: rime-cache-1:iUglyAxggSGNfP7pwcrYq18EoN3E2/UpPHFLslP8TgyG1PSLig2peWYpMLyEXkfbVrIz5t2L3p5wjZVy539jBg==
+CA: text:sha256:0clm71r6a303b65x5qvliv1aalh26afkdcmv1mx1m3v77164yh97

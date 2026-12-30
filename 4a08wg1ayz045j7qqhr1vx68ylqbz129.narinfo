@@ -1,0 +1,10 @@
+StorePath: /nix/store/4a08wg1ayz045j7qqhr1vx68ylqbz129-security-wrapper-qemu-bridge-helper-x86_64-unknown-linux-musl
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/14a1pw23yggkw5kx35l4i9wspb5a329k6chkzx0i45mlig2f79mi.nar.zst
+Compression: zstd
+FileHash: sha256:14a1pw23yggkw5kx35l4i9wspb5a329k6chkzx0i45mlig2f79mi
+FileSize: 34030
+NarHash: sha256:1pl3h8hxbs53snsz0rzyyl09sgb6zfvdbzvi7l2blyns0di8lfla
+NarSize: 72456
+References: kjma4gcj536dik6f5hcarwlkspa2hi4v-linux-headers-static-7.3 kv71cgfjsxdlb45il8gqnc2drlrx8gc6-qemu-host-cpu-only-11.1.2
+Deriver: aijzc0l2nmgd0l2ib4fmwy3falhklgvb-security-wrapper-qemu-bridge-helper-x86_64-unknown-linux-musl.drv
+Sig: rime-cache-1:eXWvSGsn00DQggu+9EdhA6w/4fyR9NWxopQKh8o7ZWMxP8J87rh/LrYa0VIgleJPbiw0fB6OncTLpgr6I0VYDQ==

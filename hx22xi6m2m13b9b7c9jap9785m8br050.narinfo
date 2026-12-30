@@ -1,0 +1,10 @@
+StorePath: /nix/store/hx22xi6m2m13b9b7c9jap9785m8br050-unit-systemd-timedated.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0ig7cwwh3va1hv4xm9xdy2gc1gpv15qc5pxwc531aq0qi4bxmg6h.nar.zst
+Compression: zstd
+FileHash: sha256:0ig7cwwh3va1hv4xm9xdy2gc1gpv15qc5pxwc531aq0qi4bxmg6h
+FileSize: 513
+NarHash: sha256:1xvw87nxc7bf0schih0ri0r60xjwzpj0l55hfrgbpl8679wwayp9
+NarSize: 1184
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: z5clr91bsisp1zb97abshhhsnjaibbrd-unit-systemd-timedated.service.drv
+Sig: rime-cache-1:/rKbbZdZmKcCxI+QxGv55aW/phoIRpuB0qRSq73RSDNb3cTlFR2bjCS7npDrInRw+XWUXab/z4QFJfG2+fxlBQ==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/fvpph7d7qjgkq08qms0jppf1y5qgqa5w-libopenmpt-0.8.10+release.autotools.tar.gz.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1sw0g4q1622l5y28mfqghphxwys08xgf5qawnx86wmhzlbb8cypp.nar.zst
+Compression: zstd
+FileHash: sha256:1sw0g4q1622l5y28mfqghphxwys08xgf5qawnx86wmhzlbb8cypp
+FileSize: 1412
+NarHash: sha256:0vczjrysmxnb1il3nxpqnrf4razlqym2jz99k9y6zbkxjiqhmhmh
+NarSize: 3728
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:K/Ebky3qDxK12NNwA70qhVNdWHJFFsIUI9JlFEog75lkevBZJyC61avsOdvfTPgkZDvTtP3haceLciBPoSUYBQ==
+CA: text:sha256:0anpn8xgga519kiy0qm6psnsqznyqwp616j1g4fy424djy61228v

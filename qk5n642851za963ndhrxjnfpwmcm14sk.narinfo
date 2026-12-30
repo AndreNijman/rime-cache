@@ -1,0 +1,10 @@
+StorePath: /nix/store/qk5n642851za963ndhrxjnfpwmcm14sk-cdparanoia-III-10.2.src.tgz.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/1cihazq2v9q8dpqkmawixm7anbzip7zabvs5wjrqgcyxmzkwa2k7.nar.zst
+Compression: zstd
+FileHash: sha256:1cihazq2v9q8dpqkmawixm7anbzip7zabvs5wjrqgcyxmzkwa2k7
+FileSize: 1413
+NarHash: sha256:1523p2kf4hmxi4mx2pakqlbp72zsqnq7jg9hw7mb9bz29y7sc8js
+NarSize: 3664
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:ksz9sF8SkoY2Zi0gEfqYVJNz3bL+9YuDQT82nCnvYgaYlhdJsDMT12ane3fGQhB21NSnM+DjHsB9/M2m4BuMDQ==
+CA: text:sha256:1lh5s2285caw4xa1marwjb5vfc5lb49jyi8idkmmg03fq4a597gc

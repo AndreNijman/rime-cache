@@ -1,0 +1,10 @@
+StorePath: /nix/store/hypf1s124z48zychlxvdybvs3ccs3d1s-IPC-System-Simple-1.30.tar.gz.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1mhgpnng34rxv2f8pdn75ia73z2l3x0ddbay6jmxdid74b4g6l52.nar.zst
+Compression: zstd
+FileHash: sha256:1mhgpnng34rxv2f8pdn75ia73z2l3x0ddbay6jmxdid74b4g6l52
+FileSize: 1416
+NarHash: sha256:17p199smq6z00032pqfqf53gkg6alw1rp0gi7iy7qz4hw2p7g60v
+NarSize: 3664
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:y1vc68wQbDRhvNSMzvhr6VFMHniBzV+Un16S/M2uVBGnoFBxCUaK/+rE6jYkfHxPecxh5rCxcb8BCfTo5ElECA==
+CA: text:sha256:19jakw32zb1hj9nxpp9004slcan5c9dgh052wpzj1df7p1kkdbmv

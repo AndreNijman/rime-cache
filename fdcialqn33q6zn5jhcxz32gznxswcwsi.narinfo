@@ -1,0 +1,10 @@
+StorePath: /nix/store/fdcialqn33q6zn5jhcxz32gznxswcwsi-unit-systemd-importd.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/129i3938knpxdx0pip4i520b4s4vlpa40dky7b39kn1hf0g1i0fp.nar.zst
+Compression: zstd
+FileHash: sha256:129i3938knpxdx0pip4i520b4s4vlpa40dky7b39kn1hf0g1i0fp
+FileSize: 560
+NarHash: sha256:0z2bz94hm251krfp1yhwcg032pdlqji2g9ypa0nkr8ai7n4s1id8
+NarSize: 1296
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 3i0ai4iih0fr3swscmai7349b1r0756m-gnupg-2.4.9 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: afpzik3sl82xbzkgxyjpbv80h9ih6qdb-unit-systemd-importd.service.drv
+Sig: rime-cache-1:19Ky+4DcxGiC1FmgjzhHCuZiWianGxv67b5yj/Om9uged1j8V0UYSgVlHhNzFbiOBloNd7KS/4gs2IL+WNG9AQ==

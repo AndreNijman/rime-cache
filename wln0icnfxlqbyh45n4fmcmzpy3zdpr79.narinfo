@@ -1,0 +1,10 @@
+StorePath: /nix/store/wln0icnfxlqbyh45n4fmcmzpy3zdpr79-python3.14-pytest-9.0.3.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1wsmfr6qsjrg8z82awrk3bpv9l4cp525w17q3f5v1xiiwjia1l32.nar.zst
+Compression: zstd
+FileHash: sha256:1wsmfr6qsjrg8z82awrk3bpv9l4cp525w17q3f5v1xiiwjia1l32
+FileSize: 2184
+NarHash: sha256:1q51mx49xhhahn64ml4sw22ixlpcy7iajxvhdsd3kbkls5dyq6pm
+NarSize: 5720
+References: 2v6krwpx2md777nz6vr7irva5mxva5wk-python3-3.14.11.drv 3r7dxhrqy926cav8my0kvx3cpwvch67z-pypa-install-hook.drv 5j7wdvf8ivdgshj25q77byqpybx4zvn0-python3.14-pygments-2.21.0.drv 963viz4n9iynqma1gahyq0chgylvr48w-python-catch-conflicts-hook.drv cxrlyz1ahm7w4gr5h03s4cvaj622nrgz-python-output-dist-hook.drv dgwhy8b9s1813bd9fpzsr34pk8ik5bsb-python-metadata-check-hook.sh.drv dr20cnlp1qp23x8mi8acmsg5fwybccl8-pytest-hook.drv ds5vg6lgyydijkscpj9f2y1d4skfli2b-python-remove-tests-dir-hook.drv frwm13mmqd2ra6791nddjs25ss7pl6xb-python3.14-pluggy-1.7.0.drv h0alw79a4h4sybxcpmams2hig0rk5jbs-python-runtime-deps-check-hook.sh.drv h2pd1jjxx8dmkrvk8pr9cv1svmh4hfmx-python-namespaces-hook.sh.drv i7acnlp8gjdnp7mjm19bbh100djkyd04-python3.14-setuptools-84.2.1.drv jj98js6x92dnc7w8kd8d2hj3ybps2vxa-pypa-build-hook.sh.drv l26pyxf7g0amynpjkybl5amif57w91v8-python3.14-packaging-26.3.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv n44pk678qx28j4b4wwnnddhpscxhxs4w-python-imports-check-hook.sh.drv q15snnn72pzylvkggg0g4ca4gxl34fif-ensure-newer-sources-hook.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv ycy9wdc6w1h3vglajr1hk8y4m9fk3lx1-wrap-python-hook.drv zcfh7wwp4gsgd92yb1zfk23152f5rljw-python-remove-bin-bytecode-hook.drv zdbbq9rayjlikq6wmwhylf9885wgjp1m-python3.14-setuptools-scm-10.3.4.drv zhgx55b6zp64fnbl8vp99nia1xm7jfwd-pytest-9.0.3.tar.gz.drv ziifwkxzf8b77rkjjiwfcmzacdicdd7n-python3.14-iniconfig-2.3.1.drv
+Sig: rime-cache-1:qDCRXhOKEfuzyEBJ9dFHrllaeu+O8aNY18R0FNRegr7uBIRIaOGi07IBe54vWPzn8NQsZJdNIdJg19XZzqdtBA==
+CA: text:sha256:07ay840rs7zidzpwpm67fkmld7cdd3lk35ncsnv2ivfhw0lip7q3

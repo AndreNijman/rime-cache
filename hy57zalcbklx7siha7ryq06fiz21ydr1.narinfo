@@ -1,0 +1,10 @@
+StorePath: /nix/store/hy57zalcbklx7siha7ryq06fiz21ydr1-sshd.conf-final
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0cdd6mfrsypnxsppcvp700v3219sk6s93dpg2xg7y2xf35qhvk9s.nar.zst
+Compression: zstd
+FileHash: sha256:0cdd6mfrsypnxsppcvp700v3219sk6s93dpg2xg7y2xf35qhvk9s
+FileSize: 586
+NarHash: sha256:09ym717ji5b5g6i7h71l03xcw6r7ghd3r8vj1sbcky7c52pdigjy
+NarSize: 1104
+References: 8x2548x1lz99xmxrbvfglch0b39j93g7-openssh-10.6p2
+Deriver: gyyj5y4ll9wjmbdlaipw488j5rh647nr-sshd.conf-final.drv
+Sig: rime-cache-1:TzkwebTTWSfjik+3sv81EdwX4QOz77ARHrYeTktT6fpO6hqah627Qvz42ahVcpzhOK9LT/fx0C/MLZgRNCivAA==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/ddqbx27bx2lm3q9z71p640arfp83s798-fonts.conf.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0arb3bdxbyc2q2lvqvd5gjf4rs1lhr623xjhwlbcmdmgyish2m1g.nar.zst
+Compression: zstd
+FileHash: sha256:0arb3bdxbyc2q2lvqvd5gjf4rs1lhr623xjhwlbcmdmgyish2m1g
+FileSize: 1235
+NarHash: sha256:071nyzl09f84ks7sm1ibgpypvn4d2wh9mmc2ix8dlafggahhinm8
+NarSize: 3096
+References: 6vl1yshn995494sxdjzn2b1v3zyns6f7-dejavu-fonts-minimal-2.37.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv h87x7ncrpxb69nylxfjw346nbdhimaml-make-fonts-conf.xsl ijd50qfx5ingcjv0n5s476csbnzcdrg2-libxslt-1.1.45.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh mfb312dld5bcqghxzwrqj4c55maipzg3-ghostscript-with-X-10.08.1.drv rw90h9dl68195v8ylbq4sa1hx6qahwcg-fontconfig-2.18.4.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:QaMuN4YZuL4rc6Btd6nV/i21BwqOi2IgsC33N2quzA9TdR3+7I+HbD8d4a1IYnQY2eaoac+TcOFf6xEfCmOOAQ==
+CA: text:sha256:0q622vlvxjp27ffad0i8dzabga3g6vbc6rnbc6sxvvg064ik8mmh

@@ -1,0 +1,10 @@
+StorePath: /nix/store/9fw9vyvv9hmhkk1gziyi2fkp2f385810-opusfile-0.12.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0p2zgh6kmpdsvm4nzlv74rlk5c6337vrhrjqln3ljmiwcbpkj6fz.nar.zst
+Compression: zstd
+FileHash: sha256:0p2zgh6kmpdsvm4nzlv74rlk5c6337vrhrjqln3ljmiwcbpkj6fz
+FileSize: 1167
+NarHash: sha256:04wxb5vg727j5h6bdvrc03awacbxrkindpgr7jmpr33jnqwc8alq
+NarSize: 2776
+References: 1kfsij3rh0illwlj6vmmvh4hq4dcgkbv-libogg-1.3.6.drv 2c7g4d1a3xwl8x0rml54xynqg3n0d39k-openssl-3.5.10.drv 897rmahvd2snxk2xrm87m64v2183pd9q-pkg-config-wrapper-0.29.2.drv awkfmpnfxkrx7lpcaxzb88jb4n559z0h-CVE-2022-47021.patch.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv qpgmh4xjdcyic5iv8vxak44id8src676-include-multistream.patch sgc0qhm7vriqbjy72611v6y9hiakwm78-libopus-1.6.1.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh v45gx0pgijynn9yd7fklj3i9a24md19k-opusfile-0.12.tar.gz.drv wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:MIMb7jLuBndTcZGkJVYkWibZiCBY/VyDDXY1NnDj1npr3Ai1PBjrXWLn89jv4AayHmL9LIpujQ/DFwAKa/mcAg==
+CA: text:sha256:006fq6b34f57gi8zgn9q9qv42q5rms4032v80fcxkbzx4f5sk295

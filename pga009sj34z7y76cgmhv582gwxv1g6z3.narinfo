@@ -1,0 +1,10 @@
+StorePath: /nix/store/pga009sj34z7y76cgmhv582gwxv1g6z3-unit-rime-luks-tpm-reenrol-.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/1d71vbsjn87n97671z495i3kkb6fvmxp25wmxyxc918ypzhb9qbc.nar.zst
+Compression: zstd
+FileHash: sha256:1d71vbsjn87n97671z495i3kkb6fvmxp25wmxyxc918ypzhb9qbc
+FileSize: 789
+NarHash: sha256:1a9zq73kmw2nkrb1zdxp50kqx4blxrklpfq9gw943kv7dliz7r1l
+NarSize: 1664
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 d5kv4pnqli60pacfvsmrh3bjlpjxv0dz-rime-luks-tpm-reenrol k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 mfkalzri6wjrka5jbp8rnwv2x12vc6q3-rime-libexec-0.1.0 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2 wdar6wjf10jnvl6fvyff7bfnqxp6zkrh-rime-luks-tpm-status
+Deriver: hm51icywpmrin4smyvph8w27w44awwpw-unit-rime-luks-tpm-reenrol-.service.drv
+Sig: rime-cache-1:6xEcXCpI74MadVJszroGO34OjJkIIz8NccPu36dShJbxCGXcZzHn1QcOHksuC1d2kRtetnSHMnG9Xogez1sDDg==

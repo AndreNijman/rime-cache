@@ -1,0 +1,10 @@
+StorePath: /nix/store/79ll348fqw5x1m82j62f2f4cd6943glm-iso-codes-4.20.1.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1zv19s8d8sbdpqyi2x4b7fh0yl7qcmrh34i27a83zwnsy4bf3z21.nar.zst
+Compression: zstd
+FileHash: sha256:1zv19s8d8sbdpqyi2x4b7fh0yl7qcmrh34i27a83zwnsy4bf3z21
+FileSize: 1010
+NarHash: sha256:0by9vm1qp73jh5cmk560002xbgpdb4031i5c9bl3s54spawly9wv
+NarSize: 2312
+References: 0w851bnk10fbacxrs8300bgfjdh2j3a9-iso-codes-v4.20.1.tar.gz.drv 2v6krwpx2md777nz6vr7irva5mxva5wk-python3-3.14.11.drv 4c6gzczs7fn34jqqxqfm0a4rfs03c9d9-meson-1.12.1.drv 8cyiz36r4mxfj3j65csss08s7vd9ssgw-gettext-1.0.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv rwwahlmnx0n0yfs57nwkn5c1d5dfm9j3-ninja-1.13.2.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:88eEdkszPWCrnnx3OHn/2Zv0oSQHnk5R7XwnB8INJSiCfVLxe08FgIuz3PDzlvWSpmBSgoIPEr1lwMbHVNIbDw==
+CA: text:sha256:0kpzjr3yawff0a3myj0f7qqfxxdbmasckkaczj1ww4yxhc8nlc02

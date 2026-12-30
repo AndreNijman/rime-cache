@@ -1,0 +1,10 @@
+StorePath: /nix/store/vzrf01rysb4ab0is2pbml7cdb0wvcvf6-hdrhistogram_c-0.12.1.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0ibb29lq2bb1wzxd7g6xjlyg6wjhzlgb1nsh4zi3r65j6gky5far.nar.zst
+Compression: zstd
+FileHash: sha256:0ibb29lq2bb1wzxd7g6xjlyg6wjhzlgb1nsh4zi3r65j6gky5far
+FileSize: 945
+NarHash: sha256:05kdlllqj36s81z6zjqhsqnpzqmp3rx2v15qsy776vw6jhpr7r9w
+NarSize: 2144
+References: 48zx9nfzq3j4ng5xqgna0yzrsbvj3nb0-validate-pkg-config.drv cnp6fjcr8dkfl1f5d472h69bd5jk80lp-source.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv m0n3mkr8f6ky57mc8h83qywp03h9h8cn-zlib-1.4.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv yryjsv24bc7ksb5pj7hk8jh2rz0yj09g-cmake-4.5.1.drv
+Sig: rime-cache-1:d+Oihf9ZnBXbeeThpiwaJK4MUbrpaOwEK1hxEoarRM91xVwSEFCxTPVhFS1tWEyjIV0scKW2LuepYJtXtMNRCQ==
+CA: text:sha256:0ld65sgzgcr896v63i10391ddnqmbbp83qmcig0mj2a55q2iivd1

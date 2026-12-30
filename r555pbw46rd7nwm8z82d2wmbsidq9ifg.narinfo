@@ -1,0 +1,10 @@
+StorePath: /nix/store/r555pbw46rd7nwm8z82d2wmbsidq9ifg-rpm-sequoia-1.10.3-vendor.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/0qqp07ysddly9hnynqk6b3dnym2ljajjmxqjzpq8z12xxcdp4i60.nar.zst
+Compression: zstd
+FileHash: sha256:0qqp07ysddly9hnynqk6b3dnym2ljajjmxqjzpq8z12xxcdp4i60
+FileSize: 1009
+NarHash: sha256:1x661ibkk78qj2cw1p076iihsgn6bsd65gkzmvz3l3jp0agrjaxb
+NarSize: 2432
+References: 7hxl62i1rizdzp2zsp6rr5lj4hqns3c4-fetch-cargo-vendor-util.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv bzmcplkbk9bk9r2rsh7j8rxh3xiwkijv-replace-workspace-values.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh pa89gr5841wqimz0ifs0adbhgxv02cr6-cargo-1.100.1.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vjpbp279yb69ii3d0xbiidsia02vc4l4-rpm-sequoia-1.10.3-vendor-staging.drv wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:M+H6nKn8fOURQ5Z/87dY7jGYIY79bBtZ6DJGVcuIxz3VnXUha9gUvIZfmfwY/GX+latV9+FFAf0xKyvqn+idCg==
+CA: text:sha256:1jvcgaav3c3j2wc096khmjblr60xgm8cjm2hapg36ic7mihy3ljs

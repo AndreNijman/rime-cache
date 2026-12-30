@@ -1,0 +1,10 @@
+StorePath: /nix/store/09ykfnx3fw3ghrm90lxp0gi97mkaprrl-nix-prefetch-git-27.05.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/1gl9nf1ann6zjr1cdxgglmkkr5wk7kc7zicrimcxqv1wl9mnjnd8.nar.zst
+Compression: zstd
+FileHash: sha256:1gl9nf1ann6zjr1cdxgglmkkr5wk7kc7zicrimcxqv1wl9mnjnd8
+FileSize: 1320
+NarHash: sha256:1lws957zny5j1y8ncmsy5j79j1fbvmp645vjb4rj7sdw7x5pc0f8
+NarSize: 3024
+References: 2yx0ywmbrr6qvqfvx72mjidaqdspcglh-make-shell-wrapper-hook.drv 6p3k6fszi6x6aqxl3jjg96m7wp1p9cmn-gnused-4.10.drv 6sw3prj7px469wpcg5l5j0sifjkd83ja-findutils-4.11.0.drv 9yhdfawjqnmsm4g3g4ax16hwdg9p0r1c-gawk-5.4.2.drv ksiys835yi2pl5ildapny3lsyxdhvmwz-git-lfs-3.8.1.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv m32yd9hk6h7qcba40p7bwhz2axzj0q03-coreutils-9.12.drv r54n7ws40qnsf7mnhs4x9cikhp82bsjn-nix-prefetch-git shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv y7n4xp09zcs3fk4bmxk54zr3c2aksbgs-git-2.56.1.drv
+Sig: rime-cache-1:DzAWAnEkSsdufjJ8/f77A4R+Hz7g+tTt8MxGVJEuCpGZF8hfYQ+sRj9UBv/Y1ZlWKjxM/unEbWOQV6CHO39qCg==
+CA: text:sha256:1m92awmsgiz1jv9ap1psjk7wv1k4fyp4rspnyld0d3552ng8f0xj

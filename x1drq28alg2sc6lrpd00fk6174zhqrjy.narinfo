@@ -1,0 +1,10 @@
+StorePath: /nix/store/x1drq28alg2sc6lrpd00fk6174zhqrjy-python3-3.14.11-env.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/17gj3vklvxi3r6s1agx9mxmdiwzlfskr3vpaaw79liq0xy8m083a.nar.zst
+Compression: zstd
+FileHash: sha256:17gj3vklvxi3r6s1agx9mxmdiwzlfskr3vpaaw79liq0xy8m083a
+FileSize: 1704
+NarHash: sha256:1sl7bndnwk0ysdva6vasg0zs2gbdldv5zhj5s65j352brckwbz0i
+NarSize: 4896
+References: 2ffb37zqyxfp6pxj296phps12b1lmx27-python3.14-six-1.17.0.drv 2q4yg20v5nzkxfymxwmhn9bg638706h4-builder.pl.drv 2v6krwpx2md777nz6vr7irva5mxva5wk-python3-3.14.11.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh s716xk64mjlv1draq6vclz0v1knndsbw-python3.14-gyp-unstable-2024-02-07.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh sivr2r3ns5zvr2ixq72gqrgw0aw2g13n-perl-5.42.3.drv vgm993yji09knnjhc74xhf29ixgy8z77-make-binary-wrapper-hook.drv w5mqd104si59wqghw9d07f0mzcfa009a-python3-3.14.11-env-bin.drv wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:68A5YaynLmVg1gLyo1d6FQE4rAJcmdL0favNAtNEzEJKqIShFbFWQRz74Vta4K+RGZrEN5uThDI3q6DM8DmmCw==
+CA: text:sha256:1mayfq62r27jq4vjvvfzvhgkv9zlgj1qglad231qcrps6kvyzwk9

@@ -1,0 +1,10 @@
+StorePath: /nix/store/qyr1byvinqkrmvl8145blv0qbpxixmix-OpenJDK21U-jdk_x64_linux_hotspot_21.0.13.1_2.tar.gz.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0jx4dh8v7b1zvnqqrp90ckdsvjp6cm7i3g184ygi11kpjd86h1ws.nar.zst
+Compression: zstd
+FileHash: sha256:0jx4dh8v7b1zvnqqrp90ckdsvjp6cm7i3g184ygi11kpjd86h1ws
+FileSize: 1427
+NarHash: sha256:1qx0zkzpz6awfy4qbj2frdhi55v3kblzsqh72jd68b89cvsmf88y
+NarSize: 3864
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:KFMtGp16nvGLJ9xDtR70jXFfAz3s5o2lGnAsmaw3ByR0mpe00Xb0n0T+6/WkGmSQIBhLJTdXRC3X3CuuaQqtBw==
+CA: text:sha256:0k56ria05csjd19j9b50h90sbq3267sjx0nxcmx4qk9ihqwhm82i

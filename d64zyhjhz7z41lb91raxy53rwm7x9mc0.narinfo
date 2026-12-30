@@ -1,0 +1,10 @@
+StorePath: /nix/store/d64zyhjhz7z41lb91raxy53rwm7x9mc0-pyfakefs-6.2.0.tar.gz.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1xmyl2d4ipz639b1bcx8m4amzcfqfpa1mz1zshiyskhqlmd946q0.nar.zst
+Compression: zstd
+FileHash: sha256:1xmyl2d4ipz639b1bcx8m4amzcfqfpa1mz1zshiyskhqlmd946q0
+FileSize: 1393
+NarHash: sha256:06xq3lz4jxligbr0prh4r0b21pfbb8riq4pgk94pf83vidigw20g
+NarSize: 3624
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:WXp8hQbgMn/1jGbwfUyU+RA3waYmrWv94f9+LXJ8HotYQGNggLw8HiNIeSulK8KWWJKkll1GJIbDVN+wi8jvBw==
+CA: text:sha256:193wj6ixmmwjhl9cqsimw1wlbd4xx6kfslhqj89bi6f55zkc90ry

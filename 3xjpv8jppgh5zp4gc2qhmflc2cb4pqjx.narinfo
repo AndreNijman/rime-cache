@@ -1,0 +1,10 @@
+StorePath: /nix/store/3xjpv8jppgh5zp4gc2qhmflc2cb4pqjx-nvidia-x11-620.85.02-firmware
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1hflrlcqp9c8l53cwws2kfp470gld240sqlmgszahx5mix39kw30.nar.zst
+Compression: zstd
+FileHash: sha256:1hflrlcqp9c8l53cwws2kfp470gld240sqlmgszahx5mix39kw30
+FileSize: 63802906
+NarHash: sha256:1wfvzczg5g2vxmfc1kkd3ggad68yi5pf41nlhsggcplny33bcx6w
+NarSize: 103657776
+References: 
+Deriver: d7p0hvzqa3d5il8wjwjqyf8wz8874p16-nvidia-x11-620.85.02.drv
+Sig: rime-cache-1:K56LACB/SU5D15on+MYk0pqHHSmbTfZ8PfnInj4i/XYBQYt1rEgn3uKqgM1m32bznnFEshH4JuDWuMl2t7H8DQ==

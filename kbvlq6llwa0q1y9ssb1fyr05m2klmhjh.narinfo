@@ -1,0 +1,10 @@
+StorePath: /nix/store/kbvlq6llwa0q1y9ssb1fyr05m2klmhjh-python2.7-oildev-unstable-2024-02-26.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0dz3bvwydy91rha4iq247zpivyi9pn1pscrankr84jsna9rz0470.nar.zst
+Compression: zstd
+FileHash: sha256:0dz3bvwydy91rha4iq247zpivyi9pn1pscrankr84jsna9rz0470
+FileSize: 2364
+NarHash: sha256:1vm312pibh1nly7zmxqj5c095knrvlw1ixwqcf1mmj7isv3rdkcq
+NarSize: 5960
+References: 2gfs8yq1wncfga9m37k8g5a83733hhy0-glibc-locales-2.44-94.drv 2yx0ywmbrr6qvqfvx72mjidaqdspcglh-make-shell-wrapper-hook.drv 7dnhi74m7zph7hqa4yl2fahxb9m0ilax-wrap-python-hook.drv 7rf08gwyckjyxsb8zysk0l90xggkxbzv-setuptools-build-hook.drv 823c3nc6sgcpkam0zpz94qgp68nx38s3-python-2.7.18.12.drv 9rj88wn84wqlvdrkb4gq3y520cf2zimx-python-imports-check-hook.sh.drv b7h3yzz3amfbzia619f12p0z91q0mb2z-pip-install-hook.drv cxrlyz1ahm7w4gr5h03s4cvaj622nrgz-python-output-dist-hook.drv d0rmip5i11lw8xrjvqa3shcl6rjixrf5-python-catch-conflicts-hook.drv kj64p093x20p1wbi2r2b9c824d64ql5z-re2c-4.6.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv pyclwizj9vgz4xl261amf25ms12cjvq6-python2.7-typing-3.10.0.0.drv q15snnn72pzylvkggg0g4ca4gxl34fif-ensure-newer-sources-hook.drv qgrmchqbw924xb18v2a9h26daa43lac7-python2.7-six-1.16.0.drv rhhh02h4zvzcnybd1k9k1vg5xp7f3w0q-source.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vkmc98xcrkj6idcg6r5gib48y1apv2cd-python-remove-tests-dir-hook.drv w2igyvch9c9yai0yrv77xjy21f4xlhjn-source.drv wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv yyyd868r56yam6higbm5swikf00695x5-file-5.48.drv zcfh7wwp4gsgd92yb1zfk23152f5rljw-python-remove-bin-bytecode-hook.drv
+Sig: rime-cache-1:h2Fq0SMUmIFz323SqIW/cw9IGud2TME9/0p8y4Jc4hZgltiV5NuR72IMLZzGrxY1f5ku1aWwP6tRN/cprRzrCw==
+CA: text:sha256:1r0aizf7dss7l4crsb4v5yicgr8qfjrmfxra4pcynvchmzwpgrcf

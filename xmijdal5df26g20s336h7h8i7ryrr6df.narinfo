@@ -1,0 +1,10 @@
+StorePath: /nix/store/xmijdal5df26g20s336h7h8i7ryrr6df-unit-rime-guest-wipe-.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1jqrnycpkq9l8yhwdba0fpj7m2hw3g21077gl3zg18c411nwicb8.nar.zst
+Compression: zstd
+FileHash: sha256:1jqrnycpkq9l8yhwdba0fpj7m2hw3g21077gl3zg18c411nwicb8
+FileSize: 805
+NarHash: sha256:1g88iw8iiwikhbv340vfy0j78a3wr121zcxccm26l0ifdccf93cy
+NarSize: 1736
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 mfkalzri6wjrka5jbp8rnwv2x12vc6q3-rime-libexec-0.1.0 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: z97n0csc70vb4yfxssz4xj657c34lr7n-unit-rime-guest-wipe-.service.drv
+Sig: rime-cache-1:jaawQn7el5FQU0pd8pK1TjZeXtBPpZf3F08h/Lo/js1bI9M2Sbv/BAyd3D8jeNtQBPCMC4D1DvrY8BehJLyqCg==

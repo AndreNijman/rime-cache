@@ -1,0 +1,10 @@
+StorePath: /nix/store/2lxnp2jksf482rh61d72svriycg2vpwl-meteorjson-3.13.0-vendor.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1vf9c30ljvwg1pn73cn8p9wnfasafv5jj69jv63im9k5xa1jmfc1.nar.zst
+Compression: zstd
+FileHash: sha256:1vf9c30ljvwg1pn73cn8p9wnfasafv5jj69jv63im9k5xa1jmfc1
+FileSize: 1008
+NarHash: sha256:0vhrjqqqji472p3hyfrvvcl884rlip6qivz4c6vn71yib1zbdrms
+NarSize: 2424
+References: 3f75whv17wvy0laa6nrh978ryk7c2z2h-meteorjson-3.13.0-vendor-staging.drv 7hxl62i1rizdzp2zsp6rr5lj4hqns3c4-fetch-cargo-vendor-util.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv bzmcplkbk9bk9r2rsh7j8rxh3xiwkijv-replace-workspace-values.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh pa89gr5841wqimz0ifs0adbhgxv02cr6-cargo-1.100.1.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:gzMWgXXKYG+34+FufmtoyyfdTvhc4zahgzoim9AYiCFdNfEPEOZg8zszjLQAIRO8Mp0BXlfGeU3cicZlkjs4Dw==
+CA: text:sha256:1973d47ggxr06rwqwgabr0qpljb00nry31bqfiwlx6pwkin8b879

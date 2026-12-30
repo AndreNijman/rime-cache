@@ -1,0 +1,10 @@
+StorePath: /nix/store/4g85axv19pk044q8az2i9l2cwc5cb2pw-lua-5.5.1.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1prqhbxaj50xpw7aw6p5xkrvzmdjlmr16kmfryfdgb13bsrk95jx.nar.zst
+Compression: zstd
+FileHash: sha256:1prqhbxaj50xpw7aw6p5xkrvzmdjlmr16kmfryfdgb13bsrk95jx
+FileSize: 1958
+NarHash: sha256:0fiprx3l0n7q2gkrzk7zq4bvlsl4asj713agwhj3kwsimpmg7b4c
+NarSize: 4784
+References: 1k6r7nnd9cxggbl94k9nfmcyfk6wplbi-lua-dso.make 1vakrjz7c0q2vbf1f3pchmmrr3ngqgkd-lua-5.5.1.tar.gz.drv aqgag5n9q1j2bzrrvk55w101iz5jw6nb-readline-8.3p3.drv ga9wkj1pdq170dj0y2xh5xasjl64135x-utils.sh.drv kzhs0iqzhs4iscivr27rbgz3hc27zyfc-lua-setup-hook l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vgm993yji09knnjhc74xhf29ixgy8z77-make-binary-wrapper-hook.drv wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:UaXgCBHeIZPo7FcYoHFO/ti1xwdXrsDOs2zqDbhnVgpImLW0CF0YlCMuvNzZhE5oIzplrKnDIFHKYZfZZdCrAg==
+CA: text:sha256:0xg5q7z5f6s2j4rddp5i8c92aqqqlj19xqixfa094xzflgv01hjl

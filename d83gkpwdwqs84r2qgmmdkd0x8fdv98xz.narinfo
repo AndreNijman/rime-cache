@@ -1,0 +1,10 @@
+StorePath: /nix/store/d83gkpwdwqs84r2qgmmdkd0x8fdv98xz-rust-cbindgen-0.29.4.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/021c5h9ry4xsxxkxyrsca3r41j1gwgfwq8g2v0hbzp43wr3x3vpy.nar.zst
+Compression: zstd
+FileHash: sha256:021c5h9ry4xsxxkxyrsca3r41j1gwgfwq8g2v0hbzp43wr3x3vpy
+FileSize: 1619
+NarHash: sha256:022g4rz66rq83an6089svawvbsnf581lm9lhnglaz4k6h0ld3c3w
+NarSize: 3888
+References: 2ac0wd2qnih1njb49nj28wscmmc1y0wa-cargo-check-hook.sh.drv 42ndmapy8jlh7dxc3rfn2hyxiz9himg8-cargo-build-hook.sh.drv 9ix5bgw53zwn0h93q73lpkqyahjhm6ma-rust-cbindgen-0.29.4-vendor.drv anv7rcf1gag3a3dcsmv1kppb750f7alj-rustc-wrapper-1.100.1.drv d026y5fhkiyxf3ks7d85dqlp6sqy94fn-python3.14-cython-3.3.2.drv ial1m9kzxrmfi0khywyhpm9zb8iqkkm8-cargo-install-hook.sh.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv nm1hjaxa5xzbzr7mkm6600yz9r4wkx29-source.drv pa89gr5841wqimz0ifs0adbhgxv02cr6-cargo-1.100.1.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vj7zf2amnajlq3wjpm3sk8zs73kdm5c2-cargo-setup-hook.sh.drv wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv xcmzsxfvpfxz5l7jm704psvzncyb49cb-auditable-cargo-1.100.1.drv yryjsv24bc7ksb5pj7hk8jh2rz0yj09g-cmake-4.5.1.drv
+Sig: rime-cache-1:UX0SOlGHRGF3xiW6H0Hj0UOIteXXKShGblokLKXz9dMIDpl28l+Rb0VOnLgvFc5cx9tAlJdjO/9+ShwXPWswCA==
+CA: text:sha256:1vzkrman7n18gpgxj7z7c215wdc778ccpyszzxkc8p37ig7x5ijf

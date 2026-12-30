@@ -1,0 +1,10 @@
+StorePath: /nix/store/6rha0zqzxv115d1vdq221qp0yx7r5n1w-nodejs-install-manuals.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/0j50lild3h8yvrsmr1a10d2wvd005pxc25bz9y38933jk6y3dkan.nar.zst
+Compression: zstd
+FileHash: sha256:0j50lild3h8yvrsmr1a10d2wvd005pxc25bz9y38933jk6y3dkan
+FileSize: 974
+NarHash: sha256:0bnzgqw385pjgzylj7iz94z1fj4nkc1yakpy84aqgwqrz3a833rh
+NarSize: 2368
+References: 0dww9iz27l4hs9cbfpzrjv291d16fr70-jq-1.8.2.drv 6my3szmdc6rcpmn22g9q5d7awqclnpxi-hook.sh 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv kdddddb9v5jgypyz47sb0h0ss9cy8jgb-install-shell-files.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:bsgs4FJLrjMDKL7NQMDXirHWzLjA1hgWjQld31c2PQQPqPYJSxSwkan7iAD306T/uJZ+DX1UotKP75o2dQakCg==
+CA: text:sha256:079prnb0xg46b0xm59jglnhjd97m6rlc0ik4ysaq6pqj9psr30di

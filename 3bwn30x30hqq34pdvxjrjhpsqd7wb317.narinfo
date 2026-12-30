@@ -1,0 +1,10 @@
+StorePath: /nix/store/3bwn30x30hqq34pdvxjrjhpsqd7wb317-source-highlight-3.1.9.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1v7qm0li5l58fi56v3am1gvachnx9js5559sh1ljzf3bdgd9b090.nar.zst
+Compression: zstd
+FileHash: sha256:1v7qm0li5l58fi56v3am1gvachnx9js5559sh1ljzf3bdgd9b090
+FileSize: 1398
+NarHash: sha256:1ndm4lwl8yh7jljslvhmp4wplxr0hg669l1ng8kazdks7g5vcjbp
+NarSize: 3520
+References: 24d0h7rzs7arlh494jvj76j6n2i3jjky-boost-1.91.0.drv 41qqqvz558lnj9bwy3ipjwlf4zcrm98r-gcc-12.patch.drv avi0ym91cnhx5ard9q7i1dvxwzsdxcf6-?id=904949c9026cb772dc93fbe0947a252ef47127f4.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv naz4z3x269k0c09c7k76ianpmzlvkvpq-gcc16-disambiguate-regex-ranges-test.patch p7fds8ah5r6pqr62z3jrizngqpxzy1qw-version-check-hook.drv qd88h4gbcwhhm7knksnj1mslarrqlpgv-source-highlight-3.1.9.tar.gz.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv xz5dzlyfzgr0vbxpccx8m9aycdhw2859-update-autotools-gnu-config-scripts-hook.drv
+Sig: rime-cache-1:2wmw0LVfpvgJquHsCgyPv3bSQ4IOBn2fWXpDVKqwgWMmpMjmG6Jw5AstVRcHvCpafd86vTXTyJWPZ+fFhT1fCg==
+CA: text:sha256:008dr35rzp2m00iflxz9wnfdh67yacgv2wq1iz8wdl5apzhql4ig

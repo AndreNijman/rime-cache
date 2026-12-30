@@ -1,0 +1,10 @@
+StorePath: /nix/store/7bynl4lgyzds6kdq61hwmir1jdcb8302-v4l-utils-1.32.0.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part2/15k3g4l728l8r616wv32l93wkgnmj3r24gy1y5j2mgvfww3bcr4d.nar.zst
+Compression: zstd
+FileHash: sha256:15k3g4l728l8r616wv32l93wkgnmj3r24gy1y5j2mgvfww3bcr4d
+FileSize: 2096
+NarHash: sha256:0rpqgk9pld4hmr598ldxsxwr4hmdsl2h5qjr1bbwmzm8gnbjh7f1
+NarSize: 4880
+References: 1xmbm8125yh2qy3cns7306r606rwqzyn-clang-wrapper-23.1.7.drv 1ydc2b5xfqaslxcbdvs36zqcdsl5sc7g-json-c-0.19.drv 2n41pqsyv0cpjravjja9802z9w4c9lkb-udev-check-hook.drv 4c6gzczs7fn34jqqxqfm0a4rfs03c9d9-meson-1.12.1.drv 897rmahvd2snxk2xrm87m64v2183pd9q-pkg-config-wrapper-0.29.2.drv 8cyiz36r4mxfj3j65csss08s7vd9ssgw-gettext-1.0.drv dcdaggwg2sawkggmwk9pmbihx0rdj7fx-systemd-minimal-libs-262.2.drv fab44sqj9ld6jia1flasazw9v0pv7sw8-v4l-utils-1.32.0.tar.xz.drv g298fs0f82kby68sa8bqn19nqm7vl3ii-doxygen-1.17.0.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lah72rkz0fhyall3064z4xyr4cwbdrcg-libbpf-1.8.0.drv lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv nr4203n8myj7y4sydgn8qp398crcyz87-libjpeg-turbo-3.2.1.drv rwwahlmnx0n0yfs57nwkn5c1d5dfm9j3-ninja-1.13.2.drv shfyajpg6mdx0jykyl5pcpvp1i8xjqxx-glibc-2.44-94.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh sivr2r3ns5zvr2ixq72gqrgw0aw2g13n-perl-5.42.3.drv wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv x9126bn161jm7amz2fyacic6nzkznpjk-libelf-0.8.13.drv zqz990imkgb72q56b64b9wwqw9hlc56m-musl.patch
+Sig: rime-cache-1:AGWLw9yUKe/eAgj1TMO3RgXquQNtOUsqDnTe0xrwHUgqjOhOIQQEdaF11S3IRmPtOrQTVeMVb1Ish5W1Pr4nCg==
+CA: text:sha256:1n0xcs5rfyhcf2wg7vmcsk60rfqq8285pbxc2zi5zi40hyh3wpjp

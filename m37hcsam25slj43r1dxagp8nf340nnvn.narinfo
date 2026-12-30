@@ -1,0 +1,10 @@
+StorePath: /nix/store/m37hcsam25slj43r1dxagp8nf340nnvn-unit-systemd-modules-load.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1qxvf6p0ndfh1zmr5sr9k3nla2ccq7rz60m5ka97lkaz34k40hch.nar.zst
+Compression: zstd
+FileHash: sha256:1qxvf6p0ndfh1zmr5sr9k3nla2ccq7rz60m5ka97lkaz34k40hch
+FileSize: 607
+NarHash: sha256:0yz363yq85m4vbzb244089y6l9img116z8nj3x8bxacc4c45566d
+NarSize: 1344
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2 slgzn18cin66y73lxyx3fan00wc8zyq3-X-Restart-Triggers-systemd-modules-load
+Deriver: 9x12ljdwdvjw120kjqcqw588q09xfkrm-unit-systemd-modules-load.service.drv
+Sig: rime-cache-1:rJRmyZida2i3riNMVrMXAO2YM0yeIyKKUQXiVh1Bo/VRhHerjrxsbcIY60A5Kt0ZJbMlTW+4ifSkvbNbpYP+Cw==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/s3yll9vw4n90yrx83240w1zkvmc4b1bk-1_CVE-2019-13147.patch.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/06darsylr9aj0kbllxaqkkq64mzcklipf6agaza3bykw0lxhnm49.nar.zst
+Compression: zstd
+FileHash: sha256:06darsylr9aj0kbllxaqkkq64mzcklipf6agaza3bykw0lxhnm49
+FileSize: 2007
+NarHash: sha256:08bk4ylhksa6r5lhymybqq1vm4pi5iw9d7qa3fajbd45knk9pa59
+NarSize: 5296
+References: 1fsaxrzl5qrycwbcgvs38sz86f07ymwd-builder.sh 1szn5p6y4d7l78wyk8c1f8884yrsfpax-curl-8.24.0.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh m2p1d6gs6bb5h6zd1hxj51l8qasdvw63-patchutils-0.3.3.drv ncw1jb85sgris4kc2ii2mi3mb9kmwf54-mirrors-list wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:6GMujAHlE0tex/GIUH8fU8JydzlFboNdvXZJf/kVJV5l2NgU4AbMqjY66E6osVnd0y1bBt5aZ8QSo2faFAmqDQ==
+CA: text:sha256:10yfz6vgqqjcxz6dny805j5hxy6zjj6cma2lc02f6r4ny86wi4zv

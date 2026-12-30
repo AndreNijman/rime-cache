@@ -1,0 +1,10 @@
+StorePath: /nix/store/4z6ijrh5frcy4b5pnlr2xnynp1w386z6-rime-nvidia-modprobe-gate
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9/00lr96jw8fwglifpw6a4a5md4hardayv9gilbfnj6fk0jp04j1y9.nar.zst
+Compression: zstd
+FileHash: sha256:00lr96jw8fwglifpw6a4a5md4hardayv9gilbfnj6fk0jp04j1y9
+FileSize: 555
+NarHash: sha256:15n95i4gi4xbmrlzwd4skjksjcbfa3l89yychpdkrp9wpffkc52b
+NarSize: 984
+References: fyxjvr8j8bjiyrdicgyw8kys8khfa2va-kmod-34.2 q76h188d5hfmxkqxkavljz0vl482sq7p-bash-5.3p20
+Deriver: zzv37z9l1h2hwvj669a1x2jzsdmqa825-rime-nvidia-modprobe-gate.drv
+Sig: rime-cache-1:Fhipaz07X084RPuW6RG+HT6nDubUcgH+cN4tYO9yqBqwyx4JZDOaoiIPsg9bkokR1cBCgxNojQ+dymMnehmrBQ==

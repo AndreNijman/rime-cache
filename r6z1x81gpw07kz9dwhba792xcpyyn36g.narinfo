@@ -1,0 +1,10 @@
+StorePath: /nix/store/r6z1x81gpw07kz9dwhba792xcpyyn36g-ocl-icd-2.3.5.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1iabbz18mkr6kbk38zr89g2j6jmmjfmbvv6cjp14wb3wp1cpal8p.nar.zst
+Compression: zstd
+FileHash: sha256:1iabbz18mkr6kbk38zr89g2j6jmmjfmbvv6cjp14wb3wp1cpal8p
+FileSize: 1004
+NarHash: sha256:0il2p6d72mj00fli8y11s7xa9xmx36bxklgpflgv5c3k40b85cja
+NarSize: 2272
+References: 2qdivh0p6ynnmsrhigg5w1kpib23swhg-autoreconf-hook.drv a2bfpsc2gx2bizpvaygj2y0s3xihn1p4-source.drv akdzfqivsm0nhvny2xb7748qn7h1i64g-opencl-headers-2026.05.29.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vqgqi0w19ha5qxpjv82i9hp8y7jrb0ff-ruby-3.4.13.drv wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:R/V3NAUDsSU+fPBnWuxyW4oTyelgpvC8rLNZEfFP/FPd66/hu3mlR1h3AG/IJfv4hIqGLgm9wyz7auyMTVpRDA==
+CA: text:sha256:0d5ks12bhxr1wnli3xgcaqh5d61abf9rfml0d8d3kgzv9ynd2nrs

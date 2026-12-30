@@ -1,0 +1,10 @@
+StorePath: /nix/store/4lvw62a6lbg9l5zi1fqa9ldv7p142884-sqlite-connector-odbc-0.99991.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1mybc9mswmihf56s4hpjkry72fhi9fj96vrwg2adj0p7gf2ir9xr.nar.zst
+Compression: zstd
+FileHash: sha256:1mybc9mswmihf56s4hpjkry72fhi9fj96vrwg2adj0p7gf2ir9xr
+FileSize: 1178
+NarHash: sha256:04qwd07bgjym4mmp2iaqx658h646k5pqwy5drfs0ais8s5n5vyxz
+NarSize: 2864
+References: 164m4fzfbds5vz5shhphvqhxdzx14v6p-sqlite-3.54.1.drv 68fz8wvm45rpdj3fsg3637xnm0yk1qyw-unixodbc-2.3.14.drv a2p343ypwikq5kvrl8jdmr31lkqc1b22-sqlite-connector-odbc-fix-incompatible-pointer-compilation-error.patch.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lsp85nh1h9glbvgdy7f3r5mym6jwkjh2-stdenv-linux.drv m0n3mkr8f6ky57mc8h83qywp03h9h8cn-zlib-1.4.drv pqqava2dj077d039yay45jyimnjnki5z-sqliteodbc-0.99991.tar.gz.drv rwph08a4zjyh2xg0pqkcnqx581y0iira-libxml2-2.15.4.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:TQyp0Ioby3Utkz5eEObEkYsZ/I9jAsyTu/S7dFq8Ux6gMGkrBsg0nhQotZlvLbPA/XM1vZ4PxKvn6wmiYD14AA==
+CA: text:sha256:1l87jn8b2820vvk7r678l8rfl7gq4bcp2my1w9ck7jgdzrbcrwxf

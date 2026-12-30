@@ -1,0 +1,10 @@
+StorePath: /nix/store/hhfwdfml2q4m3hylypm6rkb395cip0ix-jre-generate-cacerts.drv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.30.9-part3/1x9bnpwzf7ar05fjfqg80a893pg6x1x92lda96nrpnalmg33ha11.nar.zst
+Compression: zstd
+FileHash: sha256:1x9bnpwzf7ar05fjfqg80a893pg6x1x92lda96nrpnalmg33ha11
+FileSize: 761
+NarHash: sha256:1dd16rlar63zvwwg6wv7hma1hxb71c6b38dh3g6y8zvhbly5p8bs
+NarSize: 1872
+References: 7a5a1vl0b5x09fm074q8qwjxncy9z97j-jre-generate-cacerts.drv 7zgl2285dyp5h97v4mqvqfhi4jjq2rpw-stdenv-linux-no-cc.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wa7b5vf99gk4rr1rnlrmyynd4y1q834n-bash-5.3p20.drv
+Sig: rime-cache-1:vpLTaw+WynbF5aEgX09RUdUXkxAP0JgV2nGyJBnRWrobelPoYvhXYm2dDgOXM71Iuk7e9w3MSdwSipQchIU6Ag==
+CA: text:sha256:0kpqkdg4a538ac64qbb59rgpr5nn6y4f5nh7cixssa94d68zha29
