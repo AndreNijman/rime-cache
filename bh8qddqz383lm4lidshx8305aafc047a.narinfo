@@ -1,0 +1,10 @@
+StorePath: /nix/store/bh8qddqz383lm4lidshx8305aafc047a-X-Reload-Triggers-polkit
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.31.6/19xm1jym2yv36s89khqq80vnz3fwd6143g7xf6bf652paysrzihz.nar.zst
+Compression: zstd
+FileHash: sha256:19xm1jym2yv36s89khqq80vnz3fwd6143g7xf6bf652paysrzihz
+FileSize: 183
+NarHash: sha256:05jv9pv4q4q4w6k12liy9b8ksfjhp7g2ca83xan793c7lz28n7iz
+NarSize: 248
+References: f0maa13b5z0cnkjdwnvfmk14hkhp3qx8-etc-polkit-1-rules.d-10-nixos.rules rsp7axdpvdyb69m1anvbahiwzm93nkcp-system-path
+Deriver: 3mlpryaz6ajq9b0ngcd7avcidjs1b2dd-X-Reload-Triggers-polkit.drv
+Sig: rime-cache-1:q+ArxbUojMgZX37bnfwVXim1+oFPz95CsbF/o417YGmbBtlJgbK4db915Lc5niBZcfNAO70yYTgTyCfqzI3IBQ==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/hjrs6vysq2ssrb42ihk88933644zdkjy-etc-pam-environment
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.31.6/0mrjyx6rqhvsraafh6m4ck8xgvfj5v95lf1hfvl7fc8skvi904cq.nar.zst
+Compression: zstd
+FileHash: sha256:0mrjyx6rqhvsraafh6m4ck8xgvfj5v95lf1hfvl7fc8skvi904cq
+FileSize: 1680
+NarHash: sha256:1ibaicn5n5qz6kaxrx6kzmkj7p5q9jd8bz9d4a825xq6da0hk12h
+NarSize: 8944
+References: 4hr494n4rkci7knaqbzg9lr6y577i0pz-system-path 8dwbmz0i6iwm79qs528hh4z3dhg9353w-gnome-gsettings-overrides c2slh2hhb20p640c4kbfzsmz2msl8wv9-desktops iky59krvcx6x5zp9ydbaqb0jyv4n0any-glib-networking-2.90.1 mz427b3raczs5ny10h3cwwqdcsbx91rm-gnome-mimeapps p7knzxjc3fl4268nnfk7fflabkq6xn67-gvfs-1.62.0 q82cnr2znv2y5mfa36zrz7sfvnahjawz-cups-progs wlgwhyl53r4nfd90cd26bwnqi3sxjsfn-rime-gaming-switch yq2cmbglk9np1z2li4bj5lrmwwilsl9r-xkeyboard-config-2.49 yv1vvk0miyfp1igv5kcp9bwcys4rks31-dconf-51.0-lib
+Deriver: 8mijrmy5c5lr81r9g5y2ds784zpifib6-etc-pam-environment.drv
+Sig: rime-cache-1:NB700AXuKMsSwPouu2D9iliiLqsQtD6vxcm62eF3SNGYQNdVWLbzIHf3F2DA/GUvKmWqxCgRWnXwy+vF+nFNDA==
