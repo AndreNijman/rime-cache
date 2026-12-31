@@ -1,0 +1,10 @@
+StorePath: /nix/store/018dj1fny1qdr0227gpz90j3cmc7bwhd-unit-rime-root-grow.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.31.3/01j1nbshgz6xpc88xgwin1dyyv4bky56fcjxzs0m7wn1hwbj39sd.nar.zst
+Compression: zstd
+FileHash: sha256:01j1nbshgz6xpc88xgwin1dyyv4bky56fcjxzs0m7wn1hwbj39sd
+FileSize: 711
+NarHash: sha256:1lvqbxqxlqhyw46kpp9a3ksyvsygfhh5x6s35gm40didqa6rdqd5
+NarSize: 1552
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 jx3m88jr2aajxqabnw84nsha20nc4pqp-btrfs-progs-7.3 k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: 50sqyb8yv5nivnk89cfl69kdw41g5b6l-unit-rime-root-grow.service.drv
+Sig: rime-cache-1:91qOtk95NaOU0tZFwEIh1a044YHPx4/0NeBXYKfPtD+PsO69TnceKpz+mGgiyf2HF013H0KpHtcJpLRwLxyJDQ==

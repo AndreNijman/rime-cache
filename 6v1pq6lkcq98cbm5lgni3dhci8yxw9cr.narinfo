@@ -1,0 +1,10 @@
+StorePath: /nix/store/6v1pq6lkcq98cbm5lgni3dhci8yxw9cr-rime-luks-tpm-reenrol
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.31.3/0ym4269hkmqszhmb9yvlnwqqz4rhyzk3bkq6hpq6mxlynkgasrxc.nar.zst
+Compression: zstd
+FileHash: sha256:0ym4269hkmqszhmb9yvlnwqqz4rhyzk3bkq6hpq6mxlynkgasrxc
+FileSize: 547
+NarHash: sha256:0p94r5gkgazwgssnk33xqmgzqlmrsavjqvyhrlqhxksjr9vyvwcm
+NarSize: 808
+References: hv5nav4i1pyyy35jgqbhknz1lncdq0b8-rime-libexec-0.1.0 q76h188d5hfmxkqxkavljz0vl482sq7p-bash-5.3p20 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: aln1jv73gz949y5nqsz4fns6axyrvh7q-rime-luks-tpm-reenrol.drv
+Sig: rime-cache-1:YpDt6qtmgOMCZv/Zl+DF+orytf925qY9bMEynQvMhRc2iZJ0CBb9/G2brcUIMmB6pCIrIUvWtqkyLWDA1nrjCg==

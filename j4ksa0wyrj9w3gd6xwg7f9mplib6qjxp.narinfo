@@ -1,0 +1,11 @@
+StorePath: /nix/store/j4ksa0wyrj9w3gd6xwg7f9mplib6qjxp-bolt-0.9.8
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.31.3/1dpax6s60vrgdmzxy535ffi099c6hgndg5qnwjbhm83dsmiqykxg.nar.zst
+Compression: zstd
+FileHash: sha256:1dpax6s60vrgdmzxy535ffi099c6hgndg5qnwjbhm83dsmiqykxg
+FileSize: 169384
+NarHash: sha256:0rw60jvq90y5ihlpcghhhkhnyp94daxrxl7zcy8l7a5x8jn5gi2x
+NarSize: 582408
+References: 6d1scmmb39llkp91wgsi307arja9958r-polkit-128 j4ksa0wyrj9w3gd6xwg7f9mplib6qjxp-bolt-0.9.8 q4ncxd1d509cmav0w39vfsavxq85ljrl-glibc-2.44-94 qkhfkqd718l4xsikhsign59fcqhk11aa-glib-2.90.1 zmxp6i09zwcmn90qkqlby0xc19gw5ag8-systemd-minimal-libs-262.2
+Deriver: iq6hp999a51rcy4f7hvbv4mik1r8bny0-bolt-0.9.8.drv
+Sig: cache.nixos.org-1:Y8JHHNDCnV8HKT0ueQFt4EiA/YnJr3lO6PsGOdPaldlTku5EKM6NS9cGMlXZvbuGi543TXSe+dbZRfsvZhG6Cw==
+Sig: rime-cache-1:NF83wIIu1yX966QVRhj/HhTZYYzuISlhrLxbPHpFmER2C6rZlCr2grLp7lNpGyu+76VVG+MjxnEDyiFQESlgBg==

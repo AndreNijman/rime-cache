@@ -1,0 +1,10 @@
+StorePath: /nix/store/f7wgyw9c60k4cxm6j5kn109krmhs0jg1-unit-rime-end-sessions.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2026.12.31.3/19lg61sqhp0wckjrs8cmf7s68pajkzzdrh40gq3440q7cklzwb6c.nar.zst
+Compression: zstd
+FileHash: sha256:19lg61sqhp0wckjrs8cmf7s68pajkzzdrh40gq3440q7cklzwb6c
+FileSize: 722
+NarHash: sha256:05vq8m33h2lapacp8h1bay6f9g7djbznjy7hdn0dg8517m0f279i
+NarSize: 1560
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 hv5nav4i1pyyy35jgqbhknz1lncdq0b8-rime-libexec-0.1.0 k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: g8gx02y7vrgd9h67n9jrb3d29v1c1gy1-unit-rime-end-sessions.service.drv
+Sig: rime-cache-1:dOzafbFSj27zFS0X4oeXh1y6R/M0NDeJsuUP+F3vsyGG95aASrnGaXGi+LpPC5GiSbRC9RatYfBLw5f5BxNKAw==
