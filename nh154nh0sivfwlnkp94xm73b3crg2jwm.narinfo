@@ -1,0 +1,11 @@
+StorePath: /nix/store/nh154nh0sivfwlnkp94xm73b3crg2jwm-fastfetch-2.72.0-man
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2027.01.01/07f97cs4xqrdjqyzsglgzvc8gb58dzjr1n5k02bdj1lscwf8587l.nar.zst
+Compression: zstd
+FileHash: sha256:07f97cs4xqrdjqyzsglgzvc8gb58dzjr1n5k02bdj1lscwf8587l
+FileSize: 143
+NarHash: sha256:0r8a0mcyk2dyi2inq59lzdcm8l2cirxnh7a0i46a1b2p3qs0qlwa
+NarSize: 192
+References: 3vjlih7w55midl9qracnylmvz0qxg3g8-fastfetch-unwrapped-2.72.0-man
+Deriver: zrgr31cs9pdgskj3j25cngh7720jg9w8-fastfetch-2.72.0.drv
+Sig: cache.nixos.org-1:OEY9seaHslg8KDLm9uhWL8dyycSyEFPIH4t5AqOTyt5m7wXwtTHsTf2WCx383JalfSbY2q9S5sQFjMcabFfWBg==
+Sig: rime-cache-1:vc12q3WmBsiTk8J3N5V4G4Y/UnVRH+WpymwNB7O3ThPTF4kCFAAFIO7xIvygwCsPS7SomY8jqhtkMjIUFOH4Cw==
