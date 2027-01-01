@@ -1,0 +1,10 @@
+StorePath: /nix/store/f7k15g8c2wsrm1yr0j6l0kijb5fxmxw6-set-environment
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2027.01.01.2/0p4slr3a1s1r4d68mczlzvbbiy6gmlhrffhdr6b10bg50jwmjz3m.nar.zst
+Compression: zstd
+FileHash: sha256:0p4slr3a1s1r4d68mczlzvbbiy6gmlhrffhdr6b10bg50jwmjz3m
+FileSize: 2415
+NarHash: sha256:0as6mpgg2yzb5zdix75p30ykgya87ydzbsmlwm7a8s7vhkn1gqka
+NarSize: 10600
+References: 1f293xaccrlqdsdqcn728l4wriqkbn9v-gdk-pixbuf-loaders.cache 4prj542md1ymflwnznbnklgyhm6jmxqd-lessconfig 5gq6adwh7w2q2jhzzxdq1v2r0wyws1gj-fcitx5-with-addons-5.1.25 8dwbmz0i6iwm79qs528hh4z3dhg9353w-gnome-gsettings-overrides c4zybd78a77vvr2zx1ga9b14yi8bzfvr-system-path i2prl6y107h622f54j30m5jgw84sikvp-gnome-shell-51.1 iky59krvcx6x5zp9ydbaqb0jyv4n0any-glib-networking-2.90.1 jhmh0lfrmkaqgq2bhwhr061dn2yhy51q-rime-gaming-wrapped lzgk9dxa1b85bb3nnrprgsqn25n4jpzy-frameworkintegration-6.33.0 mz427b3raczs5ny10h3cwwqdcsbx91rm-gnome-mimeapps p7knzxjc3fl4268nnfk7fflabkq6xn67-gvfs-1.62.0 q82cnr2znv2y5mfa36zrz7sfvnahjawz-cups-progs wlgwhyl53r4nfd90cd26bwnqi3sxjsfn-rime-gaming-switch yv1vvk0miyfp1igv5kcp9bwcys4rks31-dconf-51.0-lib zkzgsf9w5wrzjnfd6v95xhwrhm2r7n8r-desktops
+Deriver: qi4sflpkd6ad9r20l34zyap12353r31c-set-environment.drv
+Sig: rime-cache-1:olC0/+RHnLuuT7+Gkp4wfZDVm5KkXxayRa8tMlcKvSGg/ngBGL1NyEswn4is3lXCVUc3F07GoX0AL8LSGWiuBA==

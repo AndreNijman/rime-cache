@@ -1,0 +1,11 @@
+StorePath: /nix/store/93cw5ia9m50amsw5mcz8z9kcmiffi8xr-wireless-regdb-2026.09.03-zstd
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2027.01.01.2/01i9br8nd67pj1fg8dysac19zad8idxbcjwa09fjzmfxw05gsyh5.nar.zst
+Compression: zstd
+FileHash: sha256:01i9br8nd67pj1fg8dysac19zad8idxbcjwa09fjzmfxw05gsyh5
+FileSize: 3597
+NarHash: sha256:1xp3kk2g8gpw8q1gh085w4k2kd26y10i59jxx9r604zpifs6mqyk
+NarSize: 4256
+References: 
+Deriver: yppv4br2caaiz1jviz1br3lsmqsbcc07-wireless-regdb-2026.09.03-zstd.drv
+Sig: cache.nixos.org-1:kXnSXnf8f6KWdHOqYGe0qg10RE+kdZWUCkZs42B2wAXcwqqnAFV6lRnOy5lrOaPV7wVC8LsFKlGpi8JGwo88DQ==
+Sig: rime-cache-1:HsnCc4bL/SXYC7lhjSfJPvn2Rz2TnmFDCYbMnopnnbF7I7Pjxp/+efUF704r7b5hGcsaVCiAaucFxKqxDUA+Ag==
