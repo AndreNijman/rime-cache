@@ -1,0 +1,10 @@
+StorePath: /nix/store/ha0ia51j54lifmdm6hxmsimxk76y3hvn-rime-bridge-0.1.0
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2027.01.02.2/08zp8p4bv0481ikv22nlyxppims5w1cyi9zrnr5y9i8rqfkndrhy.nar.zst
+Compression: zstd
+FileHash: sha256:08zp8p4bv0481ikv22nlyxppims5w1cyi9zrnr5y9i8rqfkndrhy
+FileSize: 79393
+NarHash: sha256:1y3svd2iqrxi9jdicz7pchb0mvyay8x9yyg7x4yyx3vgq4z92mgj
+NarSize: 552816
+References: h0mb91rlfw4zxsf3mcc9pxxr8g108b7a-util-linux-2.42.4-bin jx3m88jr2aajxqabnw84nsha20nc4pqp-btrfs-progs-7.3 jyygdml3nkdsmmwc3lvm8ks2pgz2lahq-cryptsetup-2.8.9-bin m25558qh08q0f75xw8nkmffjhnrm55n6-python3-3.14.11 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12
+Deriver: b7b1vnaspcc1y9vcisf1bpqzqshh7d1a-rime-bridge-0.1.0.drv
+Sig: rime-cache-1:eZES68XKJ+LF1wPDmOqxXmmY8nj9/ty8sZplpXKF3kB7MX7ipaRNr9mTPLVW8V2/5IL8HzN4ycZv58wG/liACA==

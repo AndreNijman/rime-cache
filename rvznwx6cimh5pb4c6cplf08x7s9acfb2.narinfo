@@ -1,0 +1,10 @@
+StorePath: /nix/store/rvznwx6cimh5pb4c6cplf08x7s9acfb2-rime-terminal-0.1.0
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2027.01.02.2/136fn7a2ik3l48xsd3mw00a539l6msr20xj8kr6x155iix57r3q3.nar.zst
+Compression: zstd
+FileHash: sha256:136fn7a2ik3l48xsd3mw00a539l6msr20xj8kr6x155iix57r3q3
+FileSize: 11133
+NarHash: sha256:1wyjbfkbc1bkvgnb8q1amm6asb0r52m5nq829a72x3kxl2ya74p6
+NarSize: 40344
+References: 4n5p967zdsamg2c3z7n83hpklk81pmaj-python3-3.14.11-env
+Deriver: s6nmifr9lq8rmbms2d2g8ycgyzywb6vy-rime-terminal-0.1.0.drv
+Sig: rime-cache-1:tSWE1nu8OyHalSSkwb0aiX7zpiV5QLPlMenpbYKhSguTWsYbNZRG7jprjh7H2bmClGV3DqusrqdwOJcJXmM6DQ==

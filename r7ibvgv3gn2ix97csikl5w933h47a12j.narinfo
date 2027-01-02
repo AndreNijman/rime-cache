@@ -1,0 +1,10 @@
+StorePath: /nix/store/r7ibvgv3gn2ix97csikl5w933h47a12j-unit-rime-storage-notice.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2027.01.02.2/1mmhkc4qrhjvs72vix23axgivhvr01xap644yz6y2y3941v8rkg2.nar.zst
+Compression: zstd
+FileHash: sha256:1mmhkc4qrhjvs72vix23axgivhvr01xap644yz6y2y3941v8rkg2
+FileSize: 671
+NarHash: sha256:13997983gwa0wlrhaz9fhn7cn566mi9cli74fbv8wxmzdzvp9civ
+NarSize: 1440
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 7fl7kvici9mhl9qwrim3ral88cl4qnv8-rime-libexec-0.1.0 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: 7aq06lvg6lm2zanfgqqr4yb6j4sdh91a-unit-rime-storage-notice.service.drv
+Sig: rime-cache-1:BSGNtuBWyXuJWWNuaoIZeY/LAIv16zW1mDzr8HekpauMh1zwwnWnM+Ebr0wna5rtG3Ukqy24zb4O9RcN6wR0AQ==
