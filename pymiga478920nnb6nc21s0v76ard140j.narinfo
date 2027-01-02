@@ -1,0 +1,10 @@
+StorePath: /nix/store/pymiga478920nnb6nc21s0v76ard140j-etc-zshenv
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2027.01.02.5/1gdqp2q09af8sf55q0vxbxhbjbs0a3fyj8dr4aqahdxsfyxl1b65.nar.zst
+Compression: zstd
+FileHash: sha256:1gdqp2q09af8sf55q0vxbxhbjbs0a3fyj8dr4aqahdxsfyxl1b65
+FileSize: 563
+NarHash: sha256:0vznlsng7780qnqvnqnkw5sxhb7541ls8p7c05a5dkwg96n7nq2l
+NarSize: 888
+References: mw9raq1a07616rfa8d1vaa7lk9hmyjpq-set-environment ny5pj1mi6s2rjhc57r53gfmg84h0npp3-zsh-5.9.3
+Deriver: qg7yn559smsvnkaj1ghw0ngsldy7k9jk-etc-zshenv.drv
+Sig: rime-cache-1:0sOrzToV1s+Rby9IrebFgQ3P8rFYgWLzCdl18fVTRUS5wUiE+PY+d+3/jeNJ/ptT+hwvf1hYlOezeVWQsJoBAA==

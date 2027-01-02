@@ -1,0 +1,10 @@
+StorePath: /nix/store/bdz2fb4qkb2pc2vnzwzj3wcxmz3hwjpz-X-Restart-Triggers-dbus-broker
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2027.01.02.5/1fm21jw19ldq3bv51nrz53m9x5kwjhha29xly7gfz4qywds570lp.nar.zst
+Compression: zstd
+FileHash: sha256:1fm21jw19ldq3bv51nrz53m9x5kwjhha29xly7gfz4qywds570lp
+FileSize: 126
+NarHash: sha256:03dw1znx47i4wvcsvanx36zq2v68nf5z8894i586qdlkgkg7zl8j
+NarSize: 168
+References: 9vgghqflx7k7n06cs2a5y5jhglsjz3sd-dbus-1
+Deriver: s6xppb6rjdn3r0kbq1x4w75fyihvrn2q-X-Restart-Triggers-dbus-broker.drv
+Sig: rime-cache-1:flfQa/g4JSJcDHuIqdnqB6blRo4Db2/3NqroDlj+GDg7RJg44vKwHVIPxpTkyv3mrMOlIjZxkvK5bbXJduGgBg==
