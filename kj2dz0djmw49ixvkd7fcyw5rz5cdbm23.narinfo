@@ -1,0 +1,10 @@
+StorePath: /nix/store/kj2dz0djmw49ixvkd7fcyw5rz5cdbm23-gpg-agent.conf
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2027.01.02.3/140xm2n5rrp71qh2baqgfsy72i45gmzh0apb0whrdbzzvch7rx07.nar.zst
+Compression: zstd
+FileHash: sha256:140xm2n5rrp71qh2baqgfsy72i45gmzh0apb0whrdbzzvch7rx07
+FileSize: 147
+NarHash: sha256:0amrj6a3bjlx9jkvkq2jz7b2pv02mqhg77csi9jx28jjhl1hwgzs
+NarSize: 208
+References: rcaf8wg88cmri1l93xrdiav3z6d6fi2x-pinentry-qt-1.3.2
+Deriver: q70rzfi74vy47pbsayqgd5cd9cssl4a5-gpg-agent.conf.drv
+Sig: rime-cache-1:9Qlxf6Rw71qlB4YjsMnSLOXQEXoo8g+kKq1AZGo5GIvpDznQKA4k1+EilVmvn8TfiKDvFjO1e9AcFxRPU/ftAQ==

@@ -1,0 +1,10 @@
+StorePath: /nix/store/dhv5jgqzkyz8kizwihs9fy42j0y1m3jh-etc-ssh-ssh_config
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2027.01.02.3/0282p5p91r1g2zhfmq09c729hwp9vz2c309xx11g77ilvjq2yx59.nar.zst
+Compression: zstd
+FileHash: sha256:0282p5p91r1g2zhfmq09c729hwp9vz2c309xx11g77ilvjq2yx59
+FileSize: 313
+NarHash: sha256:0azdivc7hxj4nsljk39p53j4qh58czwcjkpqj0z4vw2m44ggy9x0
+NarSize: 480
+References: 6rp3hyasbvgnnw8v4iy4zrgb78x1pvl9-libvirt-12.8.0 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: f4lqi2719z8gacdm6wrj3ng2rawcgfbr-etc-ssh-ssh_config.drv
+Sig: rime-cache-1:iwzcUE132a+fKU0qaxHXtvvmsRkUBKEutRdvnHlAkIbpI8ov/vmiZdsAQjmlHIPDa6JS+mJ+U+DpHEo+IsSMCg==

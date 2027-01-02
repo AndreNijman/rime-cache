@@ -1,0 +1,10 @@
+StorePath: /nix/store/a376f1avw7lpqf8k2pvvi8h4sqfh5nar-unit-gpg-agent.service
+URL: https://github.com/AndreNijman/rime-cache/releases/download/2027.01.02.3/0h5ipb7ibyslhpix34y8n9q1h0bhgh82cdky6qw26as20qz57rrs.nar.zst
+Compression: zstd
+FileHash: sha256:0h5ipb7ibyslhpix34y8n9q1h0bhgh82cdky6qw26as20qz57rrs
+FileSize: 670
+NarHash: sha256:0m59c7gmx9cpbbj7zqk2maybk90cd6xzl7y9dhm8bpjbxwnvmz5v
+NarSize: 1480
+References: 22w5hq8iy4719r9nzpdv6646vbl6yrwn-glibc-locales-2.44-94 3gzssi5sv50mbvjqhy7ab37xrfvb19hd-gnupg-2.4.9 8pqag725p81b3s3px1mds8nbpgl0b72c-tzdata-2026f aip8pyd4fmhisi71n0idkrwwf7pmdwdm-findutils-4.11.0 k2nwhbv6ay80vadp4xkq3y9yxsh6hv8v-gnused-4.10 m7jirv8x3x7v6sipqjpr48xym780j0ka-gnugrep-3.12 q6644a4ymkpgp11byxyl1l43l2rljz8b-coreutils-9.12 rrzgjfryk45mwmf3z9cxbz79npirv1cn-systemd-262.2
+Deriver: gkpmn5r966rclw5nhwd846xs8w88qmig-unit-gpg-agent.service.drv
+Sig: rime-cache-1:mE1Rc5qDaAjl495gmG5VwlcPppl4iwn/mSpNMi+1Rc7JWlSsZKqln8QeQzj8oapfzLo/GZmiYznxmdjiGQkvCQ==
